@@ -1,0 +1,5 @@
+\begin{tabularx}{\linewidth}{@{}p{22mm}p{50mm}Y@{}}\toprule 查询组 & 输入（共 10 个） & 设计目的 \\\midrule
+炎症与免疫 & \small\texttt{IL17A, TNF, IL6, STAT3, IL23A, IL23R, CXCL8, CCL20, S100A8, S100A9} & IL-23/IL-17 炎症轴与典型炎症标志物；全部为符号输入，检验常规查询。 \\
+皮肤屏障 & \small\texttt{FLG, LOR, IVL, KRT16, KRT17, S100A7, DEFB4A, KRT10, CLDN1, DSG1} & 表皮分化与屏障相关基因；通过 \texttt{comparison\_id} 显式指定比较，含结果表中缺失的基因。 \\
+映射与缺失 & \small\texttt{' il17a ', ENSG00000112115.1, TNF, GCLC, CACNG3, LGALS14, GeneX, ENSG99999999999, TFAP2D, CLCA1} & 大小写/空格、带版本号的 Ensembl ID、重复输入、虚构 ID、缺少校正 P 值的记录。 \\
+\bottomrule\end{tabularx}

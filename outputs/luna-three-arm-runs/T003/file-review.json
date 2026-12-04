@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "note": "两项研究的效应、校正 P 和原表行号均正确，整理表的 source_row 可转引。organization 指研究单位，但两组文字均明确为皮肤。result.json 使用允许的 success 值，逐基因缺失已单列；该标签与主 Skill 的 partial 不同，不据此扣内容分。题目目录相对路径有效。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

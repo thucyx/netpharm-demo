@@ -1,0 +1,223 @@
+{
+  "skill": "omics-evidence-audit",
+  "status": "success",
+  "summary": "直接对照官方原始统计表核对 20 行，20 行通过。",
+  "query": {
+    "disease": "psoriasis",
+    "include_cross_platform": true,
+    "select_all_comparable": true,
+    "targets": [
+      " il17a ",
+      "ENSG00000112115.1",
+      "TNF",
+      "GCLC",
+      "CACNG3",
+      "LGALS14",
+      "GeneX",
+      "ENSG99999999999",
+      "TFAP2D",
+      "CLCA1"
+    ]
+  },
+  "data": {
+    "audit": [
+      {
+        "input_target": " il17a ",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "4003",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "ENSG00000112115.1",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "4003",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "TNF",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "31077",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "GCLC",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "not_significant",
+        "source_row": "10",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "CACNG3",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "missing_statistics",
+        "source_row": "125",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "LGALS14",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "missing_statistics",
+        "source_row": "151",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "GeneX",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "not_in_result",
+        "source_row": null,
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "ENSG99999999999",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "not_in_result",
+        "source_row": null,
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "TFAP2D",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "missing_statistics",
+        "source_row": "207",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "CLCA1",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "missing_statistics",
+        "source_row": "371",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": " il17a ",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "significant",
+        "source_row": "3821",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "ENSG00000112115.1",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "significant",
+        "source_row": "3821",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "TNF",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "significant",
+        "source_row": "17458",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "GCLC",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "not_significant",
+        "source_row": "10",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "CACNG3",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "not_significant",
+        "source_row": "118",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "LGALS14",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "not_significant",
+        "source_row": "144",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "GeneX",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "not_in_result",
+        "source_row": null,
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "ENSG99999999999",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "not_in_result",
+        "source_row": null,
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "TFAP2D",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "not_significant",
+        "source_row": "200",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "CLCA1",
+        "comparison_id": "E-GEOD-14905:g3_g1",
+        "status": "significant",
+        "source_row": "361",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      }
+    ],
+    "checked_rows": 20,
+    "all_passed": true
+  },
+  "evidence": [
+    {
+      "type": "upstream_result",
+      "skill": "omics-expression-query",
+      "file": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\stages\\omics-expression-query\\result.json",
+      "sha256": "f39cff0d49e777f4430ede8f14481df797063ffe359efeb2e4e592a20be02a50"
+    }
+  ],
+  "warnings": [
+    "这是程序来源一致性审计，不是独立专家审核或生物学验证。"
+  ],
+  "artifacts": {
+    "audit": "audit.tsv",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-evidence-audit",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T08:38:36.958301+00:00",
+    "finished_at": "2026-11-21T08:38:37.318823+00:00",
+    "elapsed_seconds": 0.3605,
+    "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\evidence_audit.py",
+    "entrypoint_sha256": "06cf28edeec353b55863316dc7323cd4c9e422cf7279790346d11a19056d754d",
+    "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+    "argv": [
+      "D:\\miniconda\\python.exe",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\evidence_audit.py",
+      "--input",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\stages\\omics-expression-query\\result.json",
+      "--output-dir",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\stages\\omics-evidence-audit"
+    ],
+    "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+    "python_version": "3.12.7"
+  }
+}

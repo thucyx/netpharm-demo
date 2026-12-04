@@ -1,0 +1,166 @@
+{
+  "skill": "omics-study-selection",
+  "status": "success",
+  "summary": "筛选到 1 个候选，明确选定 1 个疾病/健康对照比较。",
+  "query": {
+    "disease": "EFO:0000676",
+    "comparison_id": "E-GEOD-54456:g2_g1"
+  },
+  "data": {
+    "disease_candidates": [
+      {
+        "id": "EFO:0000676",
+        "name": "psoriasis",
+        "aliases": [
+          "银屑病",
+          "牛皮癣",
+          "EFO_0000676",
+          "http://www.ebi.ac.uk/efo/EFO_0000676"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "id": "E-GEOD-54456:g2_g1",
+        "dataset_id": "E-GEOD-54456",
+        "disease_id": "EFO:0000676",
+        "species": "Homo sapiens",
+        "tissue": "skin",
+        "tissue_id": "UBERON:0000014",
+        "assay": "bulk_rna_seq",
+        "contrast": "disease_vs_control",
+        "comparison_name": "'psoriasis; lesional skin' vs 'normal; normal'",
+        "test_group": "lesional skin; psoriasis",
+        "reference_group": "normal; normal",
+        "disease_n": 92,
+        "control_n": 82,
+        "disease_runs": 95,
+        "control_runs": 84,
+        "sample_count_basis": "unique SDRF Assay Name (GSM); not sequencing runs",
+        "source": "Expression Atlas",
+        "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+        "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456",
+        "results_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-54456/E-GEOD-54456-analytics.tsv",
+        "source_version": "Tue, 14 Dec 2021 18:01:25 GMT",
+        "retrieved_at": "2026-09-26T02:04:51.970120+00:00",
+        "raw_file": "raw/E-GEOD-54456-analytics.tsv",
+        "raw_sha256": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+        "results_file": "E-GEOD-54456_g2_g1.tsv",
+        "results_sha256": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+        "gene_count": 58735,
+        "log2fc_definition": "test (psoriasis lesional skin) / reference (normal skin)",
+        "p_value_type": "adjusted",
+        "adjustment_method": "Benjamini-Hochberg FDR (Atlas FAQ)",
+        "statistics_documentation": "https://ebi-gene-expression-group.github.io/atlas-faqs/atlas-faqs.html#where-do-the-p-values-come-from",
+        "analysis_methods_file": "raw/E-GEOD-54456-analysis-methods.tsv",
+        "methods": "Pipeline version\t<a href=\"http://nunofonseca.github.io/irap/\">iRAP</a> 1.0.1 \nAnalyzed Libraries\tSee <a href=\"Experiment Design\">experiment design</a>\nFiltering Step 1\tDiscard reads below minimum quality threshold\nFiltering Step 2\tCheck of bacterial contamination; discard offending reads\nFiltering Step 3\tDiscard reads with common uncalled characters (e.g. N)\nFiltering Step 4\tRemove reads from pair-end libraries that were orphaned by filtering steps 1-3\nRead Mapping\tAgainst genome reference (Ensembl release: 95) HISAT2 version: 2.1.0\nQuantification\tFeatureCounts version: 1.6.2\nDifferential Expression\tDESeq2 version: 1.10.1\nGene Set Overlap\tFisher (non-directional), FDR &lt; 0.1 using <a href=\"http://www.bioconductor.org/packages/release/bioc/html/piano.html\">piano</a> version 1.14.5\n\n",
+        "limitations": [
+          "使用 Atlas 标准 analytics 发布值；log2FC 已取整到约一位小数，零值不能证明生物学无变化。",
+          "95/84 条测序记录对应 92/82 个 GSM 样本；本程序不重新建模技术重复或样本协变量。",
+          "来源统计方法以该研究 analysis-methods 文件为准（DESeq2 1.10.1），不使用 FAQ 的旧通用 DESeq 描述。"
+        ],
+        "independent_study_id": "GSE54456",
+        "comparability_group": "psoriasis_lesional_skin_vs_healthy",
+        "replication_eligible": true,
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/24441097/"
+      }
+    ],
+    "selected_comparisons": [
+      {
+        "id": "E-GEOD-54456:g2_g1",
+        "dataset_id": "E-GEOD-54456",
+        "disease_id": "EFO:0000676",
+        "species": "Homo sapiens",
+        "tissue": "skin",
+        "tissue_id": "UBERON:0000014",
+        "assay": "bulk_rna_seq",
+        "contrast": "disease_vs_control",
+        "comparison_name": "'psoriasis; lesional skin' vs 'normal; normal'",
+        "test_group": "lesional skin; psoriasis",
+        "reference_group": "normal; normal",
+        "disease_n": 92,
+        "control_n": 82,
+        "disease_runs": 95,
+        "control_runs": 84,
+        "sample_count_basis": "unique SDRF Assay Name (GSM); not sequencing runs",
+        "source": "Expression Atlas",
+        "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+        "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456",
+        "results_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-54456/E-GEOD-54456-analytics.tsv",
+        "source_version": "Tue, 14 Dec 2021 18:01:25 GMT",
+        "retrieved_at": "2026-09-26T02:04:51.970120+00:00",
+        "raw_file": "raw/E-GEOD-54456-analytics.tsv",
+        "raw_sha256": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+        "results_file": "E-GEOD-54456_g2_g1.tsv",
+        "results_sha256": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+        "gene_count": 58735,
+        "log2fc_definition": "test (psoriasis lesional skin) / reference (normal skin)",
+        "p_value_type": "adjusted",
+        "adjustment_method": "Benjamini-Hochberg FDR (Atlas FAQ)",
+        "statistics_documentation": "https://ebi-gene-expression-group.github.io/atlas-faqs/atlas-faqs.html#where-do-the-p-values-come-from",
+        "analysis_methods_file": "raw/E-GEOD-54456-analysis-methods.tsv",
+        "methods": "Pipeline version\t<a href=\"http://nunofonseca.github.io/irap/\">iRAP</a> 1.0.1 \nAnalyzed Libraries\tSee <a href=\"Experiment Design\">experiment design</a>\nFiltering Step 1\tDiscard reads below minimum quality threshold\nFiltering Step 2\tCheck of bacterial contamination; discard offending reads\nFiltering Step 3\tDiscard reads with common uncalled characters (e.g. N)\nFiltering Step 4\tRemove reads from pair-end libraries that were orphaned by filtering steps 1-3\nRead Mapping\tAgainst genome reference (Ensembl release: 95) HISAT2 version: 2.1.0\nQuantification\tFeatureCounts version: 1.6.2\nDifferential Expression\tDESeq2 version: 1.10.1\nGene Set Overlap\tFisher (non-directional), FDR &lt; 0.1 using <a href=\"http://www.bioconductor.org/packages/release/bioc/html/piano.html\">piano</a> version 1.14.5\n\n",
+        "limitations": [
+          "使用 Atlas 标准 analytics 发布值；log2FC 已取整到约一位小数，零值不能证明生物学无变化。",
+          "95/84 条测序记录对应 92/82 个 GSM 样本；本程序不重新建模技术重复或样本协变量。",
+          "来源统计方法以该研究 analysis-methods 文件为准（DESeq2 1.10.1），不使用 FAQ 的旧通用 DESeq 描述。"
+        ],
+        "independent_study_id": "GSE54456",
+        "comparability_group": "psoriasis_lesional_skin_vs_healthy",
+        "replication_eligible": true,
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/24441097/"
+      }
+    ],
+    "catalog_version": "2.0",
+    "scope": "人类皮肤 bulk 转录组；银屑病病灶对健康皮肤；RNA-seq baseline 加独立微阵列跨平台复核",
+    "disease": {
+      "id": "EFO:0000676",
+      "name": "psoriasis",
+      "aliases": [
+        "银屑病",
+        "牛皮癣",
+        "EFO_0000676",
+        "http://www.ebi.ac.uk/efo/EFO_0000676"
+      ]
+    },
+    "query_conditions": {
+      "tissue": "",
+      "species": "homo sapiens",
+      "assays": [
+        "bulk_rna_seq"
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "type": "study_catalog",
+      "file": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\data\\catalog_replication.json",
+      "sha256": "67d275a77b41e29919fea33351bb2c36d134a065054dcb5d35a97e9bb0b8e318"
+    }
+  ],
+  "warnings": [],
+  "artifacts": {
+    "selected_comparisons": "comparisons.tsv",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-study-selection",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T08:38:29.885556+00:00",
+    "finished_at": "2026-11-21T08:38:29.892558+00:00",
+    "elapsed_seconds": 0.0078,
+    "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\study_selection.py",
+    "entrypoint_sha256": "a8d9b1157b6c0675443bcd42d65a424740fb4997ede53bf117f090d914f63b15",
+    "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+    "argv": [
+      "D:\\miniconda\\python.exe",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\study_selection.py",
+      "--input",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\selection-input.json",
+      "--output-dir",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\stages\\omics-study-selection"
+    ],
+    "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+    "python_version": "3.12.7"
+  }
+}

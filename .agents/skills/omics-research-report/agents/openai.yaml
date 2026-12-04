@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研证据报告"
+  short_description: "根据真实表达证据撰写中文科研报告，绑定数值声明并说明支持与局限"
+  default_prompt: "使用 $omics-research-report 完成银屑病皮肤候选靶点的科研证据报告，保留真实来源、缺失状态和研究局限。"

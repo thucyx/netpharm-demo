@@ -1,0 +1,83 @@
+[
+  {
+    "file": "E-GEOD-14905_A-AFFY-44-analytics.tsv",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+    "resolved_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+    "sha256": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+    "bytes": 3138807,
+    "last_modified": "Tue, 14 Dec 2021 17:37:07 GMT",
+    "retrieved_at": "2026-10-02T15:26:46.994573+00:00"
+  },
+  {
+    "file": "E-GEOD-14905-configuration.xml",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905-configuration.xml",
+    "resolved_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905-configuration.xml",
+    "sha256": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+    "bytes": 5642,
+    "last_modified": "Tue, 19 Feb 2019 15:08:25 GMT",
+    "retrieved_at": "2026-10-02T15:26:48.152316+00:00"
+  },
+  {
+    "file": "E-GEOD-14905.condensed-sdrf.tsv",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905.condensed-sdrf.tsv",
+    "resolved_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905.condensed-sdrf.tsv",
+    "sha256": "17fcc3c77fd24980cdf3a4fdbfeb685a68daebc661c73d1274c800d697392717",
+    "bytes": 59116,
+    "last_modified": "Mon, 11 Nov 2024 17:01:47 GMT",
+    "retrieved_at": "2026-10-02T15:26:49.784660+00:00"
+  },
+  {
+    "file": "E-GEOD-14905.sdrf.txt",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905.sdrf.txt",
+    "resolved_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905.sdrf.txt",
+    "sha256": "8119fb6ba3a923da9234dda6a3dbadd139af466c6373eea4422e66d5de13f623",
+    "bytes": 70643,
+    "last_modified": "Mon, 24 Aug 2015 17:37:31 GMT",
+    "retrieved_at": "2026-10-02T15:26:52.525871+00:00"
+  },
+  {
+    "file": "E-GEOD-14905-analysis-methods.tsv",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905-analysis-methods.tsv",
+    "resolved_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905-analysis-methods.tsv",
+    "sha256": "c23ac0efb5d369bf20052e91728f8906d8b42bae33954cb2f393926ff499f564",
+    "bytes": 997,
+    "last_modified": "Fri, 09 Dec 2016 11:25:59 GMT",
+    "retrieved_at": "2026-10-02T15:26:53.805623+00:00"
+  },
+  {
+    "file": "E-GEOD-14905.idf.txt",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905.idf.txt",
+    "resolved_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905.idf.txt",
+    "sha256": "3fb224daf77d3360115ce42c1f496d92f10f4b59df914b416c38e7cca9c01bc8",
+    "bytes": 4040,
+    "last_modified": "Mon, 11 Nov 2024 17:01:45 GMT",
+    "retrieved_at": "2026-10-02T15:26:54.963821+00:00"
+  },
+  {
+    "file": "GSE14905-series.txt",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14905&targ=self&form=text&view=full",
+    "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14905&targ=self&form=text&view=full",
+    "sha256": "58819a3daa93a60e7465552a13388bd6d679f771b3d9f84cb98dcbddd17ab7a3",
+    "bytes": 4827,
+    "last_modified": null,
+    "retrieved_at": "2026-10-02T15:26:56.616719+00:00"
+  },
+  {
+    "file": "GSE54456-series.txt",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456&targ=self&form=text&view=full",
+    "resolved_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456&targ=self&form=text&view=full",
+    "sha256": "2aa89223e4fe23555dbda8d5f55e8ac74244483833acf2dedd6d11f3c57f3c12",
+    "bytes": 8849,
+    "last_modified": null,
+    "retrieved_at": "2026-10-02T15:26:57.724276+00:00"
+  },
+  {
+    "file": "atlas-faq-replication.html",
+    "url": "https://ebi-gene-expression-group.github.io/atlas-faqs/atlas-faqs.html",
+    "resolved_url": "https://ebi-gene-expression-group.github.io/atlas-faqs/atlas-faqs.html",
+    "sha256": "62a3db592509edebc8eb62824e6f9b417a5ae3d9f6b467c2ea6d8272a38c1aad",
+    "bytes": 48644,
+    "last_modified": "Tue, 07 Jul 2026 12:31:29 GMT",
+    "retrieved_at": "2026-10-02T15:26:58.610464+00:00"
+  }
+]

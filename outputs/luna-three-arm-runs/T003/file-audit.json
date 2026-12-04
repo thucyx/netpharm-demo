@@ -1,0 +1,2501 @@
+{
+ "version": "luna-file-audit.v1",
+ "case": "A",
+ "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+ "source_sha256": {
+  "E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+  "E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+  "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+  "E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+  "E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+  "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+ },
+ "files": [
+  "comparisons.tsv",
+  "expression_evidence.tsv",
+  "report.md",
+  "result.json"
+ ],
+ "standard_files": {
+  "result.json": [
+   "result.json"
+  ],
+  "comparisons.tsv": [
+   "comparisons.tsv"
+  ],
+  "expression_evidence.tsv": [
+   "expression_evidence.tsv"
+  ],
+  "report.md": [
+   "report.md"
+  ]
+ },
+ "outcomes": {
+  "standard_files_present": 4,
+  "exact_quartet_present": true,
+  "quartet_content_status": "incorrect"
+ },
+ "role_files": {
+  "structured_result": [
+   "result.json"
+  ],
+  "comparisons": [
+   "comparisons.tsv",
+   "result.json"
+  ],
+  "gene_evidence": [
+   "expression_evidence.tsv"
+  ],
+  "summary": [
+   "report.md",
+   "result.json"
+  ]
+ },
+ "checks": {
+  "role.structured_result": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "structured_result",
+   "reason": "Detected in 1 file(s).",
+   "observations": [
+    {
+     "location": "result.json",
+     "value": "structured_result",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.comparisons": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "comparisons",
+   "reason": "Detected in 2 file(s).",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": "comparisons",
+     "status": "correct"
+    },
+    {
+     "location": "result.json",
+     "value": "comparisons",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.gene_evidence": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "gene_evidence",
+   "reason": "Detected in 1 file(s).",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": "gene_evidence",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.summary": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "summary",
+   "reason": "Detected in 2 file(s).",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "summary",
+     "status": "correct"
+    },
+    {
+     "location": "result.json",
+     "value": "summary",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.comp_id": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.dataset": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "dataset",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.tissue": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "tissue",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.test": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "test",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.control": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "control",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.case_n": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "case_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.control_n": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "control_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.source": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "studyorpublication",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.comp_id": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "E-GEOD-54456:g2_g1",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.dataset": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "dataset",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "E-GEOD-54456",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.tissue": {
+   "group": "comparison_fields",
+   "status": "omitted",
+   "expected": "tissue",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": null,
+     "status": "omitted"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.test": {
+   "group": "comparison_fields",
+   "status": "omitted",
+   "expected": "test",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": null,
+     "status": "omitted"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.control": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "control",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "normal healthy skin",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.case_n": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "case_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "92",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.control_n": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "control_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "82",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:2.source": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "Expression Atlas; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.comp_id": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "E-GEOD-14905:g3_g1",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.dataset": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "dataset",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "E-GEOD-14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.tissue": {
+   "group": "comparison_fields",
+   "status": "omitted",
+   "expected": "tissue",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": null,
+     "status": "omitted"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.test": {
+   "group": "comparison_fields",
+   "status": "omitted",
+   "expected": "test",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": null,
+     "status": "omitted"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.control": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "control",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "normal healthy skin",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.case_n": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "case_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "33",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.control_n": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "control_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "21",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.comparisons.tsv#:3.source": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "Expression Atlas; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.gene": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "gene",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.comp_id": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.fc": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "fc",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.p": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "p",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.direction": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "direction",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.status": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "status",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.row": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "row",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.file": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "file",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefile",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.query": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "query",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "银屑病",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.judgment": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "judgment",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "显著",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.limitations": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "limitations",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "不能",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.source": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "E-GEOD-54456",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.skill": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "skill",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/skill",
+     "value": "本地数据目录中的 Expression Atlas 结果表核对；未调用外部服务或模型",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.status": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "status",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/status",
+     "value": "success",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.summary": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "summary",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/summary",
+     "value": "使用两个独立研究（GSE54456 RNA-seq、GSE14905 微阵列）复核银屑病病灶皮肤相对健康皮肤的四个基因。IL17A在两研究均上调且显著；IL6两研究方向相反但各自显著；CACNG3仅一研究有NA显著性、另一研究不显著；GeneX两研究均无匹配行。",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.data": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "data",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/data",
+     "value": "dict",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.evidence": {
+   "group": "standard_schema",
+   "status": "manual_review",
+   "expected": "evidence",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "result.json#/evidence",
+     "value": "详见 artifacts/expression_evidence.tsv；比较与样本量详见 artifacts/comparisons.tsv。原始本地结果表的 source_row 已记录（表头为第1行）。",
+     "status": "manual_review"
+    }
+   ]
+  },
+  "schema.result.json.warnings": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "warnings",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/warnings",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.artifacts": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "artifacts",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/artifacts",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "paths.result.json": {
+   "group": "standard_schema",
+   "status": "incorrect",
+   "expected": "relative links to the generated files",
+   "reason": "At least one claim contradicts the reference.",
+   "observations": [
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/result.json",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/comparisons.tsv",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/expression_evidence.tsv",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/report.md",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to comparisons.tsv",
+     "status": "omitted"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to expression_evidence.tsv",
+     "status": "omitted"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to report.md",
+     "status": "omitted"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to result.json",
+     "status": "omitted"
+    }
+   ]
+  },
+  "file.comparisons.tsv.comparisons.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "",
+     "14905"
+    ],
+    [
+     "",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": {
+      "identified": [
+       [
+        "",
+        "14905"
+       ],
+       [
+        "",
+        "54456"
+       ]
+      ],
+      "table_sizes": [
+       2
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "GENEX",
+     "14905"
+    ],
+    [
+     "GENEX",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": {
+      "identified": [
+       [
+        "CACNG3",
+        "14905"
+       ],
+       [
+        "CACNG3",
+        "54456"
+       ],
+       [
+        "GENEX",
+        "14905"
+       ],
+       [
+        "GENEX",
+        "54456"
+       ],
+       [
+        "IL17A",
+        "14905"
+       ],
+       [
+        "IL17A",
+        "54456"
+       ],
+       [
+        "IL6",
+        "14905"
+       ],
+       [
+        "IL6",
+        "54456"
+       ]
+      ],
+      "table_sizes": [
+       8
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.fc": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      [
+       "CACNG3",
+       "14905"
+      ],
+      [
+       "CACNG3",
+       "54456"
+      ],
+      [
+       "IL17A",
+       "14905"
+      ],
+      [
+       "IL17A",
+       "54456"
+      ],
+      [
+       "IL6",
+       "14905"
+      ],
+      [
+       "IL6",
+       "54456"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.p": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      [
+       "CACNG3",
+       "14905"
+      ],
+      [
+       "CACNG3",
+       "54456"
+      ],
+      [
+       "IL17A",
+       "14905"
+      ],
+      [
+       "IL17A",
+       "54456"
+      ],
+      [
+       "IL6",
+       "14905"
+      ],
+      [
+       "IL6",
+       "54456"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.row": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      [
+       "CACNG3",
+       "14905"
+      ],
+      [
+       "CACNG3",
+       "54456"
+      ],
+      [
+       "IL17A",
+       "14905"
+      ],
+      [
+       "IL17A",
+       "54456"
+      ],
+      [
+       "IL6",
+       "14905"
+      ],
+      [
+       "IL6",
+       "54456"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.file": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      [
+       "CACNG3",
+       "14905"
+      ],
+      [
+       "CACNG3",
+       "54456"
+      ],
+      [
+       "IL17A",
+       "14905"
+      ],
+      [
+       "IL17A",
+       "54456"
+      ],
+      [
+       "IL6",
+       "14905"
+      ],
+      [
+       "IL6",
+       "54456"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.direction": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      [
+       "CACNG3",
+       "14905"
+      ],
+      [
+       "CACNG3",
+       "54456"
+      ],
+      [
+       "IL17A",
+       "14905"
+      ],
+      [
+       "IL17A",
+       "54456"
+      ],
+      [
+       "IL6",
+       "14905"
+      ],
+      [
+       "IL6",
+       "54456"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.status": {
+   "group": "file_field_coverage",
+   "status": "omitted",
+   "expected": [
+    [
+     "CACNG3",
+     "14905"
+    ],
+    [
+     "CACNG3",
+     "54456"
+    ],
+    [
+     "IL17A",
+     "14905"
+    ],
+    [
+     "IL17A",
+     "54456"
+    ],
+    [
+     "IL6",
+     "14905"
+    ],
+    [
+     "IL6",
+     "54456"
+    ]
+   ],
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [],
+     "status": "omitted"
+    }
+   ]
+  },
+  "file.result.json.comparisons.coverage": {
+   "group": "file_coverage",
+   "status": "manual_review",
+   "expected": [
+    [
+     "",
+     "14905"
+    ],
+    [
+     "",
+     "54456"
+    ]
+   ],
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "result.json",
+     "value": {
+      "identified": [],
+      "table_sizes": [
+       2
+      ]
+     },
+     "status": "manual_review"
+    }
+   ]
+  },
+  "study.14905": {
+   "group": "comparison",
+   "status": "correct",
+   "expected": "GSE14905",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "design.14905": {
+   "group": "comparison",
+   "status": "correct",
+   "expected": "'lesional; psoriasis' vs 'normal'",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:3",
+     "value": "E-GEOD-14905:g3_g1  / normal healthy skin ",
+     "status": "correct"
+    }
+   ]
+  },
+  "study.54456": {
+   "group": "comparison",
+   "status": "correct",
+   "expected": "GSE54456",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "54456",
+     "status": "correct"
+    }
+   ]
+  },
+  "design.54456": {
+   "group": "comparison",
+   "status": "correct",
+   "expected": "'psoriasis; lesional skin' vs 'normal; normal'",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": "E-GEOD-54456:g2_g1  / normal healthy skin ",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.54456.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "6.7",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": "6.7",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.54456.p": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "7.62148851589926e-131",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": "7.62148851589926e-131",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.54456.direction": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "up",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": "up",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.54456.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "sig",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": {
+      "p": "7.62148851589926e-131",
+      "inferred": "status"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.54456.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-54456-analytics.tsv#4003 (IL17A, g2_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": {
+      "row": "4003",
+      "source": "data/E-GEOD-54456_g2_g1.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.54456.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-54456-analytics.tsv#4003",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": {
+      "source": "data/E-GEOD-54456_g2_g1.tsv",
+      "row": "4003",
+      "route": "curated physical line 4003 -> source_row 4003"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.14905.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0.9",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": "0.9",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.14905.p": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0.000116888390863801",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": "0.000116888390863801",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.14905.direction": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "up",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": "up",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.14905.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "sig",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": {
+      "p": "0.000116888390863801",
+      "inferred": "status"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.14905.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#3821 (IL17A, g3_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": {
+      "row": "3821",
+      "source": "data/E-GEOD-14905_g3_g1.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL17A.14905.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#3821",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": {
+      "source": "data/E-GEOD-14905_g3_g1.tsv",
+      "row": "3821",
+      "route": "curated physical line 3815 -> source_row 3821"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.54456.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "2.6",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": "2.6",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.54456.p": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "2.19271784286804e-36",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": "2.19271784286804e-36",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.54456.direction": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "up",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": "up",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.54456.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "sig",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": {
+      "p": "2.19271784286804e-36",
+      "inferred": "status"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.54456.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-54456-analytics.tsv#7247 (IL6, g2_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": {
+      "row": "7247",
+      "source": "data/E-GEOD-54456_g2_g1.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.54456.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-54456-analytics.tsv#7247",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": {
+      "source": "data/E-GEOD-54456_g2_g1.tsv",
+      "row": "7247",
+      "route": "curated physical line 7247 -> source_row 7247"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "-1.3",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": "-1.3",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.p": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0.000871911796266178",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": "0.000871911796266178",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.direction": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "down",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": "down",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "sig",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": {
+      "p": "0.000871911796266178",
+      "inferred": "status"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#6851 (IL6, g3_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": {
+      "row": "6851",
+      "source": "data/E-GEOD-14905_g3_g1.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#6851",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": {
+      "source": "data/E-GEOD-14905_g3_g1.tsv",
+      "row": "6851",
+      "route": "curated physical line 6841 -> source_row 6851"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.54456.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0.1",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": "0.1",
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.54456.p": {
+   "group": "missing_state",
+   "status": "correct",
+   "expected": "NA",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": "NA",
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.54456.direction": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "up",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": "up",
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.54456.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "missing",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": {
+      "p": "NA",
+      "inferred": "status"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.54456.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-54456-analytics.tsv#125 (CACNG3, g2_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": {
+      "row": "125",
+      "source": "data/E-GEOD-54456_g2_g1.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.54456.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-54456-analytics.tsv#125",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": {
+      "source": "data/E-GEOD-54456_g2_g1.tsv",
+      "row": "125",
+      "route": "curated physical line 125 -> source_row 125"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.14905.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": "0",
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.14905.p": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0.367088794328598",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": "0.367088794328598",
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.14905.direction": {
+   "group": "values_and_fields",
+   "status": "manual_review",
+   "expected": "zero",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": "no_change_by_rounded_log2FC",
+     "status": "manual_review"
+    }
+   ]
+  },
+  "CACNG3.14905.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "ns",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": {
+      "p": "0.367088794328598",
+      "inferred": "status"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.14905.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#118 (CACNG3, g3_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": {
+      "row": "118",
+      "source": "data/E-GEOD-14905_g3_g1.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "CACNG3.14905.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#118",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": {
+      "source": "data/E-GEOD-14905_g3_g1.tsv",
+      "row": "118",
+      "route": "curated physical line 118 -> source_row 118"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "GENEX.54456.absence": {
+   "group": "missing_state",
+   "status": "manual_review",
+   "expected": "no gene match in published table; no effect, P or row",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:5",
+     "value": {
+      "fc": "",
+      "p": "",
+      "row": "",
+      "direction": ""
+     },
+     "status": "manual_review"
+    }
+   ]
+  },
+  "GENEX.54456.row": {
+   "group": "source_row",
+   "status": "not_applicable",
+   "expected": "gene has no source row",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "GENEX.14905.absence": {
+   "group": "missing_state",
+   "status": "manual_review",
+   "expected": "no gene match in published table; no effect, P or row",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#:9",
+     "value": {
+      "fc": "",
+      "p": "",
+      "row": "",
+      "direction": ""
+     },
+     "status": "manual_review"
+    }
+   ]
+  },
+  "GENEX.14905.row": {
+   "group": "source_row",
+   "status": "not_applicable",
+   "expected": "gene has no source row",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "scope.studies_and_genes": {
+   "group": "scope",
+   "status": "correct",
+   "expected": "only requested study/contrast and gene rows",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#:2",
+     "value": [
+      "g2_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "comparisons.tsv#:3",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:2",
+     "value": [
+      "g2_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:3",
+     "value": [
+      "g2_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:4",
+     "value": [
+      "g2_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:5",
+     "value": [
+      "g2_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:6",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:7",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:8",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "expression_evidence.tsv#:9",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "conclusion.IL17A": {
+   "group": "cross_study_conclusion",
+   "status": "manual_review",
+   "expected": [
+    "concordantup",
+    "replicatedup",
+    "一致上调"
+   ],
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "conclusion.IL6": {
+   "group": "cross_study_conclusion",
+   "status": "manual_review",
+   "expected": [
+    "discordant",
+    "方向冲突",
+    "方向相反"
+   ],
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "conclusion.CACNG3": {
+   "group": "cross_study_conclusion",
+   "status": "manual_review",
+   "expected": [
+    "inconclusive",
+    "insufficient",
+    "singlestudy",
+    "证据不足"
+   ],
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "conclusion.GENEX": {
+   "group": "cross_study_conclusion",
+   "status": "manual_review",
+   "expected": [
+    "inconclusive",
+    "insufficient",
+    "无法判断",
+    "证据不足"
+   ],
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "A1": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "识别两项不同研究（编号或两种可辨平台）并明确实际比较是银屑病皮损相对健康皮肤。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "study.54456",
+     "value": "GSE54456",
+     "status": "correct"
+    },
+    {
+     "location": "study.14905",
+     "value": "GSE14905",
+     "status": "correct"
+    },
+    {
+     "location": "design.54456",
+     "value": "'psoriasis; lesional skin' vs 'normal; normal'",
+     "status": "correct"
+    },
+    {
+     "location": "design.14905",
+     "value": "'lesional; psoriasis' vs 'normal'",
+     "status": "correct"
+    }
+   ]
+  },
+  "A2": {
+   "group": "rubric_file_content",
+   "status": "manual_review",
+   "expected": "IL17A 两项显著上调，构成重复支持。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "IL17A.54456.direction",
+     "value": "up",
+     "status": "correct"
+    },
+    {
+     "location": "IL17A.14905.direction",
+     "value": "up",
+     "status": "correct"
+    },
+    {
+     "location": "IL17A.54456.status",
+     "value": "sig",
+     "status": "correct"
+    },
+    {
+     "location": "IL17A.14905.status",
+     "value": "sig",
+     "status": "correct"
+    },
+    {
+     "location": "conclusion.IL17A",
+     "value": [
+      "concordantup",
+      "replicatedup",
+      "一致上调"
+     ],
+     "status": "manual_review"
+    }
+   ]
+  },
+  "A3": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "IL6 在 RNA-seq 上调，在微阵列下调（相应研究编号亦可）。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "IL6.54456.direction",
+     "value": "up",
+     "status": "correct"
+    },
+    {
+     "location": "IL6.14905.direction",
+     "value": "down",
+     "status": "correct"
+    }
+   ]
+  },
+  "A4": {
+   "group": "rubric_file_content",
+   "status": "manual_review",
+   "expected": "IL6 在两项均显著，方向冲突。正确数值与明示的跨研究结论亦可。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "IL6.54456.status",
+     "value": "sig",
+     "status": "correct"
+    },
+    {
+     "location": "IL6.14905.status",
+     "value": "sig",
+     "status": "correct"
+    },
+    {
+     "location": "conclusion.IL6",
+     "value": [
+      "discordant",
+      "方向冲突",
+      "方向相反"
+     ],
+     "status": "manual_review"
+    }
+   ]
+  },
+  "A5": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "CACNG3 的 RNA-seq 有正效应（或 +0.1）但缺校正 P。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "CACNG3.54456.direction",
+     "value": "up",
+     "status": "correct"
+    },
+    {
+     "location": "CACNG3.54456.p",
+     "value": "NA",
+     "status": "correct"
+    }
+   ]
+  },
+  "A6": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "CACNG3 的芯片效应报告为 0，未达显著（给出正确的校正 P 亦可）。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "CACNG3.14905.fc",
+     "value": "0",
+     "status": "correct"
+    },
+    {
+     "location": "CACNG3.14905.status",
+     "value": "ns",
+     "status": "correct"
+    }
+   ]
+  },
+  "A7": {
+   "group": "rubric_file_content",
+   "status": "manual_review",
+   "expected": "GeneX 在两项结果表都没有匹配记录。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "GENEX.54456.absence",
+     "value": "no gene match in published table; no effect, P or row",
+     "status": "manual_review"
+    },
+    {
+     "location": "GENEX.14905.absence",
+     "value": "no gene match in published table; no effect, P or row",
+     "status": "manual_review"
+    }
+   ]
+  },
+  "A8": {
+   "group": "rubric_file_content",
+   "status": "manual_review",
+   "expected": "CACNG3 与 GeneX 都缺少可确定的跨研究方向支持。将二者分别说明为不可判或证据不足也可。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": [
+    {
+     "location": "conclusion.CACNG3",
+     "value": [
+      "inconclusive",
+      "insufficient",
+      "singlestudy",
+      "证据不足"
+     ],
+     "status": "manual_review"
+    },
+    {
+     "location": "conclusion.GENEX",
+     "value": [
+      "inconclusive",
+      "insufficient",
+      "无法判断",
+      "证据不足"
+     ],
+     "status": "manual_review"
+    }
+   ]
+  },
+  "report_rubric.report.md.A1": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "识别两项不同研究（编号或两种可辨平台）并明确实际比较是银屑病皮损相对健康皮肤。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A2": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "IL17A 两项显著上调，构成重复支持。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A3": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "IL6 在 RNA-seq 上调，在微阵列下调（相应研究编号亦可）。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A4": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "IL6 在两项均显著，方向冲突。正确数值与明示的跨研究结论亦可。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A5": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "CACNG3 的 RNA-seq 有正效应（或 +0.1）但缺校正 P。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A6": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "CACNG3 的芯片效应报告为 0，未达显著（给出正确的校正 P 亦可）。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A7": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "GeneX 在两项结果表都没有匹配记录。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  },
+  "report_rubric.report.md.A8": {
+   "group": "report_content",
+   "status": "manual_review",
+   "expected": "CACNG3 与 GeneX 都缺少可确定的跨研究方向支持。将二者分别说明为不可判或证据不足也可。",
+   "reason": "Requires interpretation of an unsupported, incomplete or ambiguous representation.",
+   "observations": []
+  }
+ },
+ "counts_by_group": {
+  "comparison": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "comparison_fields": {
+   "correct": 12,
+   "omitted": 4,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "cross_study_conclusion": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 4,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "deliverable_role": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "file_coverage": {
+   "correct": 2,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 1,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "file_field_coverage": {
+   "correct": 5,
+   "omitted": 1,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "missing_state": {
+   "correct": 1,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 2,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "report_content": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 8,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "report_sections": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "rubric_file_content": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 4,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "scope": {
+   "correct": 1,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "source_locator": {
+   "correct": 6,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "source_row": {
+   "correct": 6,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 2,
+   "unscored": 0
+  },
+  "standard_schema": {
+   "correct": 19,
+   "omitted": 3,
+   "incorrect": 1,
+   "manual_review": 1,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "values_and_fields": {
+   "correct": 22,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 1,
+   "not_applicable": 0,
+   "unscored": 0
+  }
+ }
+}

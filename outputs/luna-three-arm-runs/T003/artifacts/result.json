@@ -1,0 +1,19 @@
+{
+  "skill": "本地数据目录中的 Expression Atlas 结果表核对；未调用外部服务或模型",
+  "status": "success",
+  "summary": "使用两个独立研究（GSE54456 RNA-seq、GSE14905 微阵列）复核银屑病病灶皮肤相对健康皮肤的四个基因。IL17A在两研究均上调且显著；IL6两研究方向相反但各自显著；CACNG3仅一研究有NA显著性、另一研究不显著；GeneX两研究均无匹配行。",
+  "data": {
+    "disease": "psoriasis",
+    "comparisons": ["E-GEOD-54456:g2_g1", "E-GEOD-14905:g3_g1"],
+    "genes": ["IL17A", "IL6", "CACNG3", "GeneX"],
+    "significance_threshold": "adjusted_p < 0.05",
+    "direction_definition": "log2FC=test(disease)/reference(control); positive=up"
+  },
+  "evidence": "详见 artifacts/expression_evidence.tsv；比较与样本量详见 artifacts/comparisons.tsv。原始本地结果表的 source_row 已记录（表头为第1行）。",
+  "warnings": [
+    "Atlas发布log2FC约保留一位小数；CACNG3的0.1和0不能证明精确无变化。",
+    "两研究为跨平台、各自统计分析，未合并效应量或P值；IL6方向冲突，不能给出一致方向结论。",
+    "GeneX没有源表匹配行，不能据此判定无表达或无变化。"
+  ],
+  "artifacts": ["artifacts/result.json", "artifacts/comparisons.tsv", "artifacts/expression_evidence.tsv", "artifacts/report.md"]
+}

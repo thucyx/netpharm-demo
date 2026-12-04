@@ -1,0 +1,15 @@
+\begin{table*}[t]\centering\small
+\caption{每组十场会话的资源用量。单场中位数取组内排序后中间两场的平均值。}\label{tab:luna-usage}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{\ablationterm{有skill}} & \multicolumn{2}{c}{\ablationterm{无skill（附交付清单）}} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+指标 & 十场合计 & 单场中位数 & 十场合计 & 单场中位数 \\\midrule
+总 token & 2,460,857 & 242,045 & 4,009,368 & 378,498 \\
+输入 token & 2,445,466 & 240,476.5 & 3,974,809 & 375,080.5 \\
+其中缓存输入 & 2,280,832 & 228,864 & 3,831,680 & 361,792 \\
+其中未缓存输入 & 164,634 & 12,361 & 143,129 & 12,720.5 \\
+输出 token & 15,391 & 1,530.5 & 34,559 & 3,303 \\
+任务耗时（秒） & 542.563 & 50.589 & 961.704 & 93.5815 \\
+\bottomrule\end{tabular*}\end{table*}
+
+以\ablationterm{无skill（附交付清单）}组的十场合计为基准，\ablationterm{有skill}组的总 token 少 38.6\%，任务耗时少 43.6\%。逐对比较，\ablationterm{有skill}组在 10/10 对中总 token 更少，在 10/10 对中用时更短。总 token 差额主要来自缓存输入。\ablationterm{有skill}组的未缓存输入反而多 21,505 token。会话时长包含模型响应和工具执行，现有记录无法将时间差归因到某一步，也无法据此换算实际费用。

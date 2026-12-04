@@ -1,0 +1,16 @@
+{
+  "query": "IL6",
+  "selection": "E-GEOD-14905:g3_g1",
+  "disease": "psoriasis",
+  "tissue": "skin",
+  "comparison": "'lesional; psoriasis' vs 'normal'",
+  "direction": "lesional psoriasis vs healthy normal",
+  "result": {
+    "gene_id": "ENSG00000136244",
+    "gene_symbol": "IL6",
+    "log2fc": "-1.3",
+    "adjusted_p": "0.000871911796266178",
+    "source_row": "6851",
+    "design_element": "205207_at"
+  }
+}

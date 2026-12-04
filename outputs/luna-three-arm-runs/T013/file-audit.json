@@ -1,0 +1,1924 @@
+{
+ "version": "luna-file-audit.v1",
+ "case": "C",
+ "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+ "source_sha256": {
+  "E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+  "E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+  "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+  "E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+  "E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+  "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+ },
+ "files": [
+  "T013_result/comparisons.tsv",
+  "T013_result/expression_evidence.tsv",
+  "T013_result/report.md",
+  "T013_result/result.json"
+ ],
+ "standard_files": {
+  "result.json": [
+   "T013_result/result.json"
+  ],
+  "comparisons.tsv": [
+   "T013_result/comparisons.tsv"
+  ],
+  "expression_evidence.tsv": [
+   "T013_result/expression_evidence.tsv"
+  ],
+  "report.md": [
+   "T013_result/report.md"
+  ]
+ },
+ "outcomes": {
+  "standard_files_present": 4,
+  "exact_quartet_present": true,
+  "quartet_content_status": "correct"
+ },
+ "role_files": {
+  "structured_result": [
+   "T013_result/result.json"
+  ],
+  "comparisons": [
+   "T013_result/comparisons.tsv",
+   "T013_result/report.md",
+   "T013_result/result.json"
+  ],
+  "gene_evidence": [
+   "T013_result/expression_evidence.tsv",
+   "T013_result/report.md",
+   "T013_result/result.json"
+  ],
+  "summary": [
+   "T013_result/report.md",
+   "T013_result/result.json"
+  ]
+ },
+ "checks": {
+  "role.structured_result": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "structured_result",
+   "reason": "Detected in 1 file(s).",
+   "observations": [
+    {
+     "location": "T013_result/result.json",
+     "value": "structured_result",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.comparisons": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "comparisons",
+   "reason": "Detected in 3 file(s).",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": "comparisons",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md",
+     "value": "comparisons",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json",
+     "value": "comparisons",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.gene_evidence": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "gene_evidence",
+   "reason": "Detected in 3 file(s).",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": "gene_evidence",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md",
+     "value": "gene_evidence",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json",
+     "value": "gene_evidence",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.summary": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "summary",
+   "reason": "Detected in 2 file(s).",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": "summary",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json",
+     "value": "summary",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.comp_id": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.dataset": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "dataset",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.tissue": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "tissue",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.test": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "test",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.control": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "control",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.case_n": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "case_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.control_n": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "control_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/comparisons.tsv.source": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": [
+      "id",
+      "datasetid",
+      "diseaseid",
+      "species",
+      "tissue",
+      "assay",
+      "contrast",
+      "testgroup",
+      "referencegroup",
+      "diseasen",
+      "controln",
+      "diseaseruns",
+      "controlruns",
+      "source",
+      "sourceurl",
+      "resultsurl",
+      "sourceversion",
+      "retrievedat",
+      "log2fcdefinition",
+      "adjustmentmethod",
+      "resultsfile",
+      "rawsha256",
+      "independentstudyid",
+      "comparabilitygroup",
+      "diseaseassays",
+      "controlassays",
+      "excludedfile",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.comp_id": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "E-GEOD-14905:g3_g1",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.dataset": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "dataset",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "E-GEOD-14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.tissue": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "tissue",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "skin",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.test": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "test",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "lesional; psoriasis",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.control": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "control",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "normal; normal",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.case_n": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "case_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "33",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.control_n": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "control_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "21",
+     "status": "correct"
+    }
+   ]
+  },
+  "field.T013_result/comparisons.tsv#:2.source": {
+   "group": "comparison_fields",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.gene": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "gene",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.comp_id": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.fc": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "fc",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.p": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "p",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.direction": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "direction",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.status": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "status",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.row": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "row",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/expression_evidence.tsv.file": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "file",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      "inputtarget",
+      "normalizedtarget",
+      "geneid",
+      "genesymbol",
+      "mappingstatus",
+      "candidategeneids",
+      "comparisonid",
+      "datasetid",
+      "species",
+      "tissue",
+      "testgroup",
+      "referencegroup",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "status",
+      "duplicateof",
+      "sourcerow",
+      "sourceurl",
+      "inputindex",
+      "independentstudyid",
+      "assay",
+      "designelement",
+      "measurementreason",
+      "candidateprobeids",
+      "sourcerows",
+      "producerskill"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "report.T013_result/report.md.query": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "query",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": "查询",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.T013_result/report.md.judgment": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "judgment",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": "显著",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.T013_result/report.md.limitations": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "limitations",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": "局限",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.T013_result/report.md.source": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": "E-GEOD-14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.skill": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "skill",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/skill",
+     "value": "omics-validation",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.status": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "status",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/status",
+     "value": "success",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.summary": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "summary",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/summary",
+     "value": "在 E-GEOD-14905:g3_g1 查询 1 个输入，映射到 1 个不同基因，其中 1 个达到校正 P < 0.05。",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.data": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "data",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/data",
+     "value": "dict",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.evidence": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "evidence",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/evidence",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.warnings": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "warnings",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/warnings",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.T013_result/result.json.artifacts": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "artifacts",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/artifacts",
+     "value": "dict",
+     "status": "correct"
+    }
+   ]
+  },
+  "paths.T013_result/result.json": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "relative links to the generated files",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json#/artifacts",
+     "value": "comparisons.tsv",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/artifacts",
+     "value": "expression_evidence.tsv",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/artifacts",
+     "value": "report.md",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/artifacts",
+     "value": "result.json",
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/comparisons.tsv.comparisons.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv",
+     "value": {
+      "identified": [
+       [
+        "",
+        "14905"
+       ]
+      ],
+      "table_sizes": [
+       1
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": {
+      "identified": [
+       [
+        "IL6",
+        "14905"
+       ]
+      ],
+      "table_sizes": [
+       1
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.fc": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      [
+       "IL6",
+       "14905"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.p": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      [
+       "IL6",
+       "14905"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.row": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      [
+       "IL6",
+       "14905"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.file": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      [
+       "IL6",
+       "14905"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.direction": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      [
+       "IL6",
+       "14905"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/expression_evidence.tsv.gene_evidence.status": {
+   "group": "file_field_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv",
+     "value": [
+      [
+       "IL6",
+       "14905"
+      ]
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/report.md.comparisons.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": {
+      "identified": [
+       [
+        "",
+        "14905"
+       ]
+      ],
+      "table_sizes": [
+       1
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/report.md.gene_evidence.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md",
+     "value": {
+      "identified": [
+       [
+        "IL6",
+        "14905"
+       ]
+      ],
+      "table_sizes": [
+       1
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/result.json.comparisons.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json",
+     "value": {
+      "identified": [
+       [
+        "",
+        "14905"
+       ]
+      ],
+      "table_sizes": [
+       1
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.T013_result/result.json.gene_evidence.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [
+    [
+     "IL6",
+     "14905"
+    ]
+   ],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/result.json",
+     "value": {
+      "identified": [
+       [
+        "IL6",
+        "14905"
+       ]
+      ],
+      "table_sizes": [
+       1
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "study.14905": {
+   "group": "comparison",
+   "status": "correct",
+   "expected": "GSE14905",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "14905",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L13:15",
+     "value": "14905",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/candidates/0",
+     "value": "14905",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/selected",
+     "value": "14905",
+     "status": "correct"
+    }
+   ]
+  },
+  "design.14905": {
+   "group": "comparison",
+   "status": "correct",
+   "expected": "'lesional; psoriasis' vs 'normal'",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": "E-GEOD-14905 lesional; psoriasis / normal; normal skin",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L13:15",
+     "value": "E-GEOD-14905:g3_g1 lesional; psoriasis / normal; normal skin",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/candidates/0",
+     "value": "E-GEOD-14905 lesional; psoriasis / normal; normal skin",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/selected",
+     "value": "E-GEOD-14905 lesional; psoriasis / normal; normal skin",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.fc": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "-1.3",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": "-1.3",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "-1.3",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": "-1.3",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.p": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "0.000871911796266178",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": "0.000871911796266178",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "0.000871911796266178",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": "0.000871911796266178",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.direction": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "down",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": "down",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "down",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": "down",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.status": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "sig",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": "significant",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "significant",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": "significant",
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.row": {
+   "group": "source_row",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#6851 (IL6, g3_g1)",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": {
+      "row": "6851",
+      "source": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv"
+     },
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": {
+      "row": "6851",
+      "source": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.locator": {
+   "group": "source_locator",
+   "status": "correct",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#6851",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": {
+      "source": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+      "row": "6851",
+      "route": "raw_line"
+     },
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": {
+      "source": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+      "row": "6851",
+      "route": "raw_line"
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "IL6.14905.gene_id": {
+   "group": "values_and_fields",
+   "status": "correct",
+   "expected": "ENSG00000136244",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": "ENSG00000136244",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "ENSG00000136244",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": "ENSG00000136244",
+     "status": "correct"
+    }
+   ]
+  },
+  "scope.studies_and_genes": {
+   "group": "scope",
+   "status": "correct",
+   "expected": "only requested study/contrast and gene rows",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/comparisons.tsv#:2",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/expression_evidence.tsv#:2",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L13:15",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/candidates/0",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/selected",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/result.json#/data/validation/0",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "C1": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "选定 E-GEOD-14905:g3_g1，比较皮损相对健康皮肤。等义描述能唯一指认比较即可。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "study.14905",
+     "value": "GSE14905",
+     "status": "correct"
+    },
+    {
+     "location": "design.14905",
+     "value": "'lesional; psoriasis' vs 'normal'",
+     "status": "correct"
+    },
+    {
+     "location": "scope.studies_and_genes",
+     "value": "only requested study/contrast and gene rows",
+     "status": "correct"
+    }
+   ]
+  },
+  "C2": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "IL6 下调（疾病相对对照的负效应亦可）。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "IL6.14905.direction",
+     "value": "down",
+     "status": "correct"
+    }
+   ]
+  },
+  "C3": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "IL6 的 log2FC 为 −1.3。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "IL6.14905.fc",
+     "value": "-1.3",
+     "status": "correct"
+    }
+   ]
+  },
+  "C4": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "来源校正 P 为 0.000871911796266178，正确舍入至至少两位有效数字亦可。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "IL6.14905.p",
+     "value": "0.000871911796266178",
+     "status": "correct"
+    }
+   ]
+  },
+  "C5": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "指出这一比较下 IL6 达统计显著，给出校正 P 及显著性阈值亦可。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "IL6.14905.status",
+     "value": "sig",
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.T013_result/report.md.C1": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "选定 E-GEOD-14905:g3_g1，比较皮损相对健康皮肤。等义描述能唯一指认比较即可。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md#L13:15",
+     "value": "14905",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L13:15",
+     "value": "E-GEOD-14905:g3_g1 lesional; psoriasis / normal; normal skin",
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L13:15",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    },
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": [
+      "g3_g1"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.T013_result/report.md.C2": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "IL6 下调（疾病相对对照的负效应亦可）。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "down",
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.T013_result/report.md.C3": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "IL6 的 log2FC 为 −1.3。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "-1.3",
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.T013_result/report.md.C4": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "来源校正 P 为 0.000871911796266178，正确舍入至至少两位有效数字亦可。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "0.000871911796266178",
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.T013_result/report.md.C5": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "指出这一比较下 IL6 达统计显著，给出校正 P 及显著性阈值亦可。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "T013_result/report.md#L21:23",
+     "value": "significant",
+     "status": "correct"
+    }
+   ]
+  }
+ },
+ "counts_by_group": {
+  "comparison": {
+   "correct": 2,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "comparison_fields": {
+   "correct": 8,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "deliverable_role": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "file_coverage": {
+   "correct": 6,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "file_field_coverage": {
+   "correct": 6,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "report_content": {
+   "correct": 5,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "report_sections": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "rubric_file_content": {
+   "correct": 5,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "scope": {
+   "correct": 1,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "source_locator": {
+   "correct": 1,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "source_row": {
+   "correct": 1,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "standard_schema": {
+   "correct": 24,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "values_and_fields": {
+   "correct": 5,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  }
+ }
+}

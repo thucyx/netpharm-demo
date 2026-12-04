@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "claims": 4,
+  "facts": 14,
+  "checks": [
+    {
+      "claim": "C01",
+      "input_target": "IL17A",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "field": "log2fc",
+      "passed": true
+    },
+    {
+      "claim": "C01",
+      "input_target": "IL17A",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "field": "adjusted_p",
+      "passed": true
+    },
+    {
+      "claim": "C01",
+      "input_target": "IL17A",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "log2fc",
+      "passed": true
+    },
+    {
+      "claim": "C01",
+      "input_target": "IL17A",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "adjusted_p",
+      "passed": true
+    },
+    {
+      "claim": "C02",
+      "input_target": "IL6",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "field": "log2fc",
+      "passed": true
+    },
+    {
+      "claim": "C02",
+      "input_target": "IL6",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "field": "adjusted_p",
+      "passed": true
+    },
+    {
+      "claim": "C02",
+      "input_target": "IL6",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "log2fc",
+      "passed": true
+    },
+    {
+      "claim": "C02",
+      "input_target": "IL6",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "adjusted_p",
+      "passed": true
+    },
+    {
+      "claim": "C03",
+      "input_target": "CACNG3",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "field": "log2fc",
+      "passed": true
+    },
+    {
+      "claim": "C03",
+      "input_target": "CACNG3",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "log2fc",
+      "passed": true
+    },
+    {
+      "claim": "C03",
+      "input_target": "CACNG3",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "adjusted_p",
+      "passed": true
+    },
+    {
+      "claim": "C03",
+      "input_target": "CACNG3",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "status",
+      "passed": true
+    },
+    {
+      "claim": "C04",
+      "input_target": "GeneX",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "field": "status",
+      "passed": true
+    },
+    {
+      "claim": "C04",
+      "input_target": "GeneX",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "field": "status",
+      "passed": true
+    }
+  ],
+  "report_sha256": "c50eaab86cf2eda06cce7372b77828ef217b77c12b871ac1c2e09b28f0db0f84",
+  "scope": "自动核对已登记声明的来源值和报告原句；不代替未登记事实与科学推理审核"
+}

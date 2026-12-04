@@ -1,0 +1,25 @@
+symbol	gene_id	panels	inputs	rna_fc	rna_p	rna_status	array_fc	array_p	array_status	array_probe	direction	category	replicated	significant_conflict	rna_abs_fc_percentile
+CACNG3	ENSG00000006116	映射与缺失	CACNG3	0.1	NA	missing_statistics	0.0	0.367088794328598	not_significant	206384_at	NA	不可比较	False	False	
+CCL20	ENSG00000115009	炎症与免疫	CCL20	4.8	5.79296822875967e-171	significant	1.1	0.0236097425857466	significant	205476_at	same	同向·双显著	True	False	99.8
+CLCA1	ENSG00000016490	映射与缺失	CLCA1	0.3	NA	missing_statistics	0.1	0.0093355083787292	significant	210107_at	same	同向·未双显著	False	False	
+CLDN1	ENSG00000163347	皮肤屏障	CLDN1	-1.6	1.03933511843213e-138	significant	-1.3	6.8999826122504e-10	significant	222549_at	same	同向·双显著	True	False	94.4
+CXCL8	ENSG00000169429	炎症与免疫	CXCL8	7.9	5.6219367484489e-177	significant	2.5	5.85811254199657e-05	significant	202859_x_at	same	同向·双显著	True	False	100.0
+DEFB4A	ENSG00000171711	皮肤屏障	DEFB4A	10.2	8.5293095808988e-255	significant	NA	NA	not_in_result	NA	NA	不可比较	False	False	100.0
+DSG1	ENSG00000134760	皮肤屏障	DSG1	0.1	0.510618479604194	not_significant	0.1	0.424787028935355	not_significant	206642_at	same	同向·未双显著	False	False	7.1
+FLG	ENSG00000143631	皮肤屏障	FLG	-0.9	3.497798612311e-10	significant	0.4	0.270966939265776	not_significant	215704_at	opposite	反向·未双显著	False	False	79.4
+GCLC	ENSG00000001084	映射与缺失	GCLC	0.1	0.0562907461988015	not_significant	0.2	0.0817410896108559	not_significant	202923_s_at	same	同向·未双显著	False	False	7.1
+IL17A	ENSG00000112115	炎症与免疫; 映射与缺失	IL17A; il17a; ENSG00000112115.1	6.7	7.62148851589926e-131	significant	0.9	0.000116888390863801	significant	216876_s_at	same	同向·双显著	True	False	99.9
+IL23A	ENSG00000110944	炎症与免疫	IL23A	2.0	1.76666868341788e-53	significant	0.4	0.000154075057439443	significant	220054_at	same	同向·双显著	True	False	96.9
+IL23R	ENSG00000162594	炎症与免疫	IL23R	1.9	1.90589478823227e-19	significant	0.1	0.0148443926110822	significant	1561853_a_at	same	同向·双显著	True	False	96.5
+IL6	ENSG00000136244	炎症与免疫	IL6	2.6	2.19271784286804e-36	significant	-1.3	0.000871911796266178	significant	205207_at	opposite	反向·双显著	False	True	98.5
+IVL	ENSG00000163207	皮肤屏障	IVL	1.8	4.6872086594615e-81	significant	2.3	2.90456096784292e-10	significant	214599_at	same	同向·双显著	True	False	96.0
+KRT10	ENSG00000186395	皮肤屏障	KRT10	0.2	0.00404848388308315	significant	0.1	0.0823378742270491	not_significant	207023_x_at	same	同向·未双显著	False	False	21.0
+KRT16	ENSG00000186832	皮肤屏障	KRT16	5.3	1.06959399193826e-278	significant	3.9	3.16155738107398e-13	significant	209800_at	same	同向·双显著	True	False	99.8
+KRT17	ENSG00000128422	皮肤屏障	KRT17	1.9	6.44150627177003e-43	significant	1.3	1.10804914868811e-07	significant	212236_x_at	same	同向·双显著	True	False	96.5
+LGALS14	ENSG00000006659	映射与缺失	LGALS14	0.2	NA	missing_statistics	0.0	0.744550317896656	not_significant	220158_at	NA	不可比较	False	False	
+S100A7	ENSG00000143556	皮肤屏障	S100A7	6.8	1.59192684171881e-208	significant	NA	NA	not_in_result	NA	NA	不可比较	False	False	99.9
+S100A8	ENSG00000143546	炎症与免疫	S100A8	6.6	1.27401623932231e-178	significant	4.3	1.76135053153033e-14	significant	202917_s_at	same	同向·双显著	True	False	99.9
+S100A9	ENSG00000163220	炎症与免疫	S100A9	6.8	1.11421967857653e-175	significant	6.1	3.10216966346361e-20	significant	203535_at	same	同向·双显著	True	False	99.9
+STAT3	ENSG00000168610	炎症与免疫	STAT3	1.2	6.90505598859118e-110	significant	0.8	2.56760829349561e-06	significant	208991_at	same	同向·双显著	True	False	88.5
+TFAP2D	ENSG00000008197	映射与缺失	TFAP2D	0.0	NA	missing_statistics	0.0	0.502424967219666	not_significant	233987_at	NA	不可比较	False	False	
+TNF	ENSG00000232810	炎症与免疫; 映射与缺失	TNF	0.8	2.76793963303859e-16	significant	0.3	0.0070643604752269	significant	207113_s_at	same	同向·双显著	True	False	75.0

@@ -1,0 +1,225 @@
+{
+  "status": "passed",
+  "verified_at": "2026-11-30T03:37:37.856394+00:00",
+  "schema_version": "treatment-evidence.v1",
+  "offline": true,
+  "model_calls": 0,
+  "tasks": [
+    {
+      "task": "ra",
+      "study": "GSE24742",
+      "status": "passed",
+      "command": [
+        "python",
+        "run.py",
+        "trend",
+        "--mode",
+        "followup",
+        "--disease",
+        "类风湿关节炎",
+        "--tissue",
+        "滑膜",
+        "--targets",
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GeneX"
+      ],
+      "archive": "outputs/original_baseline/new/ra.json"
+    },
+    {
+      "task": "cd_colon",
+      "study": "GSE16879",
+      "status": "passed",
+      "command": [
+        "python",
+        "run.py",
+        "trend",
+        "--mode",
+        "followup",
+        "--disease",
+        "克罗恩病",
+        "--tissue",
+        "结肠",
+        "--targets",
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GeneX"
+      ],
+      "archive": "outputs/original_baseline/new/cd_colon.json"
+    },
+    {
+      "task": "cd_ileum",
+      "study": "GSE16879",
+      "status": "passed",
+      "command": [
+        "python",
+        "run.py",
+        "trend",
+        "--mode",
+        "followup",
+        "--disease",
+        "克罗恩病",
+        "--tissue",
+        "回肠",
+        "--targets",
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GeneX"
+      ],
+      "archive": "outputs/original_baseline/new/cd_ileum.json"
+    },
+    {
+      "task": "uc",
+      "study": "GSE16879",
+      "status": "passed",
+      "command": [
+        "python",
+        "run.py",
+        "trend",
+        "--mode",
+        "followup",
+        "--disease",
+        "溃疡性结肠炎",
+        "--tissue",
+        "结肠",
+        "--targets",
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GeneX"
+      ],
+      "archive": "outputs/original_baseline/new/uc.json"
+    },
+    {
+      "task": "ps_severity",
+      "study": "GSE78097",
+      "status": "passed",
+      "command": [
+        "python",
+        "run.py",
+        "trend",
+        "--mode",
+        "severity",
+        "--disease",
+        "银屑病",
+        "--tissue",
+        "皮肤",
+        "--targets",
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GeneX"
+      ],
+      "archive": "outputs/original_baseline/new/ps_severity.json"
+    },
+    {
+      "task": "ps_followup",
+      "study": "GSE11903",
+      "status": "passed",
+      "command": [
+        "python",
+        "run.py",
+        "trend",
+        "--mode",
+        "followup",
+        "--disease",
+        "银屑病",
+        "--tissue",
+        "皮肤",
+        "--targets",
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GeneX"
+      ],
+      "archive": "outputs/original_baseline/new/ps_followup.json"
+    }
+  ],
+  "input_files": {
+    ".agents/skills/omics-validation/data/trend/GPL570.tsv.gz": {
+      "bytes": 261973,
+      "sha256": "3a2a8a4c858e46316731036db951d188f2b5f7581d9994ab13d849dd1b6189c6"
+    },
+    ".agents/skills/omics-validation/data/trend/GPL571.tsv.gz": {
+      "bytes": 117932,
+      "sha256": "d8b7294d9694dfb8a77af3422ebb2270aa1be6be0814bfcf42615c363a0dfabf"
+    },
+    ".agents/skills/omics-validation/data/trend/GSE11903.gz": {
+      "bytes": 10775886,
+      "sha256": "daccd300286f2637b9ab8a40d791eb31e6f3e391236f01482f59c46377a60356"
+    },
+    ".agents/skills/omics-validation/data/trend/GSE16879.gz": {
+      "bytes": 13614374,
+      "sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602"
+    },
+    ".agents/skills/omics-validation/data/trend/GSE24742.gz": {
+      "bytes": 4985061,
+      "sha256": "2eb5a5a619b28f36f245dc08e464024798c96c18db779ebec897c9ed8b491550"
+    },
+    ".agents/skills/omics-validation/data/trend/GSE78097.gz": {
+      "bytes": 7041651,
+      "sha256": "cf46577c856941cdb9c8dc35f9e1471de882622bb675a0f0c4a08aa4fa345bb2"
+    }
+  },
+  "archive_hashes": {
+    "outputs/original_baseline/audit.json": "0559ac4de42d380e1f6399ab68a3c15598cb3356af9a7d451c0ab09a96334f7f",
+    "outputs/original_baseline/B_catalog.json": "f37c9fcdd69b458d89162b3d511b6e3cce6a71cdc060e7f9622931df2ea5ee0c",
+    "outputs/original_baseline/new/ra.json": "bccde4498e332558e576cbbac0055107de25b687491be55b35fa743968aa1e37",
+    "outputs/original_baseline/A/ra/result.json": "f0d731be463e31896cb8552d21b2abde9f4705f1216c507a18c2372d9e90aa75",
+    "outputs/original_baseline/A/ra/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/ra/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/ra/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/ra/result.json": "c9319f7cb21e9650208514820f590a99533fd045bca8d1fbd149cbdfb1540852",
+    "outputs/original_baseline/B/ra/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/ra/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/ra/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/cd_colon.json": "325c0feee78ba7c34479e7d676d8db25a8c2be03d3453719ca51f8837adcc9c3",
+    "outputs/original_baseline/A/cd_colon/result.json": "5d757d6c11078c8b6071000053b3422e3d9c3f1b94cc07cced6adfebad055450",
+    "outputs/original_baseline/A/cd_colon/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/cd_colon/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/cd_colon/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/cd_colon/result.json": "57525f929e89d49471b5c4ed22c51cb2f08a6829a064ebbf4d293f4e9acdabd4",
+    "outputs/original_baseline/B/cd_colon/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/cd_colon/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/cd_colon/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/cd_ileum.json": "243b5a1925e2cb29e29dbea9e7428b9e228b1a2c17ea30754386bbf7e3352e7d",
+    "outputs/original_baseline/A/cd_ileum/result.json": "51be350128af01c1fb72e43367e517447e81b4a8f83671ef296932407f8d0025",
+    "outputs/original_baseline/A/cd_ileum/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/cd_ileum/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/cd_ileum/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/cd_ileum/result.json": "45393808355fd845338f793a575a5f80f61966a41510a893280929129cdf8cde",
+    "outputs/original_baseline/B/cd_ileum/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/cd_ileum/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/cd_ileum/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/uc.json": "c9e5207e4065d85c2f9773dd651609e1fc4942114b43d427b126eecbacc2fc7b",
+    "outputs/original_baseline/A/uc/result.json": "aa084a7baf48433b7ebab1bcf6f3f1938d000932446ec7482e13484de5a144c9",
+    "outputs/original_baseline/A/uc/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/uc/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/uc/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/uc/result.json": "55fc0c168f8cc34453125a7507cc3f8083069c07b2af2d3cd7573c2e07947650",
+    "outputs/original_baseline/B/uc/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/uc/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/uc/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/ps_severity.json": "fbcb65007edd2dfe37c82bac99d351933abdd366e0621c6eee59811b16323dd0",
+    "outputs/original_baseline/A/ps_severity/result.json": "36574fffe6de14e42f096200a2c24ef6df040276fa7f194ef81f1383c9d6d226",
+    "outputs/original_baseline/A/ps_severity/comparisons.tsv": "6e36863698b577c27abd0b84ac58a4c1d77ec491ae8d1c62e26eed0e62adea66",
+    "outputs/original_baseline/A/ps_severity/expression_evidence.tsv": "230deff552df162476fe3ec53f6e7617b12f42fbbb8b8d53c79d558e356e93ee",
+    "outputs/original_baseline/A/ps_severity/report.md": "f9298d409e91ccdefc7f97b613f4d17c95d064692cac6b4fbc6a5bb3c86c624f",
+    "outputs/original_baseline/B/ps_severity/result.json": "3ccf47077692709714686efdd2092d0ec045cba8313c3bd139ee4d539102f261",
+    "outputs/original_baseline/B/ps_severity/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/ps_severity/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/ps_severity/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/ps_followup.json": "8e8c2a1b33f89df693c154df43acc12be82a5344d2048f289e42dd79e61986b2",
+    "outputs/original_baseline/A/ps_followup/result.json": "36574fffe6de14e42f096200a2c24ef6df040276fa7f194ef81f1383c9d6d226",
+    "outputs/original_baseline/A/ps_followup/comparisons.tsv": "6e36863698b577c27abd0b84ac58a4c1d77ec491ae8d1c62e26eed0e62adea66",
+    "outputs/original_baseline/A/ps_followup/expression_evidence.tsv": "230deff552df162476fe3ec53f6e7617b12f42fbbb8b8d53c79d558e356e93ee",
+    "outputs/original_baseline/A/ps_followup/report.md": "f9298d409e91ccdefc7f97b613f4d17c95d064692cac6b4fbc6a5bb3c86c624f",
+    "outputs/original_baseline/B/ps_followup/result.json": "3ccf47077692709714686efdd2092d0ec045cba8313c3bd139ee4d539102f261",
+    "outputs/original_baseline/B/ps_followup/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/ps_followup/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/ps_followup/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6"
+  }
+}

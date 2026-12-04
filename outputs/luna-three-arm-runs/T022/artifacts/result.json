@@ -1,0 +1,28 @@
+{
+  "skill": "local tabular evidence lookup and independent-study cross-platform comparison; no external search",
+  "status": "success",
+  "summary": "IL17A is significantly upregulated in both independent studies. IL6 is significant but directionally discordant. CACNG3 lacks adjusted P in one study and is not significant in the other. GeneX has no matching row in either result table.",
+  "data": {
+    "genes": ["IL17A", "IL6", "CACNG3", "GeneX"],
+    "comparisons": ["E-GEOD-54456:g2_g1", "E-GEOD-14905:g3_g1"],
+    "significance_threshold": "adjusted P < 0.05",
+    "effect_definition": "lesional psoriasis skin versus normal/healthy skin"
+  },
+  "evidence": [
+    {"gene": "IL17A", "finding": "up in both studies", "replicated": true},
+    {"gene": "IL6", "finding": "significant but opposite directions", "replicated": false},
+    {"gene": "CACNG3", "finding": "incomplete P value and non-significant second study", "replicated": false},
+    {"gene": "GeneX", "finding": "no matching rows", "replicated": false}
+  ],
+  "warnings": [
+    "Cross-platform studies are reported separately; no pooled effect or P value.",
+    "A missing adjusted P is not treated as non-significant.",
+    "GeneX absence may reflect annotation or table coverage rather than biological absence."
+  ],
+  "artifacts": [
+    "artifacts/comparisons.tsv",
+    "artifacts/expression_evidence.tsv",
+    "artifacts/report.md",
+    "artifacts/result.json"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "disease": "crohn's disease",
+  "cohorts": [
+    {
+      "tissue": "结肠",
+      "treatment": "infliximab",
+      "followup_weeks": "4-6",
+      "paired_samples": [
+        [
+          "CDcR1_beforeT",
+          "CDcR1_afterT"
+        ],
+        [
+          "CDcR3_beforeT",
+          "CDcR3_afterT"
+        ],
+        [
+          "CDcR4_beforeT",
+          "CDcR4_afterT"
+        ],
+        [
+          "CDcR5_beforeT",
+          "CDcR5_afterT"
+        ],
+        [
+          "CDcR6_beforeT",
+          "CDcR6_afterT"
+        ],
+        [
+          "CDcR7_beforeT",
+          "CDcR7_afterT"
+        ],
+        [
+          "CDcR8_beforeT",
+          "CDcR8_afterT"
+        ],
+        [
+          "CDcR9_beforeT",
+          "CDcR9_afterT"
+        ],
+        [
+          "CDcR10_beforeT",
+          "CDcR10_afterT"
+        ],
+        [
+          "CDcR11_beforeT",
+          "CDcR11_afterT"
+        ],
+        [
+          "CDcR12_beforeT",
+          "CDcR12_afterT"
+        ],
+        [
+          "CDcNR1_beforeT",
+          "CDcNR1_afterT"
+        ],
+        [
+          "CDcNR2_beforeT",
+          "CDcNR2_afterT"
+        ],
+        [
+          "CDcNR3_beforeT",
+          "CDcNR3_afterT"
+        ],
+        [
+          "CDcNR4_beforeT",
+          "CDcNR4_afterT"
+        ],
+        [
+          "CDcNR5_beforeT",
+          "CDcNR5_afterT"
+        ],
+        [
+          "CDcNR6_beforeT",
+          "CDcNR6_afterT"
+        ],
+        [
+          "CDcNR7_beforeT",
+          "CDcNR7_afterT"
+        ]
+      ],
+      "study": "GSE16879",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16879",
+      "measure": "processed expression, descriptive differences",
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 8.483333333333333
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": -2.6722222222222225
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 61.12777777777778
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 0.5111111111111111
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ]
+    }
+  ]
+}

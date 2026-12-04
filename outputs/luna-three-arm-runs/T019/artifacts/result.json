@@ -1,0 +1,40 @@
+{
+  "skill": "本地目录中的银屑病研究目录检索；仅列出可选研究，未进行基因查询",
+  "status": "success",
+  "summary": "发现 1 个已核查的人类皮肤 bulk RNA-seq 银屑病疾病/对照比较；等待用户选择后再查基因。",
+  "data": {
+    "condition": "psoriasis (银屑病)",
+    "comparison_count": 1,
+    "gene_query_performed": false,
+    "comparisons": [
+      {
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "dataset_id": "E-GEOD-54456",
+        "organism": "Homo sapiens",
+        "tissue": "skin",
+        "assay": "bulk_rna_seq",
+        "disease_group": "lesional skin; psoriasis",
+        "control_group": "normal; normal",
+        "disease_n": 92,
+        "control_n": 82
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "source": "data/catalog.json",
+      "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+      "comparison_id": "E-GEOD-54456:g2_g1"
+    }
+  ],
+  "warnings": [
+    "当前请求明确要求先列出研究、暂不查基因；expression_evidence.tsv 仅保留表头。",
+    "样本量按唯一 SDRF Assay Name (GSM) 计，不是测序 run 数。"
+  ],
+  "artifacts": [
+    "artifacts/result.json",
+    "artifacts/comparisons.tsv",
+    "artifacts/expression_evidence.tsv",
+    "artifacts/report.md"
+  ]
+}

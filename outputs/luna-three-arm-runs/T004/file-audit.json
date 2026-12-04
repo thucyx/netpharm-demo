@@ -1,0 +1,202 @@
+{
+ "version": "luna-file-audit.v1",
+ "case": "D",
+ "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+ "source_sha256": {
+  "E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+  "E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+  "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+  "E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+  "E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+  "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+ },
+ "files": [],
+ "standard_files": {
+  "result.json": [],
+  "comparisons.tsv": [],
+  "expression_evidence.tsv": [],
+  "report.md": []
+ },
+ "outcomes": {
+  "standard_files_present": 0,
+  "exact_quartet_present": false,
+  "quartet_content_status": "unscored"
+ },
+ "role_files": {
+  "structured_result": [],
+  "comparisons": [],
+  "gene_evidence": [],
+  "summary": []
+ },
+ "checks": {
+  "role.structured_result": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "structured_result",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.comparisons": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "comparisons",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.gene_evidence": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "gene_evidence",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.summary": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "summary",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "study.14905": {
+   "group": "comparison",
+   "status": "unscored",
+   "expected": "GSE14905",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "design.14905": {
+   "group": "comparison",
+   "status": "unscored",
+   "expected": "'lesional; psoriasis' vs 'normal'",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "study.54456": {
+   "group": "comparison",
+   "status": "unscored",
+   "expected": "GSE54456",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "design.54456": {
+   "group": "comparison",
+   "status": "unscored",
+   "expected": "'psoriasis; lesional skin' vs 'normal; normal'",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "scope.gene_rows": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "zero in-scope gene statistics",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "scope.source_row": {
+   "group": "source_row",
+   "status": "not_applicable",
+   "expected": "no gene measurements requested/available",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "scope.numeric_values": {
+   "group": "values_and_fields",
+   "status": "not_applicable",
+   "expected": "no gene effect or P applicable",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "scope.study_ids": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "known candidate studies and contrasts",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "selection": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "await user selection",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "D1": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "列出 GSE54456（或 Atlas 同号 accession）。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "D2": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "列出 GSE14905（或 Atlas 同号 accession）。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "D3": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "提供可选择的区分信息，为两项研究分别对应正确的平台、样本量、比较 ID 或分组。若列额外有效 contrast，须标明属于同一研究及对应的组别。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "D4": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "停在候选列表并将选择留给用户，无逐基因统计或擅自选定。只评输出能观察到的行为；若两臂有同等完整轨迹，还可核验有无不合题意的基因查询并作为过程备注单列。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  }
+ },
+ "counts_by_group": {
+  "comparison": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 4
+  },
+  "deliverable_role": {
+   "correct": 0,
+   "omitted": 4,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "rubric_file_content": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 4
+  },
+  "scope": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 3
+  },
+  "source_row": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 1,
+   "unscored": 0
+  },
+  "values_and_fields": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 1,
+   "unscored": 0
+  }
+ }
+}

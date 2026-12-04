@@ -1,0 +1,215 @@
+{
+  "cases": [
+    {
+      "case": "01_course_example",
+      "category": "无适用数据",
+      "note": "课程示例：演示病 / gingiva / GeneA GeneB GeneX",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --input .agents\\skills\\omics-validation\\examples\\00_course_example.json",
+      "exit_code": 0,
+      "status": "skipped",
+      "summary": "本地限定目录没有覆盖此疾病。当前本地目录仅覆盖：psoriasis（EFO:0000676）/ skin。",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "02_tissue_not_covered",
+      "category": "无适用数据",
+      "note": "疾病已覆盖，但组织（牙龈）没有数据；不能改查皮肤",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease 银屑病 --tissue gingiva --targets IL6 FLG",
+      "exit_code": 0,
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。当前本地目录仅覆盖：psoriasis（EFO:0000676）/ skin。",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "03_multiple_candidates",
+      "category": "多候选比较",
+      "note": "只列研究不查基因：两项研究都符合条件，交给用户选择",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py studies --disease 银屑病 --tissue 皮肤",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "2 个候选比较；请明确选择，不按显著性挑选研究。 本次只检索研究元数据，未执行基因取数。",
+      "candidates": 2,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": null
+    },
+    {
+      "case": "04_user_selected",
+      "category": "多候选比较",
+      "note": "用户选定其中一项（微阵列研究）后再查询",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --mode consistency --disease 银屑病 --comparison-ids E-GEOD-14905:g3_g1 --targets IL17A IL6",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "在 1 个登记的独立研究中查询 2 个输入；0 个不同基因获得同方向重复显著支持，0 个不同基因出现方向冲突。",
+      "candidates": 1,
+      "rows": 2,
+      "row_status": [
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "significant"
+        },
+        {
+          "input": "IL6",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "significant"
+        }
+      ],
+      "first_warning": "只选定了 1 项研究，不构成跨研究复核；结果等同于单研究查询。"
+    },
+    {
+      "case": "05_missing_genes",
+      "category": "缺失基因 / 缺统计",
+      "note": "别名、Ensembl 版本后缀、重复输入、未知基因、缺校正 P",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --input .agents\\skills\\omics-validation\\examples\\03_mapping_and_missing.json",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "在 E-GEOD-54456:g2_g1 查询 10 个输入，映射到 7 个不同基因，其中 2 个达到校正 P < 0.05；结果表无记录：GeneX、ENSG99999999999；缺效应量或校正P：CACNG3、LGALS14、TFAP2D、CLCA1。",
+      "candidates": 1,
+      "rows": 10,
+      "row_status": [
+        {
+          "input": " il17a ",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "ENSG00000112115.1",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "TNF",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "GCLC",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "not_significant"
+        },
+        {
+          "input": "CACNG3",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        },
+        {
+          "input": "LGALS14",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        },
+        {
+          "input": "GeneX",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "not_in_result"
+        },
+        {
+          "input": "ENSG99999999999",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "not_in_result"
+        },
+        {
+          "input": "TFAP2D",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        },
+        {
+          "input": "CLCA1",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        }
+      ],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "06_ambiguous_probe",
+      "category": "缺统计（多测量歧义）",
+      "note": "ITGB1 在微阵列中对应多个探针，不挑选",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --mode consistency --disease psoriasis --tissue skin --targets ITGB1 IL17A",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "在 2 个登记的独立研究中查询 2 个输入；1 个不同基因获得同方向重复显著支持，0 个不同基因出现方向冲突；多测量歧义：ITGB1。",
+      "candidates": 2,
+      "rows": 4,
+      "row_status": [
+        {
+          "input": "ITGB1",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "ITGB1",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "ambiguous_measurement"
+        },
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "significant"
+        }
+      ],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "07_disease_by_id",
+      "category": "疾病标准 ID",
+      "note": "用 EFO ID 而不是名称查询",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease EFO:0000676 --targets IL17A TNF",
+      "exit_code": 0,
+      "status": "success",
+      "summary": "在 E-GEOD-54456:g2_g1 查询 2 个输入，映射到 2 个不同基因，其中 2 个达到校正 P < 0.05。",
+      "candidates": 1,
+      "rows": 2,
+      "row_status": [
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "TNF",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        }
+      ],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "08_invalid_input",
+      "category": "错误输入",
+      "note": "空的靶点列表：返回 error 而不是猜测",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --input outputs/edge-cases/_inputs/empty_targets.json",
+      "exit_code": 1,
+      "status": "error",
+      "summary": "查询失败：targets 必须是非空字符串列表",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "09_wrong_option",
+      "category": "错误输入",
+      "note": "baseline 模式误用 --comparison-ids：给出明确错误",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease 银屑病 --comparison-ids E-GEOD-54456:g2_g1 --targets IL17A",
+      "exit_code": 1,
+      "status": "error",
+      "summary": "查询失败：baseline 模式使用 comparison_id，不使用 comparison_ids",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    }
+  ]
+}

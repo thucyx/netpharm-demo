@@ -1,0 +1,73 @@
+{
+  "checkpoints": [
+    {
+      "timestamp_utc": "2026-11-22T05:26:25.414Z",
+      "input_tokens": 26179,
+      "cached_input_tokens": 25856,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 131,
+      "reasoning_output_tokens": 23,
+      "total_tokens": 26310
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:26:30.262Z",
+      "input_tokens": 52642,
+      "cached_input_tokens": 51840,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 231,
+      "reasoning_output_tokens": 31,
+      "total_tokens": 52873
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:26:34.856Z",
+      "input_tokens": 80469,
+      "cached_input_tokens": 78080,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 325,
+      "reasoning_output_tokens": 43,
+      "total_tokens": 80794
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:26:41.017Z",
+      "input_tokens": 109497,
+      "cached_input_tokens": 105728,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 447,
+      "reasoning_output_tokens": 81,
+      "total_tokens": 109944
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:26:47.341Z",
+      "input_tokens": 141544,
+      "cached_input_tokens": 134528,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 627,
+      "reasoning_output_tokens": 154,
+      "total_tokens": 142171
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:26:53.697Z",
+      "input_tokens": 177267,
+      "cached_input_tokens": 166400,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 794,
+      "reasoning_output_tokens": 170,
+      "total_tokens": 178061
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:27:03.861Z",
+      "input_tokens": 213267,
+      "cached_input_tokens": 201984,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1285,
+      "reasoning_output_tokens": 308,
+      "total_tokens": 214552
+    }
+  ],
+  "task_complete": {
+    "started_at": 1795325178,
+    "completed_at": 1795325224,
+    "duration_ms": 45995,
+    "time_to_first_token_ms": 3317
+  }
+}

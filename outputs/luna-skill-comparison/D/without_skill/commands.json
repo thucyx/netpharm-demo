@@ -1,0 +1,34 @@
+[
+  {
+    "number": 1,
+    "name": "exec",
+    "timestamp_utc": "2026-11-22T04:35:24.631Z",
+    "input": "const r = await tools.exec_command({cmd:\"Get-ChildItem -Recurse -File | Select-Object FullName,Length | Format-Table -AutoSize\",\"workdir\":\".\",\"max_output_tokens\":4000}); text(r.output);\n",
+    "observed_error": null,
+    "returned_at_utc": "2026-11-22T04:35:26.285Z"
+  },
+  {
+    "number": 2,
+    "name": "exec",
+    "timestamp_utc": "2026-11-22T04:35:29.256Z",
+    "input": "const r = await tools.exec_command({cmd:\"Get-Content -Raw data\\\\catalog.json\",\"workdir\":\".\",\"max_output_tokens\":12000}); text(r.output);\n",
+    "observed_error": null,
+    "returned_at_utc": "2026-11-22T04:35:30.942Z"
+  },
+  {
+    "number": 3,
+    "name": "exec",
+    "timestamp_utc": "2026-11-22T04:35:34.775Z",
+    "input": "const r = await tools.exec_command({cmd:\"Get-Content -Raw data\\\\catalog_replica.json; Write-Output '---FILES---'; rg --files data\",\"workdir\":\".\",\"max_output_tokens\":12000}); text(r.output);\n",
+    "observed_error": "首个目录文件名拼错；同次列出真实文件，下一次读取成功。",
+    "returned_at_utc": "2026-11-22T04:35:36.764Z"
+  },
+  {
+    "number": 4,
+    "name": "exec",
+    "timestamp_utc": "2026-11-22T04:35:39.926Z",
+    "input": "const r = await tools.exec_command({cmd:\"Get-Content -Raw data\\\\catalog_replication.json\",\"workdir\":\".\",\"max_output_tokens\":12000}); text(r.output);\n",
+    "observed_error": null,
+    "returned_at_utc": "2026-11-22T04:35:41.657Z"
+  }
+]

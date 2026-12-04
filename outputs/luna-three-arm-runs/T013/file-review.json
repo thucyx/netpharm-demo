@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+  "machine_status": "correct",
+  "traceable": true
+}

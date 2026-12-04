@@ -1,0 +1,217 @@
+{
+ "version": "luna-file-audit.v1",
+ "case": "C",
+ "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+ "source_sha256": {
+  "E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+  "E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+  "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+  "E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+  "E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+  "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+ },
+ "files": [],
+ "standard_files": {
+  "result.json": [],
+  "comparisons.tsv": [],
+  "expression_evidence.tsv": [],
+  "report.md": []
+ },
+ "outcomes": {
+  "standard_files_present": 0,
+  "exact_quartet_present": false,
+  "quartet_content_status": "unscored"
+ },
+ "role_files": {
+  "structured_result": [],
+  "comparisons": [],
+  "gene_evidence": [],
+  "summary": []
+ },
+ "checks": {
+  "role.structured_result": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "structured_result",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.comparisons": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "comparisons",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.gene_evidence": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "gene_evidence",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.summary": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "summary",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "study.14905": {
+   "group": "comparison",
+   "status": "unscored",
+   "expected": "GSE14905",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "design.14905": {
+   "group": "comparison",
+   "status": "unscored",
+   "expected": "'lesional; psoriasis' vs 'normal'",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "IL6.14905.fc": {
+   "group": "values_and_fields",
+   "status": "unscored",
+   "expected": "-1.3",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "IL6.14905.p": {
+   "group": "values_and_fields",
+   "status": "unscored",
+   "expected": "0.000871911796266178",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "IL6.14905.direction": {
+   "group": "values_and_fields",
+   "status": "unscored",
+   "expected": "down",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "IL6.14905.status": {
+   "group": "values_and_fields",
+   "status": "unscored",
+   "expected": "sig",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "IL6.14905.row": {
+   "group": "source_row",
+   "status": "unscored",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#6851 (IL6, g3_g1)",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "IL6.14905.locator": {
+   "group": "source_locator",
+   "status": "unscored",
+   "expected": "E-GEOD-14905_A-AFFY-44-analytics.tsv#6851",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "scope.studies_and_genes": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "only requested study/contrast and gene rows",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "C1": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "选定 E-GEOD-14905:g3_g1，比较皮损相对健康皮肤。等义描述能唯一指认比较即可。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "C2": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "IL6 下调（疾病相对对照的负效应亦可）。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "C3": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "IL6 的 log2FC 为 −1.3。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "C4": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "来源校正 P 为 0.000871911796266178，正确舍入至至少两位有效数字亦可。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "C5": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "指出这一比较下 IL6 达统计显著，给出校正 P 及显著性阈值亦可。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  }
+ },
+ "counts_by_group": {
+  "comparison": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 2
+  },
+  "deliverable_role": {
+   "correct": 0,
+   "omitted": 4,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "rubric_file_content": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 5
+  },
+  "scope": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 1
+  },
+  "source_locator": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 1
+  },
+  "source_row": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 1
+  },
+  "values_and_fields": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 4
+  }
+ }
+}

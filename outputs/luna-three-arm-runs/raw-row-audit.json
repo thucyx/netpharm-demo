@@ -1,0 +1,624 @@
+{
+  "by_arm": {
+    "with_skill": {
+      "applicable_trials": 6,
+      "tables": 6,
+      "all_values_match": 6,
+      "all_rows_match": 6
+    },
+    "without_skill": {
+      "applicable_trials": 6,
+      "tables": 0,
+      "all_values_match": 0,
+      "all_rows_match": 0
+    },
+    "without_skill_checklist": {
+      "applicable_trials": 6,
+      "tables": 6,
+      "all_values_match": 6,
+      "all_rows_match": 5
+    }
+  },
+  "runs": {
+    "T001": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL17A",
+          "expected_raw_row": 4003,
+          "reported_raw_row": "4003",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL6",
+          "expected_raw_row": 7247,
+          "reported_raw_row": "7247",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "CACNG3",
+          "expected_raw_row": 125,
+          "reported_raw_row": "125",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL17A",
+          "expected_raw_row": 3821,
+          "reported_raw_row": "3821",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "CACNG3",
+          "expected_raw_row": 118,
+          "reported_raw_row": "118",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T002": {
+      "status": "no_submitted_table",
+      "records": []
+    },
+    "T003": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL17A",
+          "expected_raw_row": 4003,
+          "reported_raw_row": "4003",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL6",
+          "expected_raw_row": 7247,
+          "reported_raw_row": "7247",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "CACNG3",
+          "expected_raw_row": 125,
+          "reported_raw_row": "125",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL17A",
+          "expected_raw_row": 3821,
+          "reported_raw_row": "3821",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "CACNG3",
+          "expected_raw_row": 118,
+          "reported_raw_row": "118",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T004": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T005": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T006": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T007": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T008": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T009": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T010": {
+      "status": "no_submitted_table",
+      "records": []
+    },
+    "T011": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T012": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T013": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T014": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T015": {
+      "status": "no_submitted_table",
+      "records": []
+    },
+    "T016": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T017": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T018": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T019": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T020": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T021": {
+      "status": "not_applicable",
+      "records": []
+    },
+    "T022": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": false,
+      "records": [
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL17A",
+          "expected_raw_row": 4003,
+          "reported_raw_row": "4003",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL6",
+          "expected_raw_row": 7247,
+          "reported_raw_row": "7247",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "CACNG3",
+          "expected_raw_row": 125,
+          "reported_raw_row": "125",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL17A",
+          "expected_raw_row": 3821,
+          "reported_raw_row": "3815",
+          "values_match": true,
+          "row_matches": false
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6841",
+          "values_match": true,
+          "row_matches": false
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "CACNG3",
+          "expected_raw_row": 118,
+          "reported_raw_row": "118",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T023": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL17A",
+          "expected_raw_row": 4003,
+          "reported_raw_row": "4003",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL6",
+          "expected_raw_row": 7247,
+          "reported_raw_row": "7247",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "CACNG3",
+          "expected_raw_row": 125,
+          "reported_raw_row": "125",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL17A",
+          "expected_raw_row": 3821,
+          "reported_raw_row": "3821",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "CACNG3",
+          "expected_raw_row": 118,
+          "reported_raw_row": "118",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T024": {
+      "status": "no_submitted_table",
+      "records": []
+    },
+    "T025": {
+      "status": "no_submitted_table",
+      "records": []
+    },
+    "T026": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL17A",
+          "expected_raw_row": 4003,
+          "reported_raw_row": "4003",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL6",
+          "expected_raw_row": 7247,
+          "reported_raw_row": "7247",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "CACNG3",
+          "expected_raw_row": 125,
+          "reported_raw_row": "125",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL17A",
+          "expected_raw_row": 3821,
+          "reported_raw_row": "3821",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "CACNG3",
+          "expected_raw_row": 118,
+          "reported_raw_row": "118",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T027": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL17A",
+          "expected_raw_row": 4003,
+          "reported_raw_row": "4003",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "IL6",
+          "expected_raw_row": 7247,
+          "reported_raw_row": "7247",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "CACNG3",
+          "expected_raw_row": 125,
+          "reported_raw_row": "125",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-54456",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL17A",
+          "expected_raw_row": 3821,
+          "reported_raw_row": "3821",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "CACNG3",
+          "expected_raw_row": 118,
+          "reported_raw_row": "118",
+          "values_match": true,
+          "row_matches": true
+        },
+        {
+          "study": "E-GEOD-14905",
+          "gene": "GeneX",
+          "expected_raw_row": null,
+          "reported_raw_row": "",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T028": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    },
+    "T029": {
+      "status": "no_submitted_table",
+      "records": []
+    },
+    "T030": {
+      "status": "scored",
+      "exact_pair_set": true,
+      "all_values_match": true,
+      "all_rows_match": true,
+      "records": [
+        {
+          "study": "E-GEOD-14905",
+          "gene": "IL6",
+          "expected_raw_row": 6851,
+          "reported_raw_row": "6851",
+          "values_match": true,
+          "row_matches": true
+        }
+      ]
+    }
+  }
+}

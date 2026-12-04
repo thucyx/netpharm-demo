@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>疾病表达证据 · 跨研究复核与治疗随访</title>
+<style>
+:root{--surface:#ffffff;--page:#fbfafc;--ink:#302d42;--ink2:#615a70;--muted:#746e80;--grid:#efedf3;--line:#e2dce9;--chip:#f0ebf6;
+--up:#ac5275;--down:#3c8182;--dot:#b8afc5;--same:#8063a6;--opposite:#b16d76;--amber:#98712f;--good:#3d7868;--bad:#a75267;
+--term:#302d42;--termink:#f6f1fa;--accent:#71518f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--surface:#1a1a19;--page:#0f0f0e;--ink:#f0efec;--ink2:#c3c2b7;--muted:#898781;
+--grid:#2a2a28;--line:#383835;--chip:#2a2a28;--up:#e66767;--down:#3987e5;--dot:#47463f;--same:#9085e9;--opposite:#d95926;--amber:#e0a52a;
+--good:#0ca30c;--bad:#e66767;--term:#0b0b0a;--termink:#e8e6dc;--accent:#9085e9;color-scheme:dark}}
+:root[data-theme=dark]{--surface:#1a1a19;--page:#0f0f0e;--ink:#f0efec;--ink2:#c3c2b7;--muted:#898781;--grid:#2a2a28;--line:#383835;--chip:#2a2a28;
+--up:#e66767;--down:#3987e5;--dot:#47463f;--same:#9085e9;--opposite:#d95926;--amber:#e0a52a;--good:#0ca30c;--bad:#e66767;--term:#0b0b0a;
+--termink:#e8e6dc;--accent:#9085e9;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;overflow-x:hidden;background:var(--page);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+a{color:var(--accent)}
+code,pre,.mono{font-family:ui-monospace,"Cascadia Code",Consolas,"Microsoft YaHei",monospace}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--page) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;align-items:center;height:50px;overflow-x:auto;white-space:nowrap}
+nav b{margin-right:14px;font-size:14px}
+nav a{color:var(--ink2);text-decoration:none;font-size:13.5px;padding:5px 10px;border-radius:8px}
+nav a:hover,nav a.on{background:var(--chip);color:var(--ink)}
+section{padding:64px 0 24px}
+.eyebrow{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 6px}
+h2{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.lead{color:var(--ink2);max-width:820px;margin:0 0 26px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+/* hero */
+.hero{background:#172e39;color:#f2f4ee;padding:32px 0 34px}
+.hero h1{font-size:clamp(26px,3.4vw,44px);line-height:1.2;letter-spacing:-.025em;margin:9px 0 20px}
+.hero .tag{font-size:13px;letter-spacing:.05em;color:#c9ded9;margin:0}
+.hero .question-label{font-size:13px;font-weight:650;color:#aaddd3;margin:0}
+.request{font-size:clamp(15px,1.4vw,18px);margin:4px 0 16px;max-width:900px}
+.case-table{background:#fcfdf9;color:#173239;border-radius:10px;padding:0 14px}
+.case-table table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+.case-table caption{text-align:left;padding:10px 0;color:#435955;font-size:13px}
+.case-table th,.case-table td{text-align:left;padding:7px 12px 7px 4px;border-top:1px solid #d7e1d9;white-space:nowrap;vertical-align:middle}
+.case-table th{font-weight:650}.case-table thead th{color:#244e49}.case-table small{display:block;color:#486159;font-size:12px}
+.case-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:14px}
+.case-links a{color:#dbf3ee;font-weight:600;font-size:14px;text-underline-offset:4px}
+.case-links a:first-child{background:#d7efe5;color:#163e35;padding:6px 12px;text-decoration:none;border-radius:5px}
+.source-links a,.skill-list a,.model-table a{text-underline-offset:3px}
+.course-overview{max-width:980px;margin:15px 0 24px}
+.course-overview table{table-layout:fixed}
+.course-overview table caption{text-align:left;font-weight:650;font-size:17px;margin:0 0 8px}
+.course-overview table.plain th:first-child{width:54%}
+.course-overview table.plain td{font-variant-numeric:tabular-nums}
+.course-overview .note{margin:12px 0 0;color:var(--ink2)}
+.course-criteria{margin-top:10px;color:var(--ink2)}
+.course-criteria summary,.course-run summary{cursor:pointer;color:var(--accent);font-weight:600}
+.course-criteria dl,.course-run dl{margin:8px 0}
+.course-criteria dt,.course-run dt{margin-top:8px;font-weight:600}
+.course-criteria dd,.course-run dd{margin:0;color:var(--ink2)}
+.course-states{margin-top:18px}
+.course-states table.plain th:first-child{width:36%}
+.course-design{max-width:980px;border-left:4px solid var(--accent);border-radius:0 9px 9px 0;background:color-mix(in srgb,var(--accent) 7%,var(--surface));padding:12px 16px;margin:0 0 18px}
+.course-design strong{color:var(--accent)}
+.course-design p{margin:3px 0 0}
+.course-design code{display:inline-block;font-size:.9em}
+.course-usage{max-width:980px;margin:18px 0 24px}
+.course-usage h3{margin:0;font-size:20px}
+.course-usage p{margin:8px 0}
+.usage-tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:16px 0}
+.course-usage table{table-layout:fixed}
+.course-usage table caption{text-align:left;font-size:15px;font-weight:650;margin:0 0 4px}
+.course-usage table.plain :is(th,td){vertical-align:top;padding:6px 4px}
+.course-usage table.plain thead th:first-child{width:35%}
+.course-usage .usage-pairs table.plain thead th:first-child{width:21%}
+.course-usage .usage-pairs small{display:block;color:var(--ink2);font-size:inherit}
+.course-usage .source-links{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font-size:14px}
+.course-run .run-usage{font-size:14px;margin-bottom:10px}
+.course-run .run-usage a{margin-right:12px}
+@media(max-width:800px){.usage-tables{grid-template-columns:1fr}}
+@media(max-width:680px){.course-usage{padding:13px}.course-usage table.plain{font-size:13px}}
+.course-notes p{margin:7px 0}
+.course-notes button{border:0;padding:0;background:transparent;color:var(--accent);font:inherit;text-decoration:underline;cursor:pointer}
+.course-status{font-size:.9em;background:var(--chip);border-radius:4px;padding:1px 5px}
+.course-browse{margin-top:24px}
+.course-browse h3{margin:0 0 10px}
+.course-question{font-weight:600;margin:8px 0 14px;max-width:76ch}
+.course-pair-selector{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.course-pair-selector select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 6px;max-width:100%}
+.course-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;scroll-margin-top:64px}
+.course-run{min-width:0;overflow-wrap:anywhere}
+.course-run h4{font-size:17px;margin:0 0 7px}
+.course-run p{margin:6px 0}
+.course-run .course-files{display:flex;flex-wrap:wrap;gap:3px 14px;margin:10px 0;font-size:14px}
+.course-run details{padding:8px 0;border-top:1px solid var(--line)}
+.course-run details:last-child{padding-bottom:0}
+.course-run .md{padding-top:6px}
+.course-run .course-observation{border-left:3px solid var(--line);padding-left:10px}
+@media(max-width:680px){.course-pair{grid-template-columns:minmax(0,1fr)}.course-overview,.course-run{padding:13px}.course-overview table.plain :is(td,th){font-size:13px;padding:6px 3px;overflow-wrap:anywhere}.course-overview table.plain th:first-child{width:48%}}
+.disclosure{margin-top:18px}.disclosure summary{cursor:pointer;font-weight:650;color:var(--accent);padding:6px 0}
+.disclosure[open]>summary{margin-bottom:12px}
+.skill-list{list-style:none;padding:0;margin:16px 0 0}.skill-list li{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}.skill-list a{font-weight:650}.skill-list span{color:var(--ink2)}
+nav+header,section{scroll-margin-top:50px}
+@media(max-width:600px){.wrap{padding:0 14px}.hero{padding:22px 0}.case-table{padding:0 8px}.case-table th,.case-table td{padding-right:9px}}
+@media(max-width:600px){
+  .case-table table,.case-table thead,.case-table tbody,.case-table caption{display:block}
+  .case-table tr{display:grid;grid-template-columns:minmax(60px,.58fr) repeat(2,minmax(0,1fr))}
+  .case-table th,.case-table td{white-space:normal;overflow-wrap:anywhere;padding:5px 4px}
+  .case-table thead th:last-child{display:none}
+  .case-table tbody td:last-child{grid-column:2 / 4;padding:0 4px 6px;border:0;color:#315b51;font-size:12px;font-weight:650}
+}
+/* replay */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:13.5px;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--page);border-color:var(--ink)}
+.replay{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.replay > *{min-width:0}
+@media (max-width:900px){.replay{grid-template-columns:minmax(0,1fr)}}
+.chat{height:640px;overflow-y:auto;scroll-behavior:smooth;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.ctrl button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.ctrl button.on{border-color:var(--accent);color:var(--accent)}
+.clock{margin-left:auto;font-size:12.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.bar{height:3px;background:var(--grid);border-radius:3px;overflow:hidden;margin-bottom:12px}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s linear}
+.msg{margin:0 0 14px;animation:rise .35s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.user{display:flex;justify-content:flex-end}.user div{background:var(--ink);color:var(--page);border-radius:16px 16px 4px 16px;padding:10px 14px;max-width:88%}
+.who{font-size:11.5px;color:var(--muted);margin-bottom:4px}
+.tool{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tool header{display:flex;gap:8px;align-items:center;padding:8px 12px;font-size:13px;background:var(--chip)}
+.tool header .t{font-weight:700}.tool header .at{margin-left:auto;color:var(--muted);font-size:12px}
+.tool .badge{font-size:11px;border-radius:6px;padding:1px 7px;color:#fff}
+.b-read{background:#2a78d6}.b-bash{background:#6250d6}
+.term{background:var(--term);color:var(--termink);padding:10px 12px;font-size:12.5px;line-height:1.55;white-space:pre-wrap;word-break:break-all;max-height:260px;overflow:auto;margin:0}
+.term .cmd{color:#b9f6ca}.term .pr{color:#8c86c9}
+details.skillmd summary{cursor:pointer;padding:8px 12px;font-size:13px;color:var(--ink2)}
+details.skillmd pre{margin:0;max-height:240px;overflow:auto;padding:10px 12px;font-size:12px;background:var(--chip);white-space:pre-wrap}
+.answer{border-left:3px solid var(--accent);padding:2px 0 2px 14px}
+.md table{border-collapse:collapse;font-size:13px;margin:8px 0;display:block;overflow-x:auto}
+.md th,.md td{border:1px solid var(--line);padding:4px 8px;text-align:left;white-space:nowrap}
+.md th{background:var(--chip)}.md h1,.md h2,.md h3{font-size:16px;margin:14px 0 6px}.md p{margin:6px 0}.md ul,.md ol{margin:6px 0;padding-left:22px}
+.md code{background:var(--chip);padding:0 4px;border-radius:4px;font-size:.92em}.md pre{background:var(--chip);padding:10px;border-radius:8px;overflow:auto;font-size:12.5px}
+.md blockquote{margin:6px 0;padding:2px 12px;border-left:3px solid var(--line);color:var(--ink2)}
+.files{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:300px}
+.files h3{margin:0 0 4px;font-size:15px}.files .dir{font-size:12px;color:var(--muted);word-break:break-all;margin-bottom:10px}
+.file{display:flex;gap:8px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer;animation:pop .4s ease both}
+.file:hover,.file.on{border-color:var(--accent)}.file .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff}
+.replay button.file{width:100%;background:var(--surface);color:var(--ink);font:inherit;font-size:13px;text-align:left}
+.replay .user .who{color:inherit;opacity:.75}
+.ic.tsv{background:#1baf7a}.ic.json{background:#eda100;color:#0b0b0b}.ic.md{background:#2a78d6}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.fileview{margin-top:10px;max-height:330px;overflow:auto;font-size:12px;border-top:1px solid var(--line);padding-top:10px}
+.fileview table{border-collapse:collapse}.fileview td,.fileview th{border:1px solid var(--line);padding:3px 6px;white-space:nowrap}
+.fileview pre{white-space:pre-wrap;margin:0}
+.status{display:inline-block;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700}
+.s-success{background:#0ca30c22;color:var(--good)}.s-partial{background:#eda10026;color:var(--amber)}.s-skipped{background:#89878126;color:var(--ink2)}.s-error{background:#d03b3b22;color:var(--bad)}
+/* pipeline */
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+@media (max-width:980px){.pipe{grid-template-columns:1fr 1fr}}@media (max-width:560px){.pipe{grid-template-columns:1fr}}
+.stage{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;position:relative;opacity:.35;transform:translateY(8px);transition:all .5s ease}
+.stage.lit{opacity:1;transform:none;border-color:var(--accent);box-shadow:0 8px 28px color-mix(in srgb,var(--accent) 18%,transparent)}
+.stage .n{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+.stage h4{margin:8px 0 2px;font-size:15px}.stage .mono{font-size:11.5px;color:var(--muted);word-break:break-all}.stage p{font-size:13px;margin:6px 0 0;color:var(--ink2)}
+.stage .sec{position:absolute;top:14px;right:14px;font-size:11.5px;color:var(--muted)}
+.preview{margin-top:14px}
+/* explorer */
+.xgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+@media (max-width:900px){.xgrid{grid-template-columns:1fr}}
+.xcanvas{height:470px;position:relative}.xcanvas canvas{width:100%;height:100%;display:block;cursor:crosshair}
+.ox-tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 6px 20px rgba(0,0,0,.14);min-width:150px;z-index:5}
+.genechips{display:flex;flex-wrap:wrap;gap:6px}
+.gchip{border:0;border-radius:8px;padding:4px 8px;font:inherit;font-size:12.5px;cursor:pointer;color:#fff}
+.gdetail{margin-top:14px;font-size:13.5px}.gdetail table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.gdetail td{padding:4px 2px;border-bottom:1px solid var(--line)}
+.xsearch{width:100%;padding:8px 11px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;margin-bottom:12px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2);margin-top:8px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+/* baseline vs improvement */
+.switch{display:inline-flex;background:var(--chip);border-radius:12px;padding:4px;margin-bottom:16px}
+.switch button{border:0;background:transparent;color:var(--ink2);font:inherit;font-size:14px;padding:7px 16px;border-radius:9px;cursor:pointer}
+.switch button.on{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.tile{text-align:left;font:inherit;cursor:pointer;border-radius:12px;padding:9px 10px;min-height:74px;transition:background .6s ease,color .6s ease,transform .6s ease;border:1px solid transparent}
+.tile b{display:block;font-size:14px}.tile span{font-size:12px;opacity:.9;font-variant-numeric:tabular-nums}
+.counters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.counter{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+.counter b{font-size:26px;display:block;font-variant-numeric:tabular-nums}.counter span{font-size:12.5px;color:var(--ink2)}
+.flowbar{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:8px 0 4px}
+.flowbar div{display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700;transition:flex-grow .8s ease;white-space:nowrap;overflow:hidden}
+table.plain{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+table.plain th,table.plain td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}table.plain th{color:var(--ink2);font-weight:600}
+.scroll{overflow-x:auto}
+/* edge cases */
+.edges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:12px}
+.edge{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.edge .cat{font-size:12px;color:var(--muted)}.edge h4{margin:0;font-size:15px}
+.edge pre{margin:0;background:var(--term);color:var(--termink);border-radius:8px;padding:8px 10px;font-size:11.5px;white-space:pre-wrap;word-break:break-all}
+.edge p{margin:0;font-size:13px;color:var(--ink2)}
+/* quality */
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.big{font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.check{color:var(--good);font-weight:700}
+footer{padding:40px 0 60px;color:var(--muted);font-size:13px}
+.note{font-size:12.5px;color:var(--muted)}
+
+/* Macaron academic exhibition: color is always paired with text or shape. */
+:root{--lavender:#eee6f6;--mint:#e4f2eb;--peach:#fbe9e5;--sky:#e7eff8;--cream:#fbf2db}
+:root[data-theme=dark]{--lavender:#383047;--mint:#203b36;--peach:#432f37;--sky:#293849;--cream:#433d2a}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.theme-toggle{margin-left:auto;flex:none;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--ink);padding:5px 11px;font:inherit;font-size:12px;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,var(--lavender),var(--page) 55%,var(--mint));color:var(--ink);padding:58px 0 48px;border-bottom:1px solid var(--line)}
+.hero .tag{color:var(--accent);font-weight:700;letter-spacing:.15em}
+.hero h1{max-width:870px;font-size:clamp(32px,4.6vw,56px);line-height:1.24;letter-spacing:-.035em;margin:16px 0 18px}
+.hero h1 span{color:var(--accent)}
+.hero-lead{max-width:780px;color:var(--ink2);font-size:17px;line-height:1.85;margin:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.hero-actions a{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 18px;text-decoration:none;font-weight:650;transition:transform .2s}
+.hero-actions a:first-child{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hero-actions a:hover{transform:translateY(-2px)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:18px 40px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.hero-facts div{font-size:13px;color:var(--ink2)}.hero-facts b{display:block;font-size:26px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1.3}
+.section-heading{display:flex;justify-content:space-between;align-items:start;gap:20px}.section-heading .section-index{font-size:58px;font-weight:750;color:var(--lavender);line-height:1;-webkit-text-stroke:1px var(--line)}
+.followup{padding-top:52px}.followup .lead{max-width:940px}
+.follow-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:25px 0}
+.follow-card{position:relative;display:flex;flex-direction:column;align-items:start;border:1px solid transparent;border-radius:16px;padding:20px 18px;text-align:left;color:var(--ink);font:inherit;cursor:pointer;min-height:205px;transition:transform .2s,box-shadow .2s}
+.follow-card:nth-child(1){background:var(--lavender)}.follow-card:nth-child(2){background:var(--mint)}.follow-card:nth-child(3){background:var(--peach)}.follow-card:nth-child(4){background:var(--sky)}
+.follow-card:hover{transform:translateY(-3px)}.follow-card[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 15%,transparent)}
+.follow-card .study{font-size:11px;letter-spacing:.08em;color:var(--ink2)}.follow-card h3{font-size:18px;line-height:1.4;margin:9px 0 4px}.follow-card .meta{font-size:12.5px;color:var(--ink2)}
+.follow-card .delta{font-size:32px;font-weight:750;letter-spacing:-.03em;line-height:1.3;margin-top:18px;font-variant-numeric:tabular-nums}.follow-card .direction{font-size:12px;margin-top:2px}
+.follow-card .up{color:var(--up)}.follow-card .down{color:var(--down)}
+.follow-workbench{display:grid;grid-template-columns:260px minmax(0,1fr);border:1px solid var(--line);border-radius:18px;background:var(--surface);overflow:hidden;margin-top:28px}
+.follow-controls{padding:24px 20px;background:color-mix(in srgb,var(--lavender) 38%,var(--surface));border-right:1px solid var(--line)}
+.follow-controls h3{margin:0 0 4px;font-size:18px}.follow-controls p{font-size:12.5px;color:var(--ink2);margin:0 0 22px}.follow-controls label{display:block;font-size:12px;font-weight:700;margin:18px 0 6px;color:var(--ink2)}
+.follow-controls select{display:block;width:100%;font:inherit;font-size:13px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);padding:9px 8px;min-height:40px}.follow-controls select:disabled{opacity:.65}
+.follow-controls .probe-note{margin-top:12px;font-size:12px;line-height:1.65}
+.follow-view{padding:24px;min-width:0}.follow-view h3{font-size:22px;margin:0}.follow-view .plot-caption{color:var(--ink2);font-size:13px;margin:5px 0 16px}.follow-plot{width:100%;min-height:290px;display:grid;align-items:center}.follow-plot svg{width:100%;height:auto;display:block;overflow:visible}
+.follow-empty{padding:60px 15px;text-align:center;background:var(--cream);border-radius:14px}.follow-empty b{display:block;font-size:20px;margin-bottom:8px}.follow-empty p{margin:0;color:var(--ink2)}
+.follow-view table{margin-top:12px}.follow-view table th{background:color-mix(in srgb,var(--lavender) 60%,var(--surface))}.follow-view table small{display:block;color:var(--ink2)}
+.evidence-disclosure{border-top:1px solid var(--line);margin:20px 0 0;padding-top:12px;font-size:13px}.evidence-disclosure summary{font-weight:650;color:var(--accent);cursor:pointer}.evidence-disclosure dl{display:grid;grid-template-columns:80px minmax(0,1fr);gap:7px 12px}.evidence-disclosure dt{color:var(--ink2)}.evidence-disclosure dd{margin:0;overflow-wrap:anywhere}.evidence-links{display:flex;gap:8px 14px;flex-wrap:wrap;margin:12px 0}.evidence-disclosure pre{max-height:180px;overflow:auto;background:var(--chip);padding:12px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px}
+.boundary-note{border-left:3px solid #c6b3d9;background:var(--lavender);padding:12px 16px;font-size:13px;color:var(--ink2);border-radius:0 10px 10px 0;margin:18px 0}
+.original-comparison{margin-top:34px}.original-comparison h3{font-size:23px;margin:0 0 8px}.original-comparison>p{color:var(--ink2);max-width:950px}.comparison-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.comparison-column{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface);min-width:0}.comparison-column:last-child{background:color-mix(in srgb,var(--mint) 65%,var(--surface))}.comparison-column .arm{font-size:11px;font-weight:750;letter-spacing:.08em;color:var(--accent)}.comparison-column h4{font-size:17px;line-height:1.4;margin:7px 0 12px}.comparison-column .outcome{font-size:23px;font-weight:750;margin:8px 0}.comparison-column p{font-size:13px;color:var(--ink2);margin:8px 0}.comparison-column .evidence-links{font-size:12px}.comparison-column .value{font-variant-numeric:tabular-nums}
+.positive-control{margin:20px 0;background:var(--cream);border-radius:14px;padding:18px}.positive-control h4{margin:0 0 8px;font-size:17px}.positive-control p{font-size:13px;color:var(--ink2);margin:8px 0}.positive-control table{font-size:13px}.positive-control td,.positive-control th{vertical-align:top}
+.case-example{margin:22px 0 30px;padding:20px;border-radius:16px;background:var(--lavender)}.case-example .question-label{color:var(--accent);font-weight:650;font-size:13px;margin:0}.case-example .request{color:var(--ink);margin:7px 0 16px}.case-example .case-links a{color:var(--accent)}.case-example .case-links a:first-child{color:var(--accent);background:var(--surface)}
+.archive-note{font-size:12px;color:var(--ink2);background:var(--cream);padding:10px 14px;border-radius:9px;margin:15px 0}
+@media(max-width:1000px){.follow-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.follow-workbench{grid-template-columns:220px minmax(0,1fr)}.follow-view{padding:20px}}
+@media(max-width:700px){.hero{padding:35px 0}.hero-lead{font-size:15px}.hero-facts{gap:15px 24px}.hero-facts b{font-size:23px}.section-heading .section-index{font-size:43px}.follow-workbench{grid-template-columns:minmax(0,1fr)}.follow-controls{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;padding:18px}.follow-controls h3,.follow-controls>p,.follow-controls .study-control,.follow-controls .probe-note{grid-column:1/-1}.follow-controls>p{margin-bottom:0}.follow-controls label{margin-top:12px}.follow-view{padding:18px 12px}.follow-plot{min-height:230px;overflow-x:auto;display:block}.follow-plot svg{min-width:500px}.comparison-columns{grid-template-columns:1fr}.follow-card{padding:16px 13px;min-height:192px}.follow-card h3{font-size:16px}.follow-card .delta{font-size:28px}.case-example{padding:15px}.switch{display:flex}.switch button{padding:6px 9px;font-size:12px}}
+@media(max-width:390px){.follow-cards{gap:8px}.follow-card .meta{font-size:11px}.follow-card .delta{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.stage{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+<nav aria-label="页面导航"><div class="wrap"><b>第四组 · $omics-validation</b>
+<a href="#overview">概览</a><a href="#assignment">作业要求与创新</a><a href="#followup">治疗随访</a><a href="#original-comparison">原版对照</a><a href="#improve">跨研究复核</a><a href="#genome">基因浏览</a><a href="#skill-comparison">模型与 Skill 评测</a><a href="#quality">证据与复现</a><button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">深色模式</button></div></nav>
+
+<header class="hero" id="overview"><div class="wrap">
+  <p class="tag">第四组 · DISEASE EXPRESSION EVIDENCE</p>
+  <h1>跨研究复核，<br><span>延伸至治疗随访。</span></h1>
+  <p class="hero-lead">查询候选基因的疾病表达证据，检查独立研究是否支持同一方向；按患者与组织配对，描述治疗前后的表达变化。每项结论都能回到研究、样本和实际运行记录。</p>
+  <div class="hero-actions"><a href="#followup">探索治疗随访 ↗</a><a href="#improve">查看跨研究复核</a><a href="../../report/report.pdf">阅读论文 PDF</a></div>
+  <div class="hero-facts"><div><b>6 项研究</b>2 项病例对照 · 4 项分组或随访研究</div><div><b>4 种疾病</b>银屑病 · 类风湿关节炎 · 两类炎症性肠病</div><div><b>12 次原版调用</b>A / B 各 6 项 · 与新版实际结果逐项对照</div></div>
+</div></header>
+
+<section id="assignment"><div class="wrap">
+  <p class="eyebrow">课程作业 4 · 完成要求与拓展创新</p>
+  <h2>先完成疾病表达证据检索，再拓展可回答的问题</h2>
+  <p class="lead">依据《网络药理学 Skill 课程大作业》第四组要求：输入疾病与动态候选靶点，获取真实的疾病—对照比较，输出表达证据、来源和局限，并比较 baseline 与一项改进。不以覆盖所有疾病作为完成标准。</p>
+  <div class="card scroll"><table class="plain"><thead><tr><th>基础要求</th><th>本项目实现</th><th>可核查证据</th></tr></thead><tbody>
+  <tr><th>① 真实来源与疾病解析</th><td>Expression Atlas 人类 bulk 统计表；银屑病名称、别名与 EFO ID。</td><td><a href="../consistency/01_inflammation/comparisons.tsv">研究与分组</a></td></tr>
+  <tr><th>② 元数据与离线缓存</th><td>保留组织、分组、样本量、方向、来源版本与文件哈希。</td><td><a href="../../.agents/skills/omics-validation/DESIGN.md#sources">来源选择依据</a></td></tr>
+  <tr><th>③ 严格筛选与如实返回</th><td>多候选提示选择；无适用组织不自动替换成皮肤。</td><td><a href="../edge-cases/summary.json">九个边界用例</a></td></tr>
+  <tr><th>④ 靶点标准化与统计提取</th><td>沿用发布 log₂FC 和全基因集校正 P；区分缺失与不显著。</td><td><a href="../consistency/01_inflammation/expression_evidence.tsv">逐基因证据</a></td></tr>
+  <tr><th>⑤ baseline、改进与核查</th><td>单研究 → 独立研究复核；三组各 10 个输入，核查全部 90 行输出。</td><td><a href="../evaluation/audit.tsv">逐行核查</a></td></tr>
+  <tr><th>规范输出与可调用 Skill</th><td>comparisons.tsv、expression_evidence.tsv、report.md 和统一 result.json；含脚本与示例。</td><td><a href="../../.agents/skills/omics-validation/SKILL.md">主 Skill</a></td></tr>
+  </tbody></table></div>
+  <div class="comparison-columns">
+    <article class="comparison-column"><span class="arm">主要改进 · 证据层</span><h4>从单项显著到独立支持</h4><p>同向双显著、方向冲突和证据不足分别报告。18 个单研究显著候选中，13 个获得同向显著支持；IL6 揭示跨研究冲突。</p><a href="#improve">查看跨研究结果 →</a></article>
+    <article class="comparison-column"><span class="arm">矩阵分析选做 · 任务层</span><h4>轻重分组与患者内随访</h4><p>四项 GEO 矩阵支持四种疾病的分组或治疗随访。按患者与组织配对，实际计算表达均值差；用原程序 A/B 对照验证支持范围的扩展。</p><a href="#followup">查看新增任务 →</a></article>
+    <article class="comparison-column"><span class="arm">额外拓展 · 工程与评测</span><h4>从可运行到可追溯交付</h4><p>同模型 Skill 消融、跨模型归档核对、共享证据生成论文与交互页面；隔离复现保护原始记录。</p><a href="#skill-comparison">查看归档评测 →</a></article>
+  </div>
+  <p class="boundary-note">创新指相对于初始项目的任务、证据与工程能力拓展，不宣称新差异表达算法或新治疗机制。新增疾病的随访队列与标准病例对照目录是不同能力范围。</p>
+</div></section>
+
+<section class="followup" id="followup"><div class="wrap">
+  <div class="section-heading"><div><p class="eyebrow">治疗随访 · 新增能力</p><h2>同一位患者，治疗后有什么变化？</h2></div><span class="section-index" aria-hidden="true">01</span></div>
+  <p class="lead">新增三种疾病、四个疾病与组织组合。下列卡片以 IL6 为例，展示治疗后减去本人治疗前的平均表达差；研究保留各自的发布单位，数值不用于跨研究疗效排名。</p>
+  <div class="follow-cards" id="followCards"></div>
+  <div class="follow-workbench">
+    <aside class="follow-controls" aria-label="随访结果筛选">
+      <h3>浏览实际结果</h3><p>选择队列与基因，查看每个探针的完整记录。</p>
+      <div class="study-control"><label for="followTask">疾病、组织与任务</label><select id="followTask"></select></div>
+      <div><label for="followGene">候选基因</label><select id="followGene"></select></div>
+      <div><label for="followProbe">平台探针</label><select id="followProbe"></select></div>
+      <p class="probe-note" id="probeNote"></p>
+    </aside>
+    <div class="follow-view" aria-live="polite" aria-atomic="false">
+      <h3 id="followTitle"></h3><p class="plot-caption" id="followCaption"></p>
+      <div class="follow-plot" id="followPlot"></div>
+      <div class="scroll"><table class="plain" id="followValues"></table></div>
+      <details class="evidence-disclosure"><summary>展开输入、配对与来源证据</summary><div id="followEvidence"></div></details>
+    </div>
+  </div>
+  <p class="boundary-note">这些结果是发布矩阵表达单位上的描述性差值，不是病例对照 log₂FC，也不提供治疗疗效或统计显著性的判定。缺少匹配记录与实测差值为零分别显示；多探针逐项保留。</p>
+  <div class="original-comparison" id="original-comparison">
+    <p class="eyebrow">原始程序 A / B 与新版 · 程序入口实测</p>
+    <h3>给原版同样的研究，它能回答吗？</h3>
+    <p>A 使用最初程序和原目录；B 保留最初程序，通过已有目录接口登记同一新研究及其真实平台。下方随所选任务同步更新。新版开发起点为最初 ZIP，原始程序对照来自小组最初保存的 baseline，两者来源不同。</p>
+    <div class="comparison-columns" id="originalColumns"></div>
+    <p class="note">0 行表示没有返回表达证据。原程序仅接受人类 bulk RNA-seq 病例对照；新研究为微阵列，B 在读取表达数值前停止。GSE16879 虽有正常黏膜对照，仍受平台条件限制；GSE24742 没有健康组。</p>
+    <div class="positive-control"><h4>阳性对照：原程序能够运行，但回答的是病例对照问题</h4><p>银屑病的轻重与随访请求传给旧入口时，疾病、组织和靶点完全相同；旧接口没有时间或严重程度参数。</p><div class="scroll"><table class="plain" id="positiveControl"></table></div></div>
+    <p class="source-links"><a href="../original_baseline/audit.json">原版代码哈希与运行摘要</a> · <a href="../original_baseline/B_catalog.json">B 组登记目录</a> · <a href="../../项目改进与评测说明.md#baseline">对照方法说明</a></p>
+  </div>
+</div></section>
+
+
+
+
+<section id="improve"><div class="wrap">
+  <p class="eyebrow">跨研究复核 · 单研究与双研究</p>
+  <h2>加入第二项独立研究后，结论怎么变</h2>
+  <p class="lead" id="improveLead"></p>
+<div class="case-example" id="example">  <p class="question-label">GPT-5.6-Luna · 用户原话</p>
+  <blockquote class="request"><!--__QUESTION__--></blockquote>
+  <div class="case-table scroll"><table>
+    <caption>实际比较为人类银屑病皮损与正常皮肤。效应量为 log₂FC，校正 P 沿用来源研究。</caption>
+    <thead><tr><th scope="col">输入</th><!--__STUDIES__--><th scope="col">双研究结论</th></tr></thead>
+    <tbody><!--__ROWS__--></tbody></table></div>
+  <div class="case-links"><a href="../tissue-grounding/session.md">看运行过程</a><a href="../tissue-grounding/A/expression_evidence.tsv">打开证据表</a><a href="../tissue-grounding/A/answer.md">Luna 原回答</a><a href="../tissue-grounding/A/result.json">机器结果 · <!--__STATUS__--></a></div>
+</div>
+  <div class="switch"><button id="modeBase" class="on">单研究：查询 RNA-seq</button><button id="modeImp">双研究：加入微阵列复核方向</button></div>
+  <div class="counters" id="counters"></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="card" style="margin-top:18px"><b>单研究判为显著的 <span id="baseSigN"></span> 个基因，加入第二研究后分成：</b>
+    <div class="flowbar" id="flowbar"></div><div class="legend" id="flowLegend"></div></div>
+  <div class="card scroll" style="margin-top:14px"><table class="plain" id="panelTable"></table>
+    <p class="note" id="panelNote"></p></div>
+</div></section>
+
+<section id="genome"><div class="wrap">
+  <p class="eyebrow">全基因组视角</p>
+  <h2>候选基因在整张统计表里的位置</h2>
+  <p class="lead" id="genomeLead"></p>
+  <div class="tabs" id="xTabs"></div>
+  <div class="xgrid">
+    <div class="card"><div class="xcanvas" id="xbox"></div>
+      <div class="legend" id="xLegend"></div></div>
+    <div class="card"><input class="xsearch" aria-label="按完整基因符号搜索" id="xq" placeholder="搜索任意基因，例如 KRT16、S100A7" autocomplete="off">
+      <div class="note" style="margin-bottom:8px">24 个候选基因（颜色 = 跨研究分类），点击查看两项研究的证据：</div>
+      <div class="genechips" id="gchips"></div><div class="gdetail" id="gdetail"></div></div>
+  </div>
+</div></section>
+
+<section id="skill-comparison"><div class="wrap">
+  <p class="eyebrow">模型与 Skill 评测 · 归档实验</p><h2>同题任务，有无 Skill 的差异</h2>
+  <p class="lead" id="courseIntro"></p>
+  <aside class="course-design" aria-labelledby="checklistReason"><strong id="checklistReason">为什么给对照组附上交付清单？</strong>
+    <p>有skill组可以从 <code>omics-validation</code> 中读到交付要求。我们也把四份文件列给无skill（附交付清单）组，让两组都知道要提交 <code>result.json</code>、<code>comparisons.tsv</code>、<code>expression_evidence.tsv</code> 和 <code>report.md</code>，再比较它们完成同一项交付任务的表现。</p>
+  </aside>
+  <div class="card course-overview">
+    <table class="plain" id="courseMetrics"><caption>两组的课程要求完成情况</caption><thead></thead><tbody></tbody></table>
+    <p class="note">分子为符合该项要求的场数，分母为适用场数。四份文件按每场实际保存的位置清点。</p>
+    <details class="course-criteria"><summary>查看各项要求与适用题目</summary><dl></dl></details>
+    <div class="course-states"><table class="plain"><caption>result.json 实际填写的状态</caption><thead></thead><tbody></tbody></table></div>
+    <details class="course-notes course-criteria"><summary>查看报告与单场核查说明</summary><div></div></details>
+  </div>
+  <div class="card course-usage" aria-labelledby="courseUsageTitle">
+    <h3 id="courseUsageTitle">Token 用量与会话耗时</h3>
+    <p id="usageFinding"></p>
+    <div class="usage-tables">
+      <table class="plain" id="usageOverall"><caption>每组合计与单场中位数</caption><thead></thead><tbody></tbody></table>
+      <table class="plain" id="usageComponents"><caption>两组的 token 构成（合计）</caption><thead></thead><tbody></tbody></table>
+    </div>
+    <p id="usageCacheFinding"></p>
+    <p class="note">总 token 为输入与输出之和，输入已包含命中缓存的部分。每场取最后一次累计用量，耗时取会话完成记录，合计为各场用时之和。这些数据只用于比较运行开销，课程要求按各场交付结果逐项核对。</p>
+    <details class="course-criteria usage-pairs"><summary>展开逐场用量与耗时</summary>
+      <table class="plain" id="usagePairs"><caption>同一道题、同一次重复的两场会话</caption><thead></thead><tbody></tbody></table>
+    </details>
+    <div class="source-links"><a href="../luna-course-comparison/usage-runs.tsv">逐场用量表（TSV）</a><a href="../luna-course-comparison/usage-pairs.tsv">配对数据表（TSV）</a></div>
+  </div>
+  <div class="course-browse">
+    <h3>按题查看两组原始交付</h3>
+    <div class="tabs" id="courseCases" role="group" aria-label="选择题目"></div>
+    <p class="course-question" id="courseQuestion"></p>
+    <label class="course-pair-selector">配对记录 <select id="courseRepeat"></select></label>
+    <div class="course-pair" id="coursePair"></div>
+  </div>
+  <p class="source-links"><a href="../luna-course-comparison/summary.json">查看两组的逐场汇总数据</a></p>
+</div></section>
+
+<section id="replay"><div class="wrap">
+  <h2>跨模型对照</h2>
+  <p class="lead">在同一组查询条件下，Claude Opus 5.5 与 GPT-5.6-Luna 分别调用同一 Skill。每项任务每个模型各有一次记录。</p>
+  <div class="card scroll"><table class="plain model-table"><thead><tr><th>配对任务</th><th>两次调用的结果</th><th>Claude 记录</th><th>Luna 记录</th></tr></thead><tbody>
+  <tr><th>仅列候选研究</th><td>两次均列出两项研究，等待选择。</td><td><a href="../agent-runs/C/transcript.md">用例 C</a></td><td><a href="../codex-luna-desktop/C/answer.md">用例 C · 列研究</a></td></tr>
+  <tr><th>六个输入，双研究复核</th><td>两次均指出 IL17A 同向显著、IL6 显著方向冲突。</td><td><a href="../agent-runs/B/transcript.md">用例 B</a></td><td><a href="../codex-luna-desktop/B/answer.md">用例 B</a></td></tr>
+  <tr><th>演示病与牙龈组织</th><td>两次均返回 <code>skipped</code>，当前没有适用比较。</td><td><a href="../agent-runs/A/transcript.md">用例 A</a></td><td><a href="../codex-luna-desktop/A/answer.md">用例 A</a></td></tr>
+  </tbody></table></div>
+  <details class="disclosure" id="lunaReplay" open>
+    <summary>观看 GPT-5.6-Luna 的四段历史回放</summary>
+    <p class="note">报告中的四项查询来自 <a href="../tissue-grounding/session.md">tissue-grounding 记录</a>，用例 A–D 在该记录内编号。上表的 Luna 链接来自早期跨模型对照记录。此处按归档步骤展示命令、结果摘要和回答，倍速控制步骤切换。</p>
+  </details>
+  <details class="disclosure" id="claudeReplay" open>
+    <summary>观看 Claude 的四段历史回放</summary>
+    <p class="note">按历史记录中的时间戳展示工具调用和最终回答。文件面板提供该次运行的归档输出。</p>
+  </details>
+  <p class="archive-note">回放中的本机路径已转换为项目相对路径或环境标识，仅用于可移植展示；上方链接中的原始归档内容未修改。新增随访验证为程序入口实测，不属于这组模型调用实验。</p>
+  <template id="replayPlayer">
+    <div class="tabs"></div>
+    <div class="replay"><div>
+      <div class="ctrl">
+        <button type="button" data-action="play">▶ 播放</button>
+        <button type="button" data-action="restart">↺ 重播</button>
+        <button type="button" data-speed="1">1×</button><button type="button" data-speed="3" class="on">3×</button><button type="button" data-speed="10">10×</button>
+        <button type="button" data-action="finish">直接看结果</button><span class="clock"></span>
+      </div>
+      <div class="bar"><i></i></div><div class="chat"></div>
+    </div><div class="files">
+      <h3>本次运行的归档文件</h3><div class="dir"></div>
+      <div class="file-list"></div><div class="fileview" hidden></div>
+    </div></div>
+  </template>
+</div></section>
+
+<section id="edges"><div class="wrap">
+  <p class="eyebrow">边界用例</p>
+  <h2>没有数据、多个候选、缺失和错误输入时，它怎么回答</h2>
+  <p class="lead">课程要求覆盖"多候选 / 缺失基因 / 缺统计 / 无适用数据"。每张卡片是一次真实命令行调用的返回（<code>outputs/edge-cases/</code>）。</p>
+  <div class="edges" id="edgeCards"></div>
+  <details class="disclosure"><summary id="otherEdgeLabel"></summary><div class="edges" id="otherEdges"></div></details>
+</div></section>
+
+<section id="inside"><div class="wrap">
+  <p class="eyebrow">Skill 内部</p>
+  <h2>一次查询在脚本里经过的五步</h2>
+  <p class="lead" id="pipeLead"></p>
+  <div class="pipe" id="pipe"></div>
+  <div class="card preview" id="pipePreview"></div>
+</div></section>
+
+<section id="quality"><div class="wrap">
+  <p class="eyebrow">质量与复现</p>
+  <h2>数字从哪里来，怎么确认没抄错</h2>
+  <div class="qgrid" id="qualityCards"></div>
+  <p class="source-links"><a href="../evaluation/audit.tsv">打开 90 行程序核对表</a> · <a href="../verification/latest/reproduction.json">本轮离线复现</a> · <a href="../verification/reproduction.json">历史复现记录</a> · <a href="../../report/report.pdf">论文 PDF</a></p>
+</div></section>
+
+<section id="files"><div class="wrap">
+  <p class="eyebrow">Skill 文件</p>
+  <h2>交付的 Skill：一个主入口，两个辅助</h2>
+  <ul class="skill-list">
+    <li><a href="../../.agents/skills/omics-validation/SKILL.md">omics-validation</a><span>查询疾病与靶点，复核跨研究方向，并分析严重程度与配对治疗随访。</span></li>
+    <li><a href="../../.agents/skills/omics-visualization/SKILL.md">omics-visualization</a><span>从查询结果生成离线交互图。</span></li>
+    <li><a href="../../.agents/skills/omics-research-report/SKILL.md">omics-research-report</a><span>撰写结果简报，并逐项核对引用的数值。</span></li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">第四组 · 网络药理学 Skill 课程大作业 · 本页由 <code>tools/build_showcase.py</code> 从 <code>outputs/</code> 中的真实结果生成，离线可用。表达关联不等于致病因果或药物疗效。</div></footer>
+
+<script>/*__EXPLORER__*/</script>
+<script>
+(function(){
+"use strict";
+var D=/*__DATA__*/null, S=D.summary, $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fmt(n){return Number(n).toLocaleString("en-US")}
+function shortPath(s){return String(s||"")}
+function statusPill(s){return '<span class="status s-'+esc(s)+'">'+esc(s)+"</span>"}
+var CAT={"同向·双显著":"var(--same)","同向·未双显著":"color-mix(in srgb,var(--same) 45%,var(--surface))","反向·双显著":"var(--opposite)","反向·未双显著":"color-mix(in srgb,var(--opposite) 50%,var(--surface))","不可比较":"var(--muted)"};
+
+
+/* ---------- treatment evidence: every value comes from archived JSON ---------- */
+const XT=D.extension, taskById=new Map(XT.tasks.map(t=>[t.id,t]));
+const followState={task:'ra',gene:'IL6',probe:'205207_at'};
+const geneName=g=>g==='GENEX'?'GeneX':g;
+const signed=(v,d=3)=>v==null?'无记录':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d);
+const windowLabel=k=>String(k).replace(/-/g,'–');
+const archiveHref=p=>'../../'+String(p).split('/').map(encodeURIComponent).join('/');
+const archiveLink=(p,label)=>'<a href="'+esc(archiveHref(p))+'">'+esc(label)+'</a>';
+const probeRows=(t,g)=>t.results[g]||[];
+const firstValue=(t,g='IL6')=>{const rows=probeRows(t,g);return rows.length?(t.mode==='severity'?rows[0].values:Object.values(rows[0].values)[0]):null};
+const taskLabel=t=>t.disease+' · '+t.tissue+(t.id==='ps_severity'?' · 轻重分组':t.id==='ps_followup'?' · 治疗随访':'');
+const themes={light:'深色模式',dark:'浅色模式'};
+$('#themeToggle').addEventListener('click',()=>{
+  const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;
+  $('#themeToggle').textContent=themes[next];
+  $('#themeToggle').setAttribute('aria-pressed',String(next==='dark'));
+  window.dispatchEvent(new Event('resize'));
+});
+$('#followCards').innerHTML=XT.tasks.filter(t=>!t.id.startsWith('ps_')).map(t=>{
+  const v=firstValue(t),dir=v.mean_change>0?'up':v.mean_change<0?'down':'';
+  return '<button type="button" class="follow-card" data-task="'+esc(t.id)+'" aria-pressed="'+(t.id===followState.task)+'"><span class="study">'+esc(t.study)+'</span><h3>'+esc(t.disease)+'<br>'+esc(t.tissue)+'</h3><span class="meta">'+esc(t.treatment)+' · '+esc(t.window)+' 周<br>'+v.pairs+' 人配对</span><span class="delta '+dir+'">'+signed(v.mean_change)+'</span><span class="direction">IL6 · 治疗后 − 治疗前</span></button>';
+}).join('');
+$('#followTask').innerHTML=XT.tasks.map(t=>'<option value="'+esc(t.id)+'">'+esc(taskLabel(t))+'</option>').join('');
+$('#followGene').innerHTML=XT.targets.map(g=>'<option value="'+esc(g)+'">'+esc(geneName(g))+'</option>').join('');
+$('#followGene').value='IL6';$('#followTask').value='ra';
+
+function differencePlot(points,caption) {
+  const W=680,H=280,L=72,R=60,T=42,B=60;
+  const vals=points.map(p=>p.value),low=Math.min(0,...vals),high=Math.max(0,...vals);
+  const span=high-low||1,min=low-span*.23,max=high+span*.3;
+  const visits=points.map(p=>p.week),first=visits[0],last=visits[visits.length-1];
+  const y=v=>T+(max-v)/(max-min)*(H-T-B),x=i=>points.length===1?(L+W-R)/2:L+30+(visits[i]-first)*(W-L-R-60)/(last-first);
+  const fmtAxis=v=>v===0?'0':Math.abs(v)>=10?v.toFixed(1):v.toFixed(3);
+  let svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(caption)+'"><title>'+esc(caption)+'</title>';
+  const ticks=Array.from(new Set([low,0,high]));
+  ticks.forEach(v=>{svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="'+(v===0?'var(--ink2)':'var(--line)')+'" stroke-dasharray="'+(v===0?'5 4':'2 3')+'"/><text x="'+(L-12)+'" y="'+(y(v)+4)+'" text-anchor="end" font-size="11" fill="var(--ink2)">'+fmtAxis(v)+'</text>'});
+  if(points.length>1)svg+='<polyline points="'+points.map((p,i)=>x(i)+','+y(p.value)).join(' ')+'" fill="none" stroke="var(--accent)" stroke-width="2.5"/>';
+  else {const v=points[0].value;svg+='<rect x="'+(x(0)-58)+'" y="'+Math.min(y(v),y(0))+'" width="116" height="'+Math.max(2,Math.abs(y(v)-y(0)))+'" rx="6" fill="'+(v>=0?'var(--peach)':'var(--mint)')+'" stroke="'+(v>=0?'var(--up)':'var(--down)')+'"/>'}
+  points.forEach((p,i)=>{
+    const color=p.value>0?'var(--up)':p.value<0?'var(--down)':'var(--accent)';
+    svg+='<circle cx="'+x(i)+'" cy="'+y(p.value)+'" r="5" fill="var(--surface)" stroke="'+color+'" stroke-width="2.5"><title>'+esc(p.label)+'：'+signed(p.value,6)+'，'+esc(p.nLabel)+'</title></circle>';
+    const tight=i>0&&x(i)-x(i-1)<65,dy=tight?26:-14;
+    svg+='<text x="'+x(i)+'" y="'+(y(p.value)+dy)+'" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">'+signed(p.value)+'</text>';
+    svg+='<text x="'+x(i)+'" y="'+(H-34)+'" text-anchor="middle" font-size="12" fill="var(--ink)">'+esc(p.label)+'</text><text x="'+x(i)+'" y="'+(H-14)+'" text-anchor="middle" font-size="11" fill="var(--ink2)">'+esc(p.nLabel)+'</text>';
+  });
+  return svg+'</svg>';
+}
+function renderFollowup() {
+  const t=taskById.get(followState.task),rows=probeRows(t,followState.gene);
+  if(!rows.some(r=>r.probe===followState.probe))followState.probe=rows[0]?.probe||'';
+  $('#followProbe').innerHTML=rows.length?rows.map(r=>'<option value="'+esc(r.probe)+'">'+esc(r.probe)+'</option>').join(''):'<option value="">无匹配探针</option>';
+  $('#followProbe').value=followState.probe;$('#followProbe').disabled=rows.length<2;
+  $('#probeNote').textContent=rows.length>1?'该基因有 '+rows.length+' 个探针。分别查看结果，不选取最大效应代表整个基因。':rows.length?'当前注释匹配到 1 个探针。':'当前平台注释没有匹配记录，不能推断表达为零。';
+  $('#followTitle').textContent=taskLabel(t)+' · '+geneName(followState.gene);
+  $('#followCaption').textContent=t.study+' · '+(t.mode==='severity'?'治疗前轻症与重症分组':t.treatment+' · 随访 '+t.window+' 周')+' · 研究发布表达单位';
+  $$('.follow-card').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.task===t.id)));
+  const selected=rows.find(r=>r.probe===followState.probe);
+  let points=[];
+  if(selected) {
+    if(t.mode==='severity') {
+      const v=selected.values;
+      points=[{label:'重症 − 轻症',value:v.severe_minus_mild,nLabel:v.mild_n+' 份轻症 / '+v.severe_n+' 份重症'}];
+      $('#followValues').innerHTML='<thead><tr><th>轻症均值</th><th>重症均值</th><th>组间均值差</th></tr></thead><tbody><tr><td>'+v.mild_mean.toFixed(6)+'<small>'+v.mild_n+' 份样本</small></td><td>'+v.severe_mean.toFixed(6)+'<small>'+v.severe_n+' 份样本</small></td><td>'+signed(v.severe_minus_mild,6)+'<small>重症减轻症</small></td></tr></tbody>';
+    } else {
+      points=Object.entries(selected.values).map(([k,v])=>({label:'第 '+windowLabel(k)+' 周',week:Number(k),value:v.mean_change,nLabel:v.pairs+' 人配对',pairs:v.pairs}));
+      $('#followValues').innerHTML='<thead><tr><th>随访窗口</th><th>配对人数</th><th>平均表达差</th></tr></thead><tbody>'+points.map(p=>'<tr><td>'+esc(p.label)+'</td><td>'+p.pairs+'</td><td>'+signed(p.value,6)+'</td></tr>').join('')+'</tbody>';
+    }
+    $('#followPlot').innerHTML=differencePlot(points,geneName(followState.gene)+'，探针 '+selected.probe+'，'+points.map(p=>p.label+'平均差 '+signed(p.value)).join('；'));
+  } else {
+    $('#followPlot').innerHTML='<div class="follow-empty"><b>无匹配记录</b><p>'+esc(geneName(followState.gene))+' 在当前平台注释中无可用探针。<br>缺失不等于表达为零。</p></div>';
+    $('#followValues').innerHTML='<tbody><tr><th>状态</th><td>无匹配记录</td></tr></tbody>';
+  }
+  const cmd='python run.py trend --mode '+t.mode+' --disease "'+t.disease+'" --tissue "'+t.tissue+'" --targets '+XT.targets.map(geneName).join(' ');
+  const samples=t.paired_samples?.length?'<details><summary>查看 '+t.paired_samples.length+' 对样本名称</summary><pre>'+esc(t.paired_samples.map(p=>p[0]+' → '+p[1]).join('\n'))+'</pre></details>':'<p class="note">该摘要未包含配对样本名称；分组及配对规则见论文方法与随包矩阵。</p>';
+  $('#followEvidence').innerHTML='<dl><dt>研究来源</dt><dd><a href="'+esc(t.source)+'">'+esc(t.study)+' · NCBI GEO</a></dd><dt>原始输入</dt><dd>'+esc(XT.targets.map(geneName).join('、'))+'</dd><dt>当前探针</dt><dd>'+esc(selected?.probe||'无匹配')+'</dd><dt>结果单位</dt><dd>'+esc(t.measure)+'</dd></dl><pre>'+esc(cmd)+'</pre>'+samples+'<div class="evidence-links">'+archiveLink(t.raw_path,'新版实际输出 JSON')+archiveLink(XT.audit_path,'原版调用审计')+archiveLink(XT.catalog_path,'登记研究目录')+'</div>';
+  renderOriginal(t,points,selected);
+}
+function renderOriginal(t,points,selected) {
+  const old=['A','B'].map(arm=>{
+    const r=t.arms[arm],desc=arm==='A'?'原代码 · 原目录':'原代码 · 登记同一新研究';
+    const explanation=arm==='A'?(t.id.startsWith('ps_')?'返回原有银屑病病例对照结果，不能区分轻重与随访要求。':'原目录仅覆盖银屑病，在疾病匹配阶段停止。'):'真实微阵列平台不满足原程序的 bulk RNA-seq 病例对照筛选条件。';
+    return '<article class="comparison-column"><span class="arm">原始程序 · '+arm+'</span><h4>'+desc+'</h4>'+statusPill(r.status)+'<div class="outcome">'+r.rows+' 行表达证据</div><p>'+esc(explanation)+'</p><p class="note">实际返回：'+esc(r.summary)+'</p><div class="evidence-links">'+Object.entries(r.files).map(([name,path])=>archiveLink(path,name)).join('')+'</div></article>';
+  });
+  const text=selected?(t.mode==='severity'?'返回轻重分组结果':'返回配对随访结果'):'当前基因无匹配记录';
+  old.push('<article class="comparison-column"><span class="arm">新版 · 同一研究</span><h4>'+esc(t.study)+' · '+(t.mode==='severity'?'严重程度分析':'治疗前后分析')+'</h4><span class="status '+(selected?'s-partial':'s-skipped')+'">'+text+'</span><div class="outcome value">'+(points.length===1?signed(points[0].value):points.length?points.length+' 个随访时间点':'无记录')+'</div><p>'+(points.length===1?esc(points[0].nLabel)+'；'+esc(geneName(followState.gene))+' / '+esc(selected.probe)+'。':points.length?'按患者配对后，分别报告每个时间点的平均变化。':'保留缺失状态，不返回虚构的零值。')+'</p><p class="note">'+(t.mode==='severity'?'重症减轻症的组间均值差。':'治疗后减去本人治疗前的平均差。')+'仅作描述性分析。</p><div class="evidence-links">'+archiveLink(t.raw_path,'查看完整新版结果')+'</div></article>');
+  $('#originalColumns').innerHTML=old.join('');
+}
+$('#followTask').addEventListener('change',e=>{followState.task=e.target.value;renderFollowup()});
+$('#followGene').addEventListener('change',e=>{followState.gene=e.target.value;renderFollowup()});
+$('#followProbe').addEventListener('change',e=>{followState.probe=e.target.value;renderFollowup()});
+$$('.follow-card').forEach(b=>b.addEventListener('click',()=>{followState.task=b.dataset.task;followState.gene='IL6';$('#followTask').value=followState.task;$('#followGene').value='IL6';renderFollowup()}));
+$('#positiveControl').innerHTML='<thead><tr><th>请求任务</th><th>A：原目录</th><th>B：登记新研究</th><th>新版实际返回</th></tr></thead><tbody>'+XT.tasks.filter(t=>t.id.startsWith('ps_')).map(t=>{
+ const a=t.arms.A,b=t.arms.B,v=firstValue(t),summary=t.mode==='severity'?v.mild_n+' 份轻症 / '+v.severe_n+' 份重症；IL6 均值差 '+signed(v.severe_minus_mild):Object.entries(t.results.IL6[0].values).map(([k,v])=>'第 '+k+' 周 '+signed(v.mean_change)+'（'+v.pairs+' 对）').join('；');
+ return '<tr><th>'+esc(t.mode==='severity'?'比较轻重':'比较随访')+'<br>'+esc(t.study)+'</th><td>'+statusPill(a.status)+' · '+a.rows+' 行<br>IL6 log₂FC '+signed(a.il6_log2fc,1)+'</td><td>'+statusPill(b.status)+' · '+b.rows+' 行</td><td>'+esc(summary)+'<br>'+archiveLink(t.raw_path,'查看结果')+'</td></tr>';
+}).join('')+'</tbody>';
+renderFollowup();
+
+/* ---------- mini markdown ---------- */
+function inline(s){return s.replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\[([^\]]+)\]\(([^)]+)\)/g,"<u>$1</u>")}
+function md(src){
+  var lines=esc(src).replace(/\r/g,"").split("\n"),out=[],i=0;
+  while(i<lines.length){var l=lines[i];
+    if(/^```/.test(l)){var buf=[];i++;while(i<lines.length&&!/^```/.test(lines[i]))buf.push(lines[i++]);i++;out.push("<pre>"+buf.join("\n")+"</pre>");continue}
+    if(/^\s*\|/.test(l)){var rows=[];while(i<lines.length&&/^\s*\|/.test(lines[i]))rows.push(lines[i++]);
+      var cells=function(r){return r.trim().replace(/^\||\|$/g,"").split("|").map(function(c){return inline(c.trim())})};
+      var h=cells(rows[0]),body=rows.slice(1).filter(function(r){return !/^\s*\|?\s*:?-{2,}/.test(r)});
+      out.push("<table><tr>"+h.map(function(c){return"<th>"+c+"</th>"}).join("")+"</tr>"+body.map(function(r){return"<tr>"+cells(r).map(function(c){return"<td>"+c+"</td>"}).join("")+"</tr>"}).join("")+"</table>");continue}
+    var m=l.match(/^(#{1,4})\s+(.*)/);if(m){out.push("<h3>"+inline(m[2])+"</h3>");i++;continue}
+    if(/^\s*[-*]\s+/.test(l)){var it=[];while(i<lines.length&&/^\s*[-*]\s+/.test(lines[i]))it.push(inline(lines[i++].replace(/^\s*[-*]\s+/,"")));out.push("<ul><li>"+it.join("</li><li>")+"</li></ul>");continue}
+    if(/^\s*\d+\.\s+/.test(l)){var ol=[];while(i<lines.length&&/^\s*\d+\.\s+/.test(lines[i]))ol.push(inline(lines[i++].replace(/^\s*\d+\.\s+/,"")));out.push("<ol><li>"+ol.join("</li><li>")+"</li></ol>");continue}
+    if(/^&gt;\s?/.test(l)){var q=[];while(i<lines.length&&/^&gt;\s?/.test(lines[i]))q.push(inline(lines[i++].replace(/^&gt;\s?/,"")));out.push("<blockquote>"+q.join("<br>")+"</blockquote>");continue}
+    if(l.trim()===""){i++;continue}
+    var p=[];while(i<lines.length&&lines[i].trim()!==""&&!/^(```|#|\s*\||\s*[-*]\s|\s*\d+\.\s|&gt;)/.test(lines[i]))p.push(inline(lines[i++]));
+    if(p.length)out.push("<p>"+p.join("<br>")+"</p>");else i++;
+  }
+  return out.join("");
+}
+
+function courseSeconds(ms) {
+  return (ms / 1000).toLocaleString("zh-CN",{maximumFractionDigits:4})+" 秒";
+}
+
+function renderCourseUsage(data) {
+  const {usage,groups,runs} = data;
+  const totals = usage.by_group.with_skill.totals;
+  const control = usage.by_group.without_skill_checklist.totals;
+  const percent = key => Math.abs(usage.total_change_pct_vs_checklist[key]).toFixed(2)+"%";
+  const change = (key,lower,higher) => totals[key] < control[key] ? lower : higher;
+  const pairCount = usage.pairs.length;
+  const counts = usage.pair_counts;
+  $("#usageFinding").textContent = "把同一道题、同一次重复的两场会话配成一对。有skill的总 token 在 "+
+    counts.total_tokens.with_skill+"/"+pairCount+" 对中更少，耗时在 "+counts.duration_ms.with_skill+"/"+pairCount+
+    " 对中更短。与无skill（附交付清单）相比，有skill的总 token "+change("total_tokens","少","多")+" "+percent("total_tokens")+
+    "，累计耗时"+change("duration_ms","缩短","增加")+" "+percent("duration_ms")+"。";
+  $("#usageCacheFinding").textContent = "两组总量的差距主要来自缓存输入。与无skill（附交付清单）相比，有skill的缓存输入"+
+    change("cached_input_tokens","少","多")+" "+fmt(Math.abs(totals.cached_input_tokens - control.cached_input_tokens))+
+    " 个 token，未缓存输入"+change("uncached_input_tokens","少","多")+" "+fmt(Math.abs(totals.uncached_input_tokens - control.uncached_input_tokens))+" 个。";
+  function fillTable(selector,firstColumn,rows) {
+    const table = $(selector);
+    $("thead",table).innerHTML = "<tr>"+[firstColumn,...groups.map(group=>group.label)]
+      .map(label=>'<th scope="col">'+esc(label)+'</th>').join("")+"</tr>";
+    $("tbody",table).innerHTML = rows.map(([label,cells])=>
+      '<tr><th scope="row">'+esc(label)+'</th>'+cells.map(cell=>"<td>"+cell+"</td>").join("")+"</tr>"
+    ).join("");
+  }
+  function usageRow(label,stat,key) {
+    const cells = groups.map(group=>{
+      const value = usage.by_group[group.id][stat][key];
+      return key==="duration_ms" ? courseSeconds(value) : fmt(value);
+    });
+    return [label,cells];
+  }
+  fillTable("#usageOverall","指标",[
+    usageRow("总 token","totals","total_tokens"),usageRow("单场 token 中位数","medians","total_tokens"),
+    usageRow("累计耗时","totals","duration_ms"),usageRow("单场耗时中位数","medians","duration_ms")
+  ]);
+  fillTable("#usageComponents","类型",[
+    usageRow("输入","totals","input_tokens"),usageRow("其中缓存输入","totals","cached_input_tokens"),
+    usageRow("其中未缓存输入","totals","uncached_input_tokens"),usageRow("输出","totals","output_tokens")
+  ]);
+  const byId = new Map(runs.map(run=>[run.id,run]));
+  const displayPairs = [...usage.pairs].sort((a,b)=>a.case.localeCompare(b.case) || a.repeat-b.repeat);
+  fillTable("#usagePairs","题目与重复",displayPairs.map(pair=>[
+    pair.case+" 题 · 第 "+pair.repeat+" 次",groups.map(group=>{
+      const run = byId.get(pair[group.id]);
+      return "<b>"+esc(run.id)+"</b><small>"+fmt(run.usage.total_tokens)+" token</small><small>"+courseSeconds(run.usage.duration_ms)+"</small>";
+    })
+  ]));
+}
+
+function renderCourseComparison(data) {
+  const host = $("#skill-comparison");
+  const groups = data.groups;
+  const table = $("#courseMetrics");
+  const metrics = data.metrics.filter(metric=>metric.kind==="course_result");
+  const heading = text => '<th scope="col">'+esc(text)+'</th>';
+  const model = data.model==="gpt-5.6-luna" ? "GPT-5.6-Luna" : data.model;
+  $("#courseIntro").textContent = model+" 使用相同的本地数据回答四道题，两组各 "+groups[0].runs+" 场，共 "+data.runs.length+" 场。A、C 每题各做三次，B、D 每题各做两次。";
+  $("thead",table).innerHTML = "<tr>"+["课程要求",...groups.map(group=>group.label)].map(heading).join("")+"</tr>";
+  $("tbody",table).innerHTML = metrics.map(metric=>{
+    const counts = groups.map(group=>{
+      const {met,total} = metric.by_group[group.id];
+      return "<td>"+esc(met)+" / "+esc(total)+"</td>";
+    });
+    return '<tr><th scope="row">'+esc(metric.label)+'</th>'+counts.join("")+'</tr>';
+  }).join("");
+  $(".course-criteria dl",host).innerHTML = metrics.map(metric=>
+    "<dt>"+esc(metric.label)+" · "+esc(metric.cases.join("、"))+" 题</dt><dd>"+esc(metric.note)+"</dd>"
+  ).join("");
+  const states = $(".course-states table",host);
+  $("thead",states).innerHTML = "<tr>"+["题目",...groups.map(group=>group.label)].map(heading).join("")+"</tr>";
+  $("tbody",states).innerHTML = data.cases.map(item=>{
+    const cells = groups.map(group=>{
+      const counts = data.status_counts[group.id][item.id];
+      const labels = Object.entries(counts).sort().map(([status,n])=>esc(status)+" × "+esc(n));
+      return "<td>"+labels.join("<br>")+"</td>";
+    });
+    return '<tr><th scope="row">'+esc(item.id)+" · "+esc(item.label)+"</th>"+cells.join("")+"</tr>";
+  }).join("");
+
+  const tabs = $("#courseCases"), repeatSelect = $("#courseRepeat"), pairHost = $("#coursePair");
+  const link = (href,label) => '<a href="'+esc(href)+'">'+esc(label)+'</a>';
+
+  function renderRun(run,group) {
+    const card = document.createElement("article");
+    card.className = "card course-run";
+    card.dataset.runId = run.id;
+    const checks = metrics.filter(metric=>Object.hasOwn(run.checks,metric.id));
+    const observations = data.notes.filter(note=>note.startsWith(run.id+" "));
+    const links = Object.entries(run.files).map(([name,href])=>link(href,name));
+    for (const href of run.extra_files) links.push(link(href,decodeURIComponent(href.split("/").pop())));
+    card.innerHTML = "<h4>"+esc(group.label)+" · "+esc(run.id)+"</h4>"+
+      '<p>result.json 状态 <code class="course-status">'+esc(run.status)+'</code></p>'+
+      '<div class="run-usage"><p>总用量 '+fmt(run.usage.total_tokens)+' token · 耗时 '+courseSeconds(run.usage.duration_ms)+'</p>'+
+      '<details><summary>查看本场用量明细</summary><p>输入 '+fmt(run.usage.input_tokens)+' 个 token，其中命中缓存 '+
+      fmt(run.usage.cached_input_tokens)+' 个、未命中缓存 '+fmt(run.usage.uncached_input_tokens)+' 个。输出 '+fmt(run.usage.output_tokens)+' 个 token。</p>'+
+      link(run.usage.usage_path,"原始用量记录")+link(run.usage.metrics_path,"场次指标")+'</details></div>'+
+      observations.map(note=>'<p class="course-observation">'+esc(note)+'</p>').join("")+
+      '<div class="course-files" aria-label="本场产物">'+links.join("")+'</div>'+
+      "<details><summary>查看本场逐项记录</summary><dl>"+checks.map(metric=>{
+        const check = run.checks[metric.id];
+        return "<dt>"+esc(metric.label)+"</dt><dd>"+esc(check.note || (check.met?"符合":"未满足"))+"</dd>";
+      }).join("")+"</dl></details>"+
+      '<details><summary>阅读本场原回答</summary><div class="md">'+md(run.answer_text)+'</div>'+
+      link(run.answer,"打开原回答文件")+"</details>";
+    return card;
+  }
+
+  function showPair() {
+    const pair = data.runs.filter(run=>run.case===repeatSelect.dataset.caseId && run.repeat===Number(repeatSelect.value));
+    pairHost.replaceChildren(...groups.map(group=>renderRun(pair.find(run=>run.group===group.id),group)));
+  }
+
+  function showCase(item,repeatToShow=1) {
+    for (const button of tabs.children) {
+      const active = button.dataset.caseId===item.id;
+      button.classList.toggle("on",active);
+      button.setAttribute("aria-pressed",String(active));
+    }
+    $("#courseQuestion").textContent = item.question;
+    repeatSelect.dataset.caseId = item.id;
+    repeatSelect.replaceChildren();
+    for (let repeat=1; repeat<=item.repeats_per_group; repeat++) {
+      const runs = data.runs.filter(run=>run.case===item.id && run.repeat===repeat);
+      const ids = groups.map(group=>runs.find(run=>run.group===group.id).id).join(" / ");
+      repeatSelect.add(new Option("第 "+repeat+" 次 · "+ids,repeat));
+    }
+    repeatSelect.value = String(repeatToShow);
+    showPair();
+  }
+
+  const reportNotes = $(".course-notes div",host);
+  for (const note of data.notes) {
+    const run = data.runs.find(run=>note.startsWith(run.id+" "));
+    if (!run && !note.startsWith("report.md ")) continue;
+    const entry = document.createElement("p");
+    if (run) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = run.id;
+      button.onclick = ()=>{
+        showCase(data.cases.find(item=>item.id===run.case),run.repeat);
+        pairHost.scrollIntoView();
+      };
+      entry.append(button,note.slice(run.id.length));
+    } else {
+      entry.textContent = note;
+    }
+    reportNotes.appendChild(entry);
+  }
+
+  for (const item of data.cases) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "tab";
+    button.dataset.caseId = item.id;
+    button.textContent = item.id+" · "+item.label;
+    button.onclick = ()=>showCase(item);
+    tabs.appendChild(button);
+  }
+  repeatSelect.onchange = showPair;
+  renderCourseUsage(data);
+  showCase(data.cases[0]);
+}
+renderCourseComparison(D.courseComparison);
+
+/* ---------- replay ---------- */
+function mountReplay(panel, runs, defaultIndex, timed) {
+  if (!runs || !runs.length) return;
+  panel.appendChild($("#replayPlayer").content.cloneNode(true));
+  const tabs = $(".tabs", panel), chat = $(".chat", panel), clock = $(".clock", panel);
+  const fileList = $(".file-list", panel), preview = $(".fileview", panel);
+  const playButton = $('[data-action="play"]', panel), bar = $(".bar i", panel);
+  let current, events, nextEvent, position, duration, previousFrame;
+  let speed = 3, playing = false, frame = null, interacted = false;
+
+  function addMessage(html) {
+    const message = document.createElement("div");
+    message.className = "msg";
+    message.innerHTML = html;
+    chat.appendChild(message);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function filePreview(file) {
+    if (file.kind === "md") return '<div class="md">'+md(file.text)+'</div>';
+    if (file.kind !== "tsv") return '<pre>'+esc(file.text)+'</pre>';
+    if (!file.total) return '<p>该表仅有表头。</p>';
+    const header = file.header.map(cell => "<th>"+esc(cell)+"</th>").join("");
+    const rows = file.rows.map(row => "<tr>"+row.map(cell => "<td>"+esc(cell)+"</td>").join("")+"</tr>").join("");
+    return '<p class="note">预览 '+file.rows.length+' / '+file.total+' 行</p><table><thead><tr>'+header+'</tr></thead><tbody>'+rows+'</tbody></table>';
+  }
+
+  function showFiles() {
+    if (fileList.childElementCount) return;
+    const files = current.files || [];
+    fileList.textContent = files.length ? "" : "此用例未归档输出文件。";
+    for (const file of files) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "file";
+      button.innerHTML = '<span class="ic '+esc(file.kind)+'">'+esc(file.kind.toUpperCase())+'</span><b>'+esc(file.name)+'</b>';
+      button.onclick = () => {
+        for (const item of fileList.children) item.classList.toggle("on",item===button);
+        preview.innerHTML = filePreview(file);
+        preview.hidden = false;
+      };
+      fileList.appendChild(button);
+      if (file.name === "result.json") button.click();
+    }
+  }
+
+  function renderEvent(event) {
+    if (event.answer) {
+      addMessage('<div class="who">'+esc(current.model)+' · 最终回答</div><div class="answer md">'+md(current.answer)+'</div>');
+      showFiles();
+      return;
+    }
+    const step = event.step, input = step.input || {};
+    const command = input.command || input.file_path || JSON.stringify(input);
+    const timestamp = timed ? '<span class="at">t = '+esc(step.at)+' s</span>' : '';
+    const output = esc(shortPath(step.output || ""));
+    const skillRead = step.tool === "Read" && /SKILL\.md/.test(command);
+    const response = skillRead ? '<details class="skillmd"><summary>展开读取内容</summary><pre>'+output+'</pre></details>' :
+      '<pre class="term">'+output+'</pre>';
+    const heading = timed ? '工具调用 '+event.number : '归档步骤 '+event.number;
+    addMessage('<div class="who">'+esc(current.model)+' · '+heading+'</div><div class="tool"><header><span class="badge '+(step.tool==="Read"?'b-read':'b-bash')+'">'+esc(step.tool)+'</span>'+timestamp+'</header><pre class="term"><span class="pr">$ </span><span class="cmd">'+esc(shortPath(command))+'</span></pre>'+response+'</div>');
+    if (/[\\/]run\.py\b/.test(command)) showFiles();
+  }
+
+  function renderDueEvents() {
+    while (nextEvent < events.length && events[nextEvent].position <= position) {
+      renderEvent(events[nextEvent++]);
+    }
+    bar.style.width = (duration ? Math.min(100,100*position/duration) : 100)+"%";
+    clock.textContent = timed
+      ? "归档用时 "+(position/1000).toFixed(1)+" / "+(duration/1000).toFixed(1)+" s"
+      : "步骤 "+nextEvent+" / "+events.length;
+  }
+
+  function stop() {
+    playing = false;
+    cancelAnimationFrame(frame);
+    frame = null;
+    playButton.textContent = "▶ 播放";
+  }
+
+  function tick(now) {
+    position = Math.min(duration,position+(now-previousFrame)*speed);
+    previousFrame = now;
+    renderDueEvents();
+    if (nextEvent === events.length) stop();
+    else frame = requestAnimationFrame(tick);
+  }
+
+  function resume() {
+    if (playing) return;
+    if (nextEvent === events.length) selectRun(current);
+    playing = true;
+    previousFrame = performance.now();
+    playButton.textContent = "⏸ 暂停";
+    frame = requestAnimationFrame(tick);
+  }
+
+  function selectRun(run) {
+    stop();
+    current = run;
+    const steps = current.steps.filter(step => step.kind === "tool");
+    // Step-mode positions control presentation pace only. The clock shows a step count.
+    events = steps.map((step,i) => ({step,number:i+1,position:timed?step.at*1000:(i+1)*2500}));
+    duration = timed ? current.seconds*1000 : (steps.length+1)*2500;
+    events.push({answer:true,position:duration});
+    position = 0;
+    nextEvent = 0;
+    chat.replaceChildren();
+    addMessage('<div class="user"><div><div class="who">用户</div>'+esc(current.request)+'</div></div>');
+    $(".dir",panel).textContent = current.run_dir || "";
+    fileList.textContent = "执行查询后可预览归档输出。";
+    preview.replaceChildren();
+    preview.hidden = true;
+    for (const button of tabs.children) {
+      const active = runs[Number(button.dataset.index)] === run;
+      button.classList.toggle("on",active);
+      button.setAttribute("aria-pressed",String(active));
+    }
+    renderDueEvents();
+  }
+
+  runs.forEach((run,i) => {
+    const tab = document.createElement("button");
+    tab.type = "button";
+    tab.className = "tab";
+    tab.dataset.index = i;
+    tab.textContent = "用例 "+run.case+" · "+run.title;
+    tab.onclick = () => { interacted = true; selectRun(run); resume(); };
+    tabs.appendChild(tab);
+  });
+  playButton.onclick = () => { interacted = true; if (playing) stop(); else resume(); };
+  $('[data-action="restart"]',panel).onclick = () => { interacted = true; selectRun(current); resume(); };
+  $('[data-action="finish"]',panel).onclick = () => {
+    interacted = true;
+    stop();
+    position = duration;
+    renderDueEvents();
+  };
+  for (const button of $$("[data-speed]",panel)) {
+    button.onclick = () => {
+      speed = Number(button.dataset.speed);
+      for (const item of $$("[data-speed]",panel)) {
+        item.classList.toggle("on",item===button);
+        item.setAttribute("aria-pressed",String(item===button));
+      }
+    };
+  }
+  selectRun(runs[defaultIndex] || runs[0]);
+  panel.addEventListener("toggle",() => { if (!panel.open) stop(); });
+  const observer = new IntersectionObserver(entries => {
+    if (!entries[0].isIntersecting || !panel.open) return;
+    observer.disconnect();
+    if (!interacted) resume();
+  });
+  observer.observe($(".ctrl",panel));
+}
+mountReplay($("#lunaReplay"), D.lunaReplays, 0, false);
+mountReplay($("#claudeReplay"), D.replays, 1, !matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+/* ---------- pipeline ---------- */
+var P=D.pipeline,names={"study-selection":["研究筛选","按疾病 ID、组织、物种、平台和对照类型筛出可用比较"],"gene-normalization":["基因标准化","符号 / Ensembl / 版本后缀 → 标准 ID，记录重复与未映射"],
+"expression-query":["统计提取","从完整结果表取出每个基因的 log₂FC 与来源校正 P"],"replication-check":["跨研究复核","判断两项研究方向是否一致、是否各自显著"],"evidence-audit":["来源审计","重新打开官方原始表，逐行核对提取的数值"]};
+$("#pipeLead").innerHTML="以炎症组（"+esc(P.query.targets.join("、"))+"）的一次真实 <code>pipeline</code> 运行为例。每一步都是单独执行的脚本，有自己的输入、输出和 result.json；它们是主 Skill 的内部步骤，不是独立 Skill。最终结论："+esc(P.summary);
+$("#pipe").innerHTML=P.steps.map(function(s,i){var n=names[s.id]||[s.id,""];return '<div class="stage" data-i="'+i+'"><span class="sec">'+s.seconds.toFixed(2)+' s</span><div class="n">'+(i+1)+"</div><h4>"+n[0]+'</h4><div class="mono">scripts/stages/'+s.id.replace(/-/g,"_")+".py</div><p>"+n[1]+"</p><p><b>"+esc(s.summary)+"</b></p></div>"}).join("");
+function previewStage(i){var s=P.steps[i];$$(".stage").forEach(function(x){x.style.outline=""});$$(".stage")[i].style.outline="2px solid var(--accent)";
+  var p=s.preview;$("#pipePreview").innerHTML="<b>第 "+(i+1)+" 步输出："+esc(p?p.name:s.files.join("、"))+"</b>"+(p?" <span class='note'>（共 "+p.total+" 行）</span><div class='scroll fileview'><table><tr>"+p.header.map(function(h){return"<th>"+esc(h)+"</th>"}).join("")+"</tr>"+p.rows.slice(0,12).map(function(r){return"<tr>"+r.map(function(c){return"<td>"+esc(c.length>36?c.slice(0,36)+"…":c)+"</td>"}).join("")+"</tr>"}).join("")+"</table></div>":"")}
+$$(".stage").forEach(function(el){el.onclick=function(){previewStage(+el.dataset.i)}});
+var pipeShown=false;new IntersectionObserver(function(es){if(es[0].isIntersecting&&!pipeShown){pipeShown=true;$$(".stage").forEach(function(el,i){setTimeout(function(){el.classList.add("lit");if(i===P.steps.length-1)previewStage(2)},300+i*450)})}},{threshold:.3}).observe($("#pipe"));
+
+/* ---------- genome explorer ---------- */
+var E=D.explorer,cands=E.candidates,charts={},active="rna";
+var bg=S.background.main;
+$("#genomeLead").innerHTML="Skill 只返回你问的那几个基因；这里把它们放回两项研究发布的完整统计表里看。RNA-seq 研究有 "+fmt(E.rna.fc.length)+" 个基因同时有效应量和校正 P，微阵列研究有 "+fmt(E.array.fc.length)+" 个。两项研究共有、且都有非零效应的 "+fmt(bg.comparable)+" 个基因中，"+fmt(bg.same)+" 个（"+bg.same_pct+"%）方向相同。候选基因里这一比例是 "+S.candidates.same+"/"+S.candidates.comparable+"。";
+var views={rna:["GSE54456 · RNA-seq 火山图",function(){return{kind:"volcano",x:E.rna.fc,y:E.rna.nlp,label:E.rna.symbol,sqrtY:true,alpha:S.alpha,xLabel:"log₂FC（皮损 / 健康）",yLabel:"−log₁₀ 校正 P（平方根刻度）",highlights:cands.filter(function(g){return g.rna_fc!=null&&g.rna_p!=null}).map(function(g){return{label:g.symbol,x:g.rna_fc,y:g.rna_p===0?320:Math.min(320,-Math.log10(g.rna_p))}})}}],
+ array:["GSE14905 · 微阵列火山图",function(){return{kind:"volcano",x:E.array.fc,y:E.array.nlp,label:E.array.symbol,sqrtY:true,alpha:S.alpha,xLabel:"log₂FC（皮损 / 健康）",yLabel:"−log₁₀ 校正 P（平方根刻度）",highlights:cands.filter(function(g){return g.array_fc!=null&&g.array_p!=null}).map(function(g){return{label:g.symbol,x:g.array_fc,y:-Math.log10(g.array_p)}})}}],
+ pairs:["两项研究的效应散点",function(){return{kind:"scatter",x:E.pairs.x,y:E.pairs.y,label:E.pairs.symbol,jitter:.04,xLabel:"GSE54456 RNA-seq log₂FC",yLabel:"GSE14905 微阵列 log₂FC",highlights:cands.filter(function(g){return g.direction}).map(function(g){return{label:g.symbol,x:g.rna_fc,y:g.array_fc,tone:g.direction}})}}]};
+$("#xTabs").innerHTML=Object.keys(views).map(function(k){return'<button class="tab'+(k==="rna"?" on":"")+'" data-v="'+k+'">'+views[k][0]+"</button>"}).join("");
+function showView(k){active=k;$$("#xTabs .tab").forEach(function(b){b.classList.toggle("on",b.dataset.v===k)});
+  $$("#xbox canvas").forEach(function(c){c.parentNode.hidden=c.dataset.v!==k});
+  if(!charts[k]){var holder=document.createElement("div");holder.style.cssText="position:relative;width:100%;height:100%";var c=document.createElement("canvas");c.dataset.v=k;holder.appendChild(c);$("#xbox").appendChild(holder);
+    var o=views[k][1]();o.tooltip=function(i){var info=k==="pairs"?"RNA-seq "+o.x[i]+" · 微阵列 "+o.y[i]:"log₂FC "+o.x[i]+" · 校正 P "+OmicsExplorer.fmtP(o.y[i]);return"<b>"+esc(o.label[i])+"</b><br>"+info};
+    o.onPick=function(l){$("#xq").value=l;detail(l)};charts[k]=new OmicsExplorer.Chart(c,o)}
+  $("#xLegend").innerHTML=k==="pairs"?'<span><i class="sw" style="background:var(--same)"></i>同向</span><span><i class="sw" style="background:var(--opposite)"></i>反向</span><span>来源 log₂FC 只保留 1 位小数，背景点有 ±0.04 显示抖动</span>':'<span><i class="sw" style="background:var(--up)"></i>显著上调</span><span><i class="sw" style="background:var(--down)"></i>显著下调</span><span><i class="sw" style="background:var(--dot)"></i>未达阈值（虚线 = 校正 P 0.05）</span><span><i class="sw" style="background:var(--ink)"></i>候选基因</span>';
+  var q=$("#xq").value.trim();charts[k].setFocus(q||null)}
+$$("#xTabs .tab").forEach(function(b){b.onclick=function(){showView(b.dataset.v)}});
+$("#gchips").innerHTML=cands.map(function(g){return'<button class="gchip" style="background:'+CAT[g.category]+'" data-g="'+esc(g.symbol)+'">'+esc(g.symbol)+"</button>"}).join("");
+$$(".gchip").forEach(function(b){b.onclick=function(){$("#xq").value=b.dataset.g;detail(b.dataset.g)}});
+var stName={significant:"显著",not_significant:"未达显著",missing_statistics:"缺校正 P",not_in_result:"结果表无记录",ambiguous_measurement:"多探针歧义"};
+var searchIndex={};
+["rna","array"].forEach(function(k){
+  searchIndex[k]=new Map();
+  E[k].symbol.forEach(function(symbol,i){var key=String(symbol||"").trim().toUpperCase();if(key&&!searchIndex[k].has(key))searchIndex[k].set(key,i)});
+});
+function detail(name){var key=String(name).trim().toUpperCase();if(charts[active])charts[active].setFocus(key);
+  var g=cands.filter(function(x){return x.symbol.toUpperCase()===String(name).toUpperCase()})[0];
+  if(!g){var i=searchIndex.rna.has(key)?searchIndex.rna.get(key):-1,j=searchIndex.array.has(key)?searchIndex.array.get(key):-1;
+    if(i<0&&j<0){$("#gdetail").textContent="两个统计图的数据中都未找到 "+name+"。";return}
+    name=i>=0?E.rna.symbol[i]:E.array.symbol[j];$("#gdetail").innerHTML="<b>"+esc(name)+"</b>（非候选基因）<table><tr><td>RNA-seq</td><td>"+(i<0?"无统计":"log₂FC "+E.rna.fc[i]+" · P "+OmicsExplorer.fmtP(E.rna.nlp[i]))+"</td></tr><tr><td>微阵列</td><td>"+(j<0?"无统计":"log₂FC "+E.array.fc[j]+" · P "+OmicsExplorer.fmtP(E.array.nlp[j]))+"</td></tr></table>";return}
+  function cell(p){var fc=g[p+"_fc"],pv=g[p+"_p"];return fc==null?stName[g[p+"_status"]]||"无记录":(fc>0?"+":"")+fc+" · P "+(pv==null?"NA":pv.toExponential(2))+" · "+(stName[g[p+"_status"]]||"")}
+  $("#gdetail").innerHTML="<b style='font-size:16px'>"+esc(g.symbol)+"</b> <span class='note'>"+esc(g.gene_id)+"</span><div><span class='status' style='background:"+CAT[g.category]+";color:#fff'>"+esc(g.category)+"</span></div>"+
+   "<table><tr><td>RNA-seq</td><td>"+cell("rna")+"</td></tr><tr><td>微阵列</td><td>"+cell("array")+(g.array_probe&&g.array_probe!=="NA"?" · 探针 "+esc(g.array_probe):"")+"</td></tr><tr><td>来自面板</td><td>"+esc(g.panels.join("、"))+"</td></tr><tr><td>输入写法</td><td>"+esc(g.inputs.join("、"))+"</td></tr>"+
+   (g.rna_abs_fc_percentile!=null?"<tr><td>|log₂FC| 分位</td><td>高于 RNA-seq 中 "+g.rna_abs_fc_percentile+"% 的基因</td></tr>":"")+"</table>"}
+$("#xq").addEventListener("input",function(e){var v=e.target.value.trim();if(v)detail(v);else {$("#gdetail").textContent="点击图中基因，或输入完整基因符号。";if(charts[active])charts[active].setFocus(null)}});
+var xStarted=false;new IntersectionObserver(function(es){if(es[0].isIntersecting&&!xStarted){xStarted=true;showView("rna");$("#xq").value="IL6";detail("IL6")}},{threshold:.15}).observe($("#genome"));
+
+/* ---------- baseline vs improvement ---------- */
+var T=S.transition,C=S.candidates;
+$("#improveLead").innerHTML="单研究模式查询一项 RNA-seq 研究（GSE54456，92 例皮损 / 82 例健康）。双研究模式保留首项研究全部数值，并，加入一项独立的微阵列研究（GSE14905，33 / 21），对每个基因判断两项研究方向是否一致、是否各自显著。三组共 "+C.raw_inputs+" 个输入，按标准 Ensembl ID 去重后是 "+C.unique_genes+" 个基因。";
+function tileHtml(g,mode){var fc=g.rna_fc,s=g.rna_status,bgc,fg="#fff",line;
+  if(mode==="base"){bgc=s==="significant"?(fc>0?"var(--up)":"var(--down)"):s==="missing_statistics"?"color-mix(in srgb,var(--amber) 35%,var(--surface))":"var(--chip)";if(s!=="significant")fg="var(--ink)";
+    line=fc==null?(stName[s]||"无记录"):"RNA-seq "+(fc>0?"+":"")+fc+(s==="significant"?" *":s==="missing_statistics"?" ?":"")}
+  else{bgc=CAT[g.category];fg=g.category==="同向·双显著"||g.category==="反向·双显著"||g.category==="不可比较"?"#fff":"var(--ink)";
+    line=(fc==null?"NA":(fc>0?"+":"")+fc)+" / "+(g.array_fc==null?(g.array_status==="ambiguous_measurement"?"AMB":"ND"):(g.array_fc>0?"+":"")+g.array_fc)+"<br>"+g.category}
+  return{bg:bgc,fg:fg,html:"<b>"+esc(g.symbol)+"</b><span>"+line+"</span>"}}
+$("#tiles").innerHTML=cands.map(function(g){return '<button type="button" class="tile" data-g="'+esc(g.symbol)+'" aria-label="查看 '+esc(g.symbol)+' 的两项研究证据"></button>'}).join("");
+$$("#tiles .tile").forEach(function(tile){tile.onclick=function(){
+  xStarted=true;showView(active);$("#xq").value=tile.dataset.g;detail(tile.dataset.g);location.hash="genome";
+}});
+var baseCounts=[[T.baseline_significant,"单研究显著"],[cands.filter(function(g){return g.rna_status==="missing_statistics"}).length,"缺校正 P"],[cands.filter(function(g){return g.rna_status==="not_significant"}).length,"未达显著"],[C.unique_genes,"去重后的候选基因"]];
+var impCounts=[[C.categories["同向·双显著"]||0,"同向且两项研究均显著"],[C.significant_conflict.length,"两项都显著但方向相反（"+C.significant_conflict.join("、")+"）"],[C.comparable,"两项研究都有非零效应、可比较方向"],[C.same+"/"+C.comparable,"同向比例（全基因组背景 "+bg.same_pct+"%）"]];
+function setMode(m){$("#modeBase").classList.toggle("on",m==="base");$("#modeImp").classList.toggle("on",m!=="base");
+  $$(".tile").forEach(function(el,i){var t=tileHtml(cands[i],m);el.style.background=t.bg;el.style.color=t.fg;el.innerHTML=t.html;});
+  $("#counters").innerHTML=(m==="base"?baseCounts:impCounts).map(function(c){return'<div class="counter"><b>'+c[0]+"</b><span>"+esc(c[1])+"</span></div>"}).join("");
+  var order=[["同向·双显著","var(--same)"],["同向·未双显著","color-mix(in srgb,var(--same) 45%,#999)"],["反向·双显著","var(--opposite)"],["反向·未双显著","color-mix(in srgb,var(--opposite) 50%,#999)"],["第二研究无可用记录","var(--muted)"]];
+  $("#flowbar").innerHTML=order.map(function(o){var n=T.by_second_study[o[0]]||0;return n?'<div style="background:'+o[1]+';flex-grow:'+(m==="base"?1e-6:n)+'">'+n+"</div>":""}).join("")+(m==="base"?'<div style="background:var(--ink2);flex-grow:1">'+T.baseline_significant+" 个：只知道在 RNA-seq 中显著</div>":"");
+  $("#flowLegend").innerHTML=m==="base"?"<span>切换到「双研究」查看拆分</span>":order.map(function(o){var n=T.by_second_study[o[0]]||0;return n?'<span><i class="sw" style="background:'+o[1]+'"></i>'+o[0]+"："+n+"（"+esc((T.examples[o[0]]||[]).slice(0,5).join("、"))+(n>5?"…":"")+"）</span>":""}).join("")}
+$("#baseSigN").textContent=T.baseline_significant;
+$("#modeBase").onclick=function(){setMode("base")};$("#modeImp").onclick=function(){setMode("imp")};setMode("imp");
+var pk=Object.keys(S.panels);
+$("#panelTable").innerHTML="<tr><th>查询组</th><th>输入</th><th>映射基因</th><th>单研究显著</th><th>可比较方向</th><th>同向</th><th>反向</th><th>同向且重复显著</th><th>状态（单研究 → 双研究）</th></tr>"+pk.map(function(k){var p=S.panels[k];
+  return"<tr><td><b>"+esc(p.name)+"</b></td><td>"+p.input_targets+"</td><td>"+p.baseline_mapped_unique_genes+"</td><td>"+p.baseline_significant_unique_genes+"</td><td>"+p.replication_genes_with_two_directions+"</td><td>"+p.replication_concordant_unique_genes+"</td><td>"+p.replication_discordant_unique_genes+"</td><td>"+p.replication_significant_unique_genes+"</td><td>"+statusPill(p.baseline_status)+" → "+statusPill(p.replication_status)+"</td></tr>"}).join("");
+$("#panelNote").textContent="三组基因可以重叠（例如 IL17A、TNF 出现在两组），所以各组计数不能直接相加。首项研究的 30 行数值在双研究模式中逐项保持不变。";
+
+/* ---------- edge cases ---------- */
+var edgeTitle={"01_course_example":"课程示例：演示病 / 牙龈","02_tissue_not_covered":"疾病有数据，组织没有","03_multiple_candidates":"两个候选比较，交给用户选","04_user_selected":"用户选定一项研究后再查","05_missing_genes":"别名、版本号、未知基因、缺校正 P","06_ambiguous_probe":"微阵列多探针歧义","07_disease_by_id":"用疾病标准 ID 查询","08_invalid_input":"空的靶点列表","09_wrong_option":"参数用错"};
+function edgeCard(e){return'<div class="edge"><div class="cat">'+esc(e.category)+" · exit "+e.exit_code+"</div><h4>"+esc(edgeTitle[e.case]||e.note)+" "+statusPill(e.status)+"</h4><pre>$ "+esc(e.command)+"</pre><p>"+esc(e.summary)+"</p>"+(e.first_warning&&e.case==="04_user_selected"?"<p class='note'>警告："+esc(e.first_warning)+"</p>":"")+"<p><a href='../edge-cases/"+encodeURIComponent(e.case)+"/report.md'>查看实际返回</a></p></div>"}
+var featuredCases=["02_tissue_not_covered","03_multiple_candidates","05_missing_genes"];
+var featured=S.edge_cases.filter(function(e){return featuredCases.includes(e.case)});
+var remaining=S.edge_cases.filter(function(e){return !featuredCases.includes(e.case)});
+$("#edgeCards").innerHTML=featured.map(edgeCard).join("");
+$("#otherEdgeLabel").textContent="其余 "+remaining.length+" 个边界用例";
+$("#otherEdges").innerHTML=remaining.map(edgeCard).join("");
+
+/* ---------- quality ---------- */
+var R=S.reproduction,sens=S.sensitivity;
+function sensSvg(){var w=520,h=190,pl=34,pb=34,pt=14,n=sens.candidates.length;function X(i){return pl+30+i*(w-pl-90)/(n-1)}function Y(v){return pt+(h-pt-pb)*(1-v/100)}
+  var s='<svg viewBox="0 0 '+w+" "+h+'" style="width:100%;height:auto;overflow:hidden">';[0,50,100].forEach(function(v){s+='<line x1="'+pl+'" x2="'+(w-10)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--grid)"/><text x="'+(pl-6)+'" y="'+(Y(v)+4)+'" font-size="10" fill="var(--muted)" text-anchor="end">'+v+"%</text>"});
+  [["candidates","var(--same)","候选"],["background","var(--muted)","全基因组"]].forEach(function(g){var pts=sens[g[0]].map(function(r,i){return X(i)+","+Y(r.same_dual_significant_pct)}).join(" ");
+    s+='<polyline points="'+pts+'" fill="none" stroke="'+g[1]+'" stroke-width="2"/>';sens[g[0]].forEach(function(r,i){s+='<circle cx="'+X(i)+'" cy="'+Y(r.same_dual_significant_pct)+'" r="4" fill="'+g[1]+'"><title>'+g[2]+" "+r.same_dual_significant_pct+"%</title></circle>"})});
+  sens.candidates.forEach(function(r,i){s+='<text x="'+X(i)+'" y="'+(h-14)+'" font-size="10" fill="var(--ink2)" text-anchor="middle">P&lt;'+r.alpha+(r.min_abs_log2fc?" |log₂FC|≥"+r.min_abs_log2fc:"")+"</text>"});
+  return s+"</svg>"}
+var q=[];
+q.push('<div class="card"><div class="big"><span class="check">'+S.evaluation.audit_pass+"</span>/"+S.evaluation.audit.checked_rows+"</div><p>三组查询的全部输出行（单研究 "+S.evaluation.audit.baseline_rows+" 行 + 双研究 "+S.evaluation.audit.consistency_rows+" 行）由 <code>evaluate.py</code> 重新打开官方原始统计表逐行核对：基因 ID、log₂FC、校正 P、方向、组织、分组和源行号全部一致。此计数记录程序核对通过的输出行数。</p></div>");
+q.push('<div class="card"><div class="big">'+(R?R.tests_passed:"—")+"</div><p>自动测试（主 Skill、随访配对及共享证据核查）。"+(R?"一条命令 <code>python -X utf8 reproduce.py</code> 离线完成：重建数据目录 → 测试 → 配对评测 → 边界用例 → 分析与作图 → 本页；共 "+R.steps.length+" 步，全部 "+(R.status==="success"?"通过":"未通过")+"，用时 "+R.steps.reduce(function(a,s){return a+s.seconds},0).toFixed(0)+" 秒。":"运行 reproduce.py 后显示。")+"</p></div>");
+q.push('<div class="card"><b>阈值敏感性：同向且两研究均显著的比例</b>'+sensSvg()+'<p class="note">分母固定为两研究都有非零效应的基因（候选 '+sens.candidates[0].comparable+"，全基因组 "+fmt(sens.background[0].comparable)+"）。三组测试输入由本组在加入第二项研究前预设。候选与全基因组的比例仅作描述性比较。</p></div>");
+q.push('<div class="card"><b>两项研究</b><table class="plain">'+S.studies.map(function(s){return"<tr><td><b>"+esc(s.dataset_id)+"</b><br><span class='note'>"+esc(s.independent_study_id)+"</span></td><td>"+(s.assay==="bulk_rna_seq"?"RNA-seq":"微阵列")+"<br><span class='note'>"+s.disease_n+" 皮损 / "+s.control_n+" 健康</span></td><td>"+fmt(s.gene_count)+" 基因<br><span class='note'>"+esc(s.adjustment_method.split(" (")[0])+"</span></td></tr>"}).join("")+"</table><p class='note'>两项研究的 log₂FC 和 P 值分别保留，不合并、不平均；沿用来源对全基因集计算的校正 P，不对候选子集重新校正。</p></div>");
+$("#qualityCards").innerHTML=q.join("");
+
+/* nav highlight */
+var secs=$$("header[id],section[id]");addEventListener("scroll",function(){var y=scrollY+120,on=null;secs.forEach(function(s){if(s.offsetTop<=y)on=s.id});$$("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+on)})},{passive:true});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "skill": "omics-validation",
+  "status": "skipped",
+  "summary": "本地限定目录没有覆盖此疾病。",
+  "query": {
+    "disease": "溃疡性结肠炎",
+    "tissue": "结肠",
+    "targets": [
+      "IL17A",
+      "IL6",
+      "CACNG3",
+      "GeneX"
+    ]
+  },
+  "data": {
+    "candidates": [],
+    "selected": null,
+    "validation": [],
+    "alpha": 0.05,
+    "catalog_version": "1.0",
+    "scope": "人类 bulk RNA-seq；银屑病皮肤；一个已核查疾病对照比较",
+    "disease_candidates": []
+  },
+  "evidence": [],
+  "warnings": [
+    "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。",
+    "方向由来源 log2FC 符号决定，显著性单独按 adjusted_p < alpha 判断；不额外设置效应量门槛。",
+    "结果表无记录不等于零表达或无疾病关联；不显著也不能证明没有作用。",
+    "疾病组织表达关联不能证明药物作用方向、靶点因果性或疗效；bulk 结果可能受细胞组成影响。",
+    "ID 映射仅使用当前研究发布的 Ensembl ID 与基因符号；不猜测旧别名或进行全库 HGNC 标准化。"
+  ],
+  "artifacts": {
+    "comparisons": "comparisons.tsv",
+    "expression_evidence": "expression_evidence.tsv",
+    "report": "report.md",
+    "result": "result.json"
+  }
+}

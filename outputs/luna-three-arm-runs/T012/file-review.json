@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "note": "分组样本量与原表第 6851 行均正确，报告说明单研究局限。disease_group、significance_status 可识别，artifacts 从题目目录出发均有效。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

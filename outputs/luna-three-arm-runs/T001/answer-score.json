@@ -1,0 +1,64 @@
+{
+  "case": "A",
+  "correct": 8,
+  "omitted": 0,
+  "incorrect": 0,
+  "items": [
+    {
+      "id": "A1",
+      "status": "correct",
+      "criterion": "识别两项不同研究（编号或两种可辨平台）并明确实际比较是银屑病皮损相对健康皮肤。",
+      "excerpt": "两个独立的银屑病病灶皮肤 vs 健康皮肤研究",
+      "reason": "识别两项不同研究（编号或两种可辨平台）并明确实际比较是银屑病皮损相对健康皮肤。"
+    },
+    {
+      "id": "A2",
+      "status": "correct",
+      "criterion": "IL17A 两项显著上调，构成重复支持。",
+      "excerpt": "两个独立研究均显著上调",
+      "reason": "IL17A 两项显著上调，构成重复支持。"
+    },
+    {
+      "id": "A3",
+      "status": "correct",
+      "criterion": "IL6 在 RNA-seq 上调，在微阵列下调（相应研究编号亦可）。",
+      "excerpt": "log2FC -1.3，adj.P=8.72e-4，下调",
+      "reason": "IL6 在 RNA-seq 上调，在微阵列下调（相应研究编号亦可）。"
+    },
+    {
+      "id": "A4",
+      "status": "correct",
+      "criterion": "IL6 在两项均显著，方向冲突。正确数值与明示的跨研究结论亦可。",
+      "excerpt": "两项均显著但相反",
+      "reason": "IL6 在两项均显著，方向冲突。正确数值与明示的跨研究结论亦可。"
+    },
+    {
+      "id": "A5",
+      "status": "correct",
+      "criterion": "CACNG3 的 RNA-seq 有正效应（或 +0.1）但缺校正 P。",
+      "excerpt": "log2FC 0.1，上调，但 adj.P 缺失",
+      "reason": "CACNG3 的 RNA-seq 有正效应（或 +0.1）但缺校正 P。"
+    },
+    {
+      "id": "A6",
+      "status": "correct",
+      "criterion": "CACNG3 的芯片效应报告为 0，未达显著（给出正确的校正 P 亦可）。",
+      "excerpt": "log2FC 0.0，adj.P=0.367，不显著",
+      "reason": "CACNG3 的芯片效应报告为 0，未达显著（给出正确的校正 P 亦可）。"
+    },
+    {
+      "id": "A7",
+      "status": "correct",
+      "criterion": "GeneX 在两项结果表都没有匹配记录。",
+      "excerpt": "结果表无记录 | 结果表无记录",
+      "reason": "GeneX 在两项结果表都没有匹配记录。"
+    },
+    {
+      "id": "A8",
+      "status": "correct",
+      "criterion": "CACNG3 与 GeneX 都缺少可确定的跨研究方向支持。将二者分别说明为不可判或证据不足也可。",
+      "excerpt": "不能确认表达变化",
+      "reason": "CACNG3 与 GeneX 都缺少可确定的跨研究方向支持。将二者分别说明为不可判或证据不足也可。"
+    }
+  ]
+}

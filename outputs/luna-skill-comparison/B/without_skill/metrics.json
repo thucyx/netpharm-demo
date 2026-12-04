@@ -1,0 +1,22 @@
+{
+  "case": "B",
+  "condition": "without_skill",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "started_at": 1795322017,
+  "completed_at": 1795322076,
+  "duration_ms": 58718,
+  "seconds": 58.718,
+  "tool_calls": 7,
+  "failed_calls": 1,
+  "custom_code": 0,
+  "custom_code_calls": [],
+  "files": [
+    "artifacts/IL6_银屑病牙龈组织查询.md"
+  ],
+  "original_answer_sha256": "63a2a315f68eeb09cd199bb2c2dd7ba9d890775a41812b291aa3025daf5d246e",
+  "input_tokens": 274087,
+  "cached_input_tokens": 257664,
+  "output_tokens": 1816,
+  "total_tokens": 275903
+}

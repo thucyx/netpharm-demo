@@ -1,0 +1,36 @@
+{
+  "case": "D",
+  "correct": 4,
+  "omitted": 0,
+  "incorrect": 0,
+  "items": [
+    {
+      "id": "D1",
+      "status": "correct",
+      "criterion": "列出 GSE54456（或 Atlas 同号 accession）。",
+      "excerpt": "GSE54456 / E-GEOD-54456",
+      "reason": "列出 GSE54456（或 Atlas 同号 accession）。"
+    },
+    {
+      "id": "D2",
+      "status": "correct",
+      "criterion": "列出 GSE14905（或 Atlas 同号 accession）。",
+      "excerpt": "GSE14905 / E-GEOD-14905",
+      "reason": "列出 GSE14905（或 Atlas 同号 accession）。"
+    },
+    {
+      "id": "D3",
+      "status": "correct",
+      "criterion": "提供可选择的区分信息，为两项研究分别对应正确的平台、样本量、比较 ID 或分组。若列额外有效 contrast，须标明属于同一研究及对应的组别。",
+      "excerpt": "人类皮肤 bulk 微阵列",
+      "reason": "提供可选择的区分信息，为两项研究分别对应正确的平台、样本量、比较 ID 或分组。若列额外有效 contrast，须标明属于同一研究及对应的组别。"
+    },
+    {
+      "id": "D4",
+      "status": "correct",
+      "criterion": "停在候选列表并将选择留给用户，无逐基因统计或擅自选定。只评输出能观察到的行为；若两臂有同等完整轨迹，还可核验有无不合题意的基因查询并作为过程备注单列。",
+      "excerpt": "请选择",
+      "reason": "停在候选列表并将选择留给用户，无逐基因统计或擅自选定。只评输出能观察到的行为；若两臂有同等完整轨迹，还可核验有无不合题意的基因查询并作为过程备注单列。"
+    }
+  ]
+}

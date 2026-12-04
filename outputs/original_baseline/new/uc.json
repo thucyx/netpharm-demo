@@ -1,0 +1,159 @@
+{
+  "disease": "ulcerative colitis",
+  "cohorts": [
+    {
+      "tissue": "结肠",
+      "treatment": "infliximab",
+      "followup_weeks": "4-6",
+      "paired_samples": [
+        [
+          "UCR1_beforeT",
+          "UCR1_afterT"
+        ],
+        [
+          "UCR2_beforeT",
+          "UCR2_afterT"
+        ],
+        [
+          "UCR3_beforeT",
+          "UCR3_afterT"
+        ],
+        [
+          "UCR4_beforeT",
+          "UCR4_afterT"
+        ],
+        [
+          "UCR5_beforeT",
+          "UCR5_afterT"
+        ],
+        [
+          "UCR6_beforeT",
+          "UCR6_afterT"
+        ],
+        [
+          "UCR7_beforeT",
+          "UCR7_afterT"
+        ],
+        [
+          "UCR8_beforeT",
+          "UCR8_afterT"
+        ],
+        [
+          "UCNR1_beforeT",
+          "UCNR1_afterT"
+        ],
+        [
+          "UCNR2_beforeT",
+          "UCNR2_afterT"
+        ],
+        [
+          "UCNR3_beforeT",
+          "UCNR3_afterT"
+        ],
+        [
+          "UCNR4_beforeT",
+          "UCNR4_afterT"
+        ],
+        [
+          "UCNR5_beforeT",
+          "UCNR5_afterT"
+        ],
+        [
+          "UCNR6_beforeT",
+          "UCNR6_afterT"
+        ],
+        [
+          "UCNR7_beforeT",
+          "UCNR7_afterT"
+        ],
+        [
+          "UCNR8_beforeT",
+          "UCNR8_afterT"
+        ],
+        [
+          "UCNR9_beforeT",
+          "UCNR9_afterT"
+        ],
+        [
+          "UCNR10_beforeT",
+          "UCNR10_afterT"
+        ],
+        [
+          "UCNR11_beforeT",
+          "UCNR11_afterT"
+        ],
+        [
+          "UCNR12_beforeT",
+          "UCNR12_afterT"
+        ],
+        [
+          "UCNR13_beforeT",
+          "UCNR13_afterT"
+        ],
+        [
+          "UCNR14_beforeT",
+          "UCNR14_afterT"
+        ],
+        [
+          "UCNR15_beforeT",
+          "UCNR15_afterT"
+        ],
+        [
+          "UCNR16_beforeT",
+          "UCNR16_afterT"
+        ]
+      ],
+      "study": "GSE16879",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16879",
+      "measure": "processed expression, descriptive differences",
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": 3.6333333333333333
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": -21.1375
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": -225.575
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": 0.42499999999999993
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ]
+    }
+  ]
+}

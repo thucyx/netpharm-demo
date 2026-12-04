@@ -1,0 +1,163 @@
+{
+  "version": "evaluation",
+  "diseases": [
+    {
+      "id": "类风湿关节炎",
+      "name": "类风湿关节炎"
+    },
+    {
+      "id": "克罗恩病",
+      "name": "克罗恩病"
+    },
+    {
+      "id": "溃疡性结肠炎",
+      "name": "溃疡性结肠炎"
+    },
+    {
+      "id": "银屑病",
+      "name": "银屑病"
+    }
+  ],
+  "comparisons": [
+    {
+      "dataset_id": "GSE24742",
+      "disease_id": "类风湿关节炎",
+      "species": "Homo sapiens",
+      "tissue": "滑膜",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE24742.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "2eb5a5a619b28f36f245dc08e464024798c96c18db779ebec897c9ed8b491550",
+      "id": "ra",
+      "contrast": "followup"
+    },
+    {
+      "dataset_id": "GSE16879",
+      "disease_id": "克罗恩病",
+      "species": "Homo sapiens",
+      "tissue": "结肠",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE16879.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602",
+      "id": "cd_colon",
+      "contrast": "followup"
+    },
+    {
+      "dataset_id": "GSE16879",
+      "disease_id": "克罗恩病",
+      "species": "Homo sapiens",
+      "tissue": "结肠",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE16879.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602",
+      "id": "cd_colon_normal",
+      "contrast": "disease_vs_control"
+    },
+    {
+      "dataset_id": "GSE16879",
+      "disease_id": "克罗恩病",
+      "species": "Homo sapiens",
+      "tissue": "回肠",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE16879.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602",
+      "id": "cd_ileum",
+      "contrast": "followup"
+    },
+    {
+      "dataset_id": "GSE16879",
+      "disease_id": "克罗恩病",
+      "species": "Homo sapiens",
+      "tissue": "回肠",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE16879.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602",
+      "id": "cd_ileum_normal",
+      "contrast": "disease_vs_control"
+    },
+    {
+      "dataset_id": "GSE16879",
+      "disease_id": "溃疡性结肠炎",
+      "species": "Homo sapiens",
+      "tissue": "结肠",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE16879.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602",
+      "id": "uc",
+      "contrast": "followup"
+    },
+    {
+      "dataset_id": "GSE16879",
+      "disease_id": "溃疡性结肠炎",
+      "species": "Homo sapiens",
+      "tissue": "结肠",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE16879.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "8874d0d40217c3b92c44cead29bf15a0b157e45f62825c95b3c5183c0f513602",
+      "id": "uc_normal",
+      "contrast": "disease_vs_control"
+    },
+    {
+      "dataset_id": "GSE78097",
+      "disease_id": "银屑病",
+      "species": "Homo sapiens",
+      "tissue": "skin",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE78097.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "cf46577c856941cdb9c8dc35f9e1471de882622bb675a0f0c4a08aa4fa345bb2",
+      "id": "ps_severity",
+      "contrast": "severity"
+    },
+    {
+      "dataset_id": "GSE78097",
+      "disease_id": "银屑病",
+      "species": "Homo sapiens",
+      "tissue": "skin",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE78097.gz",
+      "platform": [
+        "GPL570"
+      ],
+      "matrix_sha256": "cf46577c856941cdb9c8dc35f9e1471de882622bb675a0f0c4a08aa4fa345bb2",
+      "id": "ps_severity_normal",
+      "contrast": "disease_vs_control"
+    },
+    {
+      "dataset_id": "GSE11903",
+      "disease_id": "银屑病",
+      "species": "Homo sapiens",
+      "tissue": "skin",
+      "assay": "bulk_microarray",
+      "matrix_file": ".agents\\skills\\omics-validation\\data\\trend\\GSE11903.gz",
+      "platform": [
+        "GPL571"
+      ],
+      "matrix_sha256": "daccd300286f2637b9ab8a40d791eb31e6f3e391236f01482f59c46377a60356",
+      "id": "ps_followup",
+      "contrast": "followup"
+    }
+  ]
+}

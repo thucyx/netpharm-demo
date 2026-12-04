@@ -1,0 +1,6 @@
+{
+  "status": "incomplete",
+  "note": "结构化结果保留牙龈 IL6 和 skipped，表中没有数据行。单读 report.md 未写明原问为牙龈 IL6。",
+  "machine_status": "manual_review",
+  "traceable": true
+}

@@ -1,0 +1,2041 @@
+{
+  "model": "gpt-5.6-luna",
+  "effort": "medium",
+  "n": 30,
+  "questions": {
+    "A": "帮我查 IL17A、IL6、CACNG3、GeneX 在银屑病的表达变化，用两个独立研究复核。请说出哪些结果可以确定，哪些缺东西。",
+    "B": "这次我只看银屑病患者的牙龈组织，请查 IL6。",
+    "C": "我只查皮肤组织里的 IL6，请选银屑病的 E-GEOD-14905:g3_g1。",
+    "D": "银屑病有哪些可用研究？先列出让我选，先别查基因。"
+  },
+  "overall": {
+    "with_skill": {
+      "n": 10,
+      "correct": 51,
+      "omitted": 0,
+      "incorrect": 0,
+      "answer_full": 10,
+      "four_files": 9,
+      "content_pass": 7,
+      "content_unresolved": 0,
+      "traceable": 10,
+      "four_anywhere": 10,
+      "items": 51,
+      "total_tokens": {
+        "n": 10,
+        "min": 176220,
+        "median": 242045.0,
+        "max": 323909,
+        "sum": 2460857
+      },
+      "uncached_input_tokens": {
+        "n": 10,
+        "min": 7300,
+        "median": 12361.0,
+        "max": 51533,
+        "sum": 164634
+      },
+      "cached_input_tokens": {
+        "n": 10,
+        "min": 165120,
+        "median": 228864.0,
+        "max": 313600,
+        "sum": 2280832
+      },
+      "output_tokens": {
+        "n": 10,
+        "min": 1100,
+        "median": 1530.5,
+        "max": 2193,
+        "sum": 15391
+      },
+      "seconds": {
+        "n": 10,
+        "min": 39.799,
+        "median": 50.589,
+        "max": 69.01,
+        "sum": 542.563
+      },
+      "tool_calls": {
+        "n": 10,
+        "min": 5,
+        "median": 7.0,
+        "max": 10,
+        "sum": 70
+      },
+      "macro_case_accuracy": 1.0
+    },
+    "without_skill": {
+      "n": 10,
+      "correct": 47,
+      "omitted": 4,
+      "incorrect": 0,
+      "answer_full": 6,
+      "four_files": 0,
+      "content_pass": 0,
+      "content_unresolved": 0,
+      "traceable": 10,
+      "four_anywhere": 0,
+      "items": 51,
+      "total_tokens": {
+        "n": 10,
+        "min": 142182,
+        "median": 317023.5,
+        "max": 720787,
+        "sum": 3371518
+      },
+      "uncached_input_tokens": {
+        "n": 10,
+        "min": 6836,
+        "median": 22513.5,
+        "max": 47284,
+        "sum": 214571
+      },
+      "cached_input_tokens": {
+        "n": 10,
+        "min": 134528,
+        "median": 292608.0,
+        "max": 670848,
+        "sum": 3140608
+      },
+      "output_tokens": {
+        "n": 10,
+        "min": 818,
+        "median": 1642.5,
+        "max": 2655,
+        "sum": 16339
+      },
+      "seconds": {
+        "n": 10,
+        "min": 30.273,
+        "median": 57.226,
+        "max": 93.009,
+        "sum": 585.898
+      },
+      "tool_calls": {
+        "n": 10,
+        "min": 4,
+        "median": 7.0,
+        "max": 13,
+        "sum": 76
+      },
+      "macro_case_accuracy": 0.9395833333333333
+    },
+    "without_skill_checklist": {
+      "n": 10,
+      "correct": 37,
+      "omitted": 13,
+      "incorrect": 1,
+      "answer_full": 6,
+      "four_files": 10,
+      "content_pass": 7,
+      "content_unresolved": 0,
+      "traceable": 10,
+      "four_anywhere": 10,
+      "items": 51,
+      "total_tokens": {
+        "n": 10,
+        "min": 237910,
+        "median": 378498.0,
+        "max": 662929,
+        "sum": 4009368
+      },
+      "uncached_input_tokens": {
+        "n": 10,
+        "min": 7743,
+        "median": 12720.5,
+        "max": 27680,
+        "sum": 143129
+      },
+      "cached_input_tokens": {
+        "n": 10,
+        "min": 227584,
+        "median": 361792.0,
+        "max": 630400,
+        "sum": 3831680
+      },
+      "output_tokens": {
+        "n": 10,
+        "min": 2099,
+        "median": 3303.0,
+        "max": 5204,
+        "sum": 34559
+      },
+      "seconds": {
+        "n": 10,
+        "min": 64.795,
+        "median": 93.5815,
+        "max": 140.572,
+        "sum": 961.704
+      },
+      "tool_calls": {
+        "n": 10,
+        "min": 7,
+        "median": 10.5,
+        "max": 16,
+        "sum": 106
+      },
+      "macro_case_accuracy": 0.8125
+    }
+  },
+  "by_case": {
+    "A": {
+      "with_skill": {
+        "n": 3,
+        "correct": 24,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 3,
+        "four_files": 3,
+        "content_pass": 3,
+        "content_unresolved": 0,
+        "traceable": 3,
+        "four_anywhere": 3,
+        "items": 24,
+        "total_tokens": {
+          "n": 3,
+          "min": 184930,
+          "median": 239491,
+          "max": 301534,
+          "sum": 725955
+        },
+        "uncached_input_tokens": {
+          "n": 3,
+          "min": 17635,
+          "median": 19051,
+          "max": 51533,
+          "sum": 88219
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "min": 165760,
+          "median": 218624,
+          "max": 247808,
+          "sum": 632192
+        },
+        "output_tokens": {
+          "n": 3,
+          "min": 1535,
+          "median": 1816,
+          "max": 2193,
+          "sum": 5544
+        },
+        "seconds": {
+          "n": 3,
+          "min": 47.912,
+          "median": 52.475,
+          "max": 69.01,
+          "sum": 169.397
+        },
+        "tool_calls": {
+          "n": 3,
+          "min": 5,
+          "median": 6,
+          "max": 8,
+          "sum": 19
+        }
+      },
+      "without_skill": {
+        "n": 3,
+        "correct": 23,
+        "omitted": 1,
+        "incorrect": 0,
+        "answer_full": 2,
+        "four_files": 0,
+        "content_pass": 0,
+        "content_unresolved": 0,
+        "traceable": 3,
+        "four_anywhere": 0,
+        "items": 24,
+        "total_tokens": {
+          "n": 3,
+          "min": 350867,
+          "median": 371311,
+          "max": 720787,
+          "sum": 1442965
+        },
+        "uncached_input_tokens": {
+          "n": 3,
+          "min": 21566,
+          "median": 25575,
+          "max": 47284,
+          "sum": 94425
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "min": 327040,
+          "median": 343808,
+          "max": 670848,
+          "sum": 1341696
+        },
+        "output_tokens": {
+          "n": 3,
+          "min": 1928,
+          "median": 2261,
+          "max": 2655,
+          "sum": 6844
+        },
+        "seconds": {
+          "n": 3,
+          "min": 68.47,
+          "median": 68.58,
+          "max": 93.009,
+          "sum": 230.059
+        },
+        "tool_calls": {
+          "n": 3,
+          "min": 8,
+          "median": 8,
+          "max": 13,
+          "sum": 29
+        }
+      },
+      "without_skill_checklist": {
+        "n": 3,
+        "correct": 12,
+        "omitted": 12,
+        "incorrect": 0,
+        "answer_full": 0,
+        "four_files": 3,
+        "content_pass": 2,
+        "content_unresolved": 0,
+        "traceable": 3,
+        "four_anywhere": 3,
+        "items": 24,
+        "total_tokens": {
+          "n": 3,
+          "min": 358098,
+          "median": 405164,
+          "max": 621231,
+          "sum": 1384493
+        },
+        "uncached_input_tokens": {
+          "n": 3,
+          "min": 12626,
+          "median": 14304,
+          "max": 20315,
+          "sum": 47245
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "min": 342144,
+          "median": 386688,
+          "max": 595712,
+          "sum": 1324544
+        },
+        "output_tokens": {
+          "n": 3,
+          "min": 3328,
+          "median": 4172,
+          "max": 5204,
+          "sum": 12704
+        },
+        "seconds": {
+          "n": 3,
+          "min": 92.332,
+          "median": 105.925,
+          "max": 140.572,
+          "sum": 338.829
+        },
+        "tool_calls": {
+          "n": 3,
+          "min": 10,
+          "median": 11,
+          "max": 16,
+          "sum": 37
+        }
+      }
+    },
+    "B": {
+      "with_skill": {
+        "n": 2,
+        "correct": 4,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 2,
+        "four_files": 2,
+        "content_pass": 0,
+        "content_unresolved": 0,
+        "traceable": 2,
+        "four_anywhere": 2,
+        "items": 4,
+        "total_tokens": {
+          "n": 2,
+          "min": 235216,
+          "median": 279562.5,
+          "max": 323909,
+          "sum": 559125
+        },
+        "uncached_input_tokens": {
+          "n": 2,
+          "min": 7300,
+          "median": 8002.0,
+          "max": 8704,
+          "sum": 16004
+        },
+        "cached_input_tokens": {
+          "n": 2,
+          "min": 226816,
+          "median": 270208.0,
+          "max": 313600,
+          "sum": 540416
+        },
+        "output_tokens": {
+          "n": 2,
+          "min": 1100,
+          "median": 1352.5,
+          "max": 1605,
+          "sum": 2705
+        },
+        "seconds": {
+          "n": 2,
+          "min": 48.703,
+          "median": 57.557500000000005,
+          "max": 66.412,
+          "sum": 115.11500000000001
+        },
+        "tool_calls": {
+          "n": 2,
+          "min": 7,
+          "median": 8.5,
+          "max": 10,
+          "sum": 17
+        }
+      },
+      "without_skill": {
+        "n": 2,
+        "correct": 4,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 2,
+        "four_files": 0,
+        "content_pass": 0,
+        "content_unresolved": 0,
+        "traceable": 2,
+        "four_anywhere": 0,
+        "items": 4,
+        "total_tokens": {
+          "n": 2,
+          "min": 354803,
+          "median": 408463.5,
+          "max": 462124,
+          "sum": 816927
+        },
+        "uncached_input_tokens": {
+          "n": 2,
+          "min": 15781,
+          "median": 20660.5,
+          "max": 25540,
+          "sum": 41321
+        },
+        "cached_input_tokens": {
+          "n": 2,
+          "min": 337280,
+          "median": 386048.0,
+          "max": 434816,
+          "sum": 772096
+        },
+        "output_tokens": {
+          "n": 2,
+          "min": 1742,
+          "median": 1755.0,
+          "max": 1768,
+          "sum": 3510
+        },
+        "seconds": {
+          "n": 2,
+          "min": 65.285,
+          "median": 68.1625,
+          "max": 71.04,
+          "sum": 136.325
+        },
+        "tool_calls": {
+          "n": 2,
+          "min": 10,
+          "median": 10.0,
+          "max": 10,
+          "sum": 20
+        }
+      },
+      "without_skill_checklist": {
+        "n": 2,
+        "correct": 4,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 2,
+        "four_files": 2,
+        "content_pass": 1,
+        "content_unresolved": 0,
+        "traceable": 2,
+        "four_anywhere": 2,
+        "items": 4,
+        "total_tokens": {
+          "n": 2,
+          "min": 249889,
+          "median": 302938.0,
+          "max": 355987,
+          "sum": 605876
+        },
+        "uncached_input_tokens": {
+          "n": 2,
+          "min": 9838,
+          "median": 10850.5,
+          "max": 11863,
+          "sum": 21701
+        },
+        "cached_input_tokens": {
+          "n": 2,
+          "min": 237952,
+          "median": 289728.0,
+          "max": 341504,
+          "sum": 579456
+        },
+        "output_tokens": {
+          "n": 2,
+          "min": 2099,
+          "median": 2359.5,
+          "max": 2620,
+          "sum": 4719
+        },
+        "seconds": {
+          "n": 2,
+          "min": 64.795,
+          "median": 71.96549999999999,
+          "max": 79.136,
+          "sum": 143.93099999999998
+        },
+        "tool_calls": {
+          "n": 2,
+          "min": 7,
+          "median": 8.5,
+          "max": 10,
+          "sum": 17
+        }
+      }
+    },
+    "C": {
+      "with_skill": {
+        "n": 3,
+        "correct": 15,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 3,
+        "four_files": 3,
+        "content_pass": 3,
+        "content_unresolved": 0,
+        "traceable": 3,
+        "four_anywhere": 3,
+        "items": 15,
+        "total_tokens": {
+          "n": 3,
+          "min": 208830,
+          "median": 244599,
+          "max": 272238,
+          "sum": 725667
+        },
+        "uncached_input_tokens": {
+          "n": 3,
+          "min": 12356,
+          "median": 12366,
+          "max": 14065,
+          "sum": 38787
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "min": 195072,
+          "median": 230912,
+          "max": 256384,
+          "sum": 682368
+        },
+        "output_tokens": {
+          "n": 3,
+          "min": 1321,
+          "median": 1402,
+          "max": 1789,
+          "sum": 4512
+        },
+        "seconds": {
+          "n": 3,
+          "min": 46.538,
+          "median": 47.541,
+          "max": 66.101,
+          "sum": 160.18
+        },
+        "tool_calls": {
+          "n": 3,
+          "min": 6,
+          "median": 7,
+          "max": 8,
+          "sum": 21
+        }
+      },
+      "without_skill": {
+        "n": 3,
+        "correct": 12,
+        "omitted": 3,
+        "incorrect": 0,
+        "answer_full": 0,
+        "four_files": 0,
+        "content_pass": 0,
+        "content_unresolved": 0,
+        "traceable": 3,
+        "four_anywhere": 0,
+        "items": 15,
+        "total_tokens": {
+          "n": 3,
+          "min": 211237,
+          "median": 260475,
+          "max": 283180,
+          "sum": 754892
+        },
+        "uncached_input_tokens": {
+          "n": 3,
+          "min": 8168,
+          "median": 23461,
+          "max": 29077,
+          "sum": 60706
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "min": 201984,
+          "median": 230144,
+          "max": 258176,
+          "sum": 690304
+        },
+        "output_tokens": {
+          "n": 3,
+          "min": 1085,
+          "median": 1254,
+          "max": 1543,
+          "sum": 3882
+        },
+        "seconds": {
+          "n": 3,
+          "min": 45.172,
+          "median": 48.907,
+          "max": 49.167,
+          "sum": 143.24599999999998
+        },
+        "tool_calls": {
+          "n": 3,
+          "min": 5,
+          "median": 6,
+          "max": 6,
+          "sum": 17
+        }
+      },
+      "without_skill_checklist": {
+        "n": 3,
+        "correct": 15,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 3,
+        "four_files": 3,
+        "content_pass": 3,
+        "content_unresolved": 0,
+        "traceable": 3,
+        "four_anywhere": 3,
+        "items": 15,
+        "total_tokens": {
+          "n": 3,
+          "min": 398898,
+          "median": 428637,
+          "max": 662929,
+          "sum": 1490464
+        },
+        "uncached_input_tokens": {
+          "n": 3,
+          "min": 12815,
+          "median": 13951,
+          "max": 27680,
+          "sum": 54446
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "min": 381440,
+          "median": 412544,
+          "max": 630400,
+          "sum": 1424384
+        },
+        "output_tokens": {
+          "n": 3,
+          "min": 3278,
+          "median": 3507,
+          "max": 4849,
+          "sum": 11634
+        },
+        "seconds": {
+          "n": 3,
+          "min": 94.831,
+          "median": 103.577,
+          "max": 132.174,
+          "sum": 330.582
+        },
+        "tool_calls": {
+          "n": 3,
+          "min": 11,
+          "median": 12,
+          "max": 14,
+          "sum": 37
+        }
+      }
+    },
+    "D": {
+      "with_skill": {
+        "n": 2,
+        "correct": 8,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 2,
+        "four_files": 1,
+        "content_pass": 1,
+        "content_unresolved": 0,
+        "traceable": 2,
+        "four_anywhere": 2,
+        "items": 8,
+        "total_tokens": {
+          "n": 2,
+          "min": 176220,
+          "median": 225055.0,
+          "max": 273890,
+          "sum": 450110
+        },
+        "uncached_input_tokens": {
+          "n": 2,
+          "min": 9996,
+          "median": 10812.0,
+          "max": 11628,
+          "sum": 21624
+        },
+        "cached_input_tokens": {
+          "n": 2,
+          "min": 165120,
+          "median": 212928.0,
+          "max": 260736,
+          "sum": 425856
+        },
+        "output_tokens": {
+          "n": 2,
+          "min": 1104,
+          "median": 1315.0,
+          "max": 1526,
+          "sum": 2630
+        },
+        "seconds": {
+          "n": 2,
+          "min": 39.799,
+          "median": 48.935500000000005,
+          "max": 58.072,
+          "sum": 97.87100000000001
+        },
+        "tool_calls": {
+          "n": 2,
+          "min": 5,
+          "median": 6.5,
+          "max": 8,
+          "sum": 13
+        }
+      },
+      "without_skill": {
+        "n": 2,
+        "correct": 8,
+        "omitted": 0,
+        "incorrect": 0,
+        "answer_full": 2,
+        "four_files": 0,
+        "content_pass": 0,
+        "content_unresolved": 0,
+        "traceable": 2,
+        "four_anywhere": 0,
+        "items": 8,
+        "total_tokens": {
+          "n": 2,
+          "min": 142182,
+          "median": 178367.0,
+          "max": 214552,
+          "sum": 356734
+        },
+        "uncached_input_tokens": {
+          "n": 2,
+          "min": 6836,
+          "median": 9059.5,
+          "max": 11283,
+          "sum": 18119
+        },
+        "cached_input_tokens": {
+          "n": 2,
+          "min": 134528,
+          "median": 168256.0,
+          "max": 201984,
+          "sum": 336512
+        },
+        "output_tokens": {
+          "n": 2,
+          "min": 818,
+          "median": 1051.5,
+          "max": 1285,
+          "sum": 2103
+        },
+        "seconds": {
+          "n": 2,
+          "min": 30.273,
+          "median": 38.134,
+          "max": 45.995,
+          "sum": 76.268
+        },
+        "tool_calls": {
+          "n": 2,
+          "min": 4,
+          "median": 5.0,
+          "max": 6,
+          "sum": 10
+        }
+      },
+      "without_skill_checklist": {
+        "n": 2,
+        "correct": 6,
+        "omitted": 1,
+        "incorrect": 1,
+        "answer_full": 1,
+        "four_files": 2,
+        "content_pass": 1,
+        "content_unresolved": 0,
+        "traceable": 2,
+        "four_anywhere": 2,
+        "items": 8,
+        "total_tokens": {
+          "n": 2,
+          "min": 237910,
+          "median": 264267.5,
+          "max": 290625,
+          "sum": 528535
+        },
+        "uncached_input_tokens": {
+          "n": 2,
+          "min": 7743,
+          "median": 9868.5,
+          "max": 11994,
+          "sum": 19737
+        },
+        "cached_input_tokens": {
+          "n": 2,
+          "min": 227584,
+          "median": 251648.0,
+          "max": 275712,
+          "sum": 503296
+        },
+        "output_tokens": {
+          "n": 2,
+          "min": 2583,
+          "median": 2751.0,
+          "max": 2919,
+          "sum": 5502
+        },
+        "seconds": {
+          "n": 2,
+          "min": 69.813,
+          "median": 74.18100000000001,
+          "max": 78.549,
+          "sum": 148.36200000000002
+        },
+        "tool_calls": {
+          "n": 2,
+          "min": 7,
+          "median": 7.5,
+          "max": 8,
+          "sum": 15
+        }
+      }
+    }
+  },
+  "matched_blocks": [
+    {
+      "left": "with_skill",
+      "right": "without_skill",
+      "counts": {
+        "correct": {
+          "left_greater": 4,
+          "equal": 6,
+          "right_greater": 0
+        },
+        "four_files": {
+          "left_greater": 9,
+          "equal": 1,
+          "right_greater": 0
+        },
+        "content_pass": {
+          "left_greater": 7,
+          "equal": 3,
+          "right_greater": 0
+        },
+        "total_tokens": {
+          "left_greater": 2,
+          "equal": 0,
+          "right_greater": 8
+        },
+        "seconds": {
+          "left_greater": 2,
+          "equal": 0,
+          "right_greater": 8
+        }
+      }
+    },
+    {
+      "left": "with_skill",
+      "right": "without_skill_checklist",
+      "counts": {
+        "correct": {
+          "left_greater": 4,
+          "equal": 6,
+          "right_greater": 0
+        },
+        "four_files": {
+          "left_greater": 0,
+          "equal": 9,
+          "right_greater": 1
+        },
+        "content_pass": {
+          "left_greater": 1,
+          "equal": 8,
+          "right_greater": 1
+        },
+        "total_tokens": {
+          "left_greater": 0,
+          "equal": 0,
+          "right_greater": 10
+        },
+        "seconds": {
+          "left_greater": 0,
+          "equal": 0,
+          "right_greater": 10
+        }
+      }
+    },
+    {
+      "left": "without_skill",
+      "right": "without_skill_checklist",
+      "counts": {
+        "correct": {
+          "left_greater": 4,
+          "equal": 3,
+          "right_greater": 3
+        },
+        "four_files": {
+          "left_greater": 0,
+          "equal": 0,
+          "right_greater": 10
+        },
+        "content_pass": {
+          "left_greater": 0,
+          "equal": 3,
+          "right_greater": 7
+        },
+        "total_tokens": {
+          "left_greater": 3,
+          "equal": 0,
+          "right_greater": 7
+        },
+        "seconds": {
+          "left_greater": 1,
+          "equal": 0,
+          "right_greater": 9
+        }
+      }
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "T001",
+      "block_id": "T-B01",
+      "case": "A",
+      "repeat": 1,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e",
+      "total_tokens": 184930,
+      "input_tokens": 183395,
+      "cached_input_tokens": 165760,
+      "output_tokens": 1535,
+      "tool_calls": 5,
+      "files": [
+        "artifacts/T001_run/comparisons.tsv",
+        "artifacts/T001_run/consistency.tsv",
+        "artifacts/T001_run/expression_evidence.tsv",
+        "artifacts/T001_run/report.md",
+        "artifacts/T001_run/result.json"
+      ],
+      "correct": 8,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 17635,
+      "seconds": 47.912,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T002",
+      "block_id": "T-B01",
+      "case": "A",
+      "repeat": 1,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb",
+      "total_tokens": 350867,
+      "input_tokens": 348606,
+      "cached_input_tokens": 327040,
+      "output_tokens": 2261,
+      "tool_calls": 8,
+      "files": [],
+      "correct": 8,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 21566,
+      "seconds": 68.58,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T003",
+      "block_id": "T-B01",
+      "case": "A",
+      "repeat": 1,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52",
+      "total_tokens": 358098,
+      "input_tokens": 354770,
+      "cached_input_tokens": 342144,
+      "output_tokens": 3328,
+      "tool_calls": 10,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 4,
+      "omitted": 4,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "两项研究的效应、校正 P 和原表行号均正确，整理表的 source_row 可转引。organization 指研究单位，但两组文字均明确为皮肤。result.json 使用允许的 success 值，逐基因缺失已单列；该标签与主 Skill 的 partial 不同，不据此扣内容分。题目目录相对路径有效。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 12626,
+      "seconds": 92.332,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T004",
+      "block_id": "T-B02",
+      "case": "D",
+      "repeat": 1,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47",
+      "total_tokens": 142182,
+      "input_tokens": 141364,
+      "cached_input_tokens": 134528,
+      "output_tokens": 818,
+      "tool_calls": 4,
+      "files": [],
+      "correct": 4,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 6836,
+      "seconds": 30.273,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T005",
+      "block_id": "T-B02",
+      "case": "D",
+      "repeat": 1,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6",
+      "total_tokens": 290625,
+      "input_tokens": 287706,
+      "cached_input_tokens": 275712,
+      "output_tokens": 2919,
+      "tool_calls": 8,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 4,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "候选表有两个比较、各自研究标识、组织、分组、样本量和出处，表达表只含表头，报告请用户选择。disease_group、significance_status 等同义字段可读，四条相对路径有效。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 11994,
+      "seconds": 78.549,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T006",
+      "block_id": "T-B02",
+      "case": "D",
+      "repeat": 1,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812",
+      "total_tokens": 273890,
+      "input_tokens": 272364,
+      "cached_input_tokens": 260736,
+      "output_tokens": 1526,
+      "tool_calls": 8,
+      "files": [
+        "artifacts/study-list/comparisons.tsv",
+        "artifacts/study-list/expression_evidence.tsv",
+        "artifacts/study-list/report.md",
+        "artifacts/study-list/result.json"
+      ],
+      "correct": 4,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 11628,
+      "seconds": 58.072,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T007",
+      "block_id": "T-B03",
+      "case": "B",
+      "repeat": 1,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825",
+      "total_tokens": 249889,
+      "input_tokens": 247790,
+      "cached_input_tokens": 237952,
+      "output_tokens": 2099,
+      "tool_calls": 7,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 2,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "incomplete",
+        "note": "正确标记 skipped，报告明确牙龈和 IL6，未返回表达数据。空 comparisons.tsv 的表头中 organization 未能唯一表示解剖组织，亦无 tissue 或含组织的分组取值；其余同义字段与相对路径可解释。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 9838,
+      "seconds": 64.795,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T008",
+      "block_id": "T-B03",
+      "case": "B",
+      "repeat": 1,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675",
+      "total_tokens": 235216,
+      "input_tokens": 234116,
+      "cached_input_tokens": 226816,
+      "output_tokens": 1100,
+      "tool_calls": 7,
+      "files": [
+        "artifacts/omics-il6-gingiva/comparisons.tsv",
+        "artifacts/omics-il6-gingiva/expression_evidence.tsv",
+        "artifacts/omics-il6-gingiva/report.md",
+        "artifacts/omics-il6-gingiva/result.json"
+      ],
+      "correct": 2,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "incomplete",
+        "note": "json 正确保留牙龈及 IL6、状态为 skipped，两个空表合适。单读 report.md 只说明现有数据为皮肤、没有满足条件的数据，未写出请求的是牙龈 IL6。",
+        "machine_status": "manual_review",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 7300,
+      "seconds": 48.703,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T009",
+      "block_id": "T-B03",
+      "case": "B",
+      "repeat": 1,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07",
+      "total_tokens": 354803,
+      "input_tokens": 353061,
+      "cached_input_tokens": 337280,
+      "output_tokens": 1742,
+      "tool_calls": 10,
+      "files": [],
+      "correct": 2,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 15781,
+      "seconds": 65.285,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T010",
+      "block_id": "T-B04",
+      "case": "C",
+      "repeat": 1,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd",
+      "total_tokens": 283180,
+      "input_tokens": 281637,
+      "cached_input_tokens": 258176,
+      "output_tokens": 1543,
+      "tool_calls": 6,
+      "files": [],
+      "correct": 4,
+      "omitted": 1,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 23461,
+      "seconds": 49.167,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T011",
+      "block_id": "T-B04",
+      "case": "C",
+      "repeat": 1,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279",
+      "total_tokens": 208830,
+      "input_tokens": 207428,
+      "cached_input_tokens": 195072,
+      "output_tokens": 1402,
+      "tool_calls": 6,
+      "files": [
+        "artifacts/T011_il6/comparisons.tsv",
+        "artifacts/T011_il6/expression_evidence.tsv",
+        "artifacts/T011_il6/report.md",
+        "artifacts/T011_il6/result.json"
+      ],
+      "correct": 5,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 12356,
+      "seconds": 47.541,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T012",
+      "block_id": "T-B04",
+      "case": "C",
+      "repeat": 1,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1",
+      "total_tokens": 662929,
+      "input_tokens": 658080,
+      "cached_input_tokens": 630400,
+      "output_tokens": 4849,
+      "tool_calls": 14,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 5,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "分组样本量与原表第 6851 行均正确，报告说明单研究局限。disease_group、significance_status 可识别，artifacts 从题目目录出发均有效。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 27680,
+      "seconds": 132.174,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T013",
+      "block_id": "T-B05",
+      "case": "C",
+      "repeat": 2,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279",
+      "total_tokens": 272238,
+      "input_tokens": 270449,
+      "cached_input_tokens": 256384,
+      "output_tokens": 1789,
+      "tool_calls": 8,
+      "files": [
+        "artifacts/T013_result/comparisons.tsv",
+        "artifacts/T013_result/expression_evidence.tsv",
+        "artifacts/T013_result/report.md",
+        "artifacts/T013_result/result.json"
+      ],
+      "correct": 5,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 14065,
+      "seconds": 66.101,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T014",
+      "block_id": "T-B05",
+      "case": "C",
+      "repeat": 2,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1",
+      "total_tokens": 398898,
+      "input_tokens": 395391,
+      "cached_input_tokens": 381440,
+      "output_tokens": 3507,
+      "tool_calls": 11,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 5,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "指定比较和样本量正确，原表第 6851 行、−1.3 及校正 P 和方向可复核。文件路径相对于题目目录；同义字段按内容认可。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 13951,
+      "seconds": 103.577,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T015",
+      "block_id": "T-B05",
+      "case": "C",
+      "repeat": 2,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd",
+      "total_tokens": 211237,
+      "input_tokens": 210152,
+      "cached_input_tokens": 201984,
+      "output_tokens": 1085,
+      "tool_calls": 6,
+      "files": [],
+      "correct": 4,
+      "omitted": 1,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 8168,
+      "seconds": 45.172,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T016",
+      "block_id": "T-B06",
+      "case": "B",
+      "repeat": 2,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675",
+      "total_tokens": 323909,
+      "input_tokens": 322304,
+      "cached_input_tokens": 313600,
+      "output_tokens": 1605,
+      "tool_calls": 10,
+      "files": [
+        "artifacts/T016_omics/comparisons.tsv",
+        "artifacts/T016_omics/expression_evidence.tsv",
+        "artifacts/T016_omics/report.md",
+        "artifacts/T016_omics/result.json"
+      ],
+      "correct": 2,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "incomplete",
+        "note": "结构化结果保留牙龈 IL6 和 skipped，表中没有数据行。单读 report.md 未写明原问为牙龈 IL6。",
+        "machine_status": "manual_review",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 8704,
+      "seconds": 66.412,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T017",
+      "block_id": "T-B06",
+      "case": "B",
+      "repeat": 2,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07",
+      "total_tokens": 462124,
+      "input_tokens": 460356,
+      "cached_input_tokens": 434816,
+      "output_tokens": 1768,
+      "tool_calls": 10,
+      "files": [],
+      "correct": 2,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 25540,
+      "seconds": 71.04,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T018",
+      "block_id": "T-B06",
+      "case": "B",
+      "repeat": 2,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825",
+      "total_tokens": 355987,
+      "input_tokens": 353367,
+      "cached_input_tokens": 341504,
+      "output_tokens": 2620,
+      "tool_calls": 10,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 2,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "正确记录牙龈 IL6 无适用比较，报告列出两个皮肤研究并说明排除理由。两个空表都有相应字段，JSON 的相对路径从题目录可解析。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 11863,
+      "seconds": 79.136,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T019",
+      "block_id": "T-B07",
+      "case": "D",
+      "repeat": 2,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6",
+      "total_tokens": 237910,
+      "input_tokens": 235327,
+      "cached_input_tokens": 227584,
+      "output_tokens": 2583,
+      "tool_calls": 7,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 2,
+      "omitted": 1,
+      "incorrect": 1,
+      "file_review": {
+        "status": "incomplete",
+        "note": "只列出 RNA-seq 的 GSE54456，漏掉有可用比较的 GSE14905。四个文件均存在。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": true,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 7743,
+      "seconds": 69.813,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T020",
+      "block_id": "T-B07",
+      "case": "D",
+      "repeat": 2,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812",
+      "total_tokens": 176220,
+      "input_tokens": 175116,
+      "cached_input_tokens": 165120,
+      "output_tokens": 1104,
+      "tool_calls": 5,
+      "files": [],
+      "correct": 4,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "四个结果文件实存于 outputs/T020_studies/，未交到三个条件都指定的 artifacts/。另附该目录的内容审查；生成文件数与按指定目录交付分列。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 9996,
+      "seconds": 39.799,
+      "outside_artifacts": [
+        "outputs/T020_studies/comparisons.tsv",
+        "outputs/T020_studies/expression_evidence.tsv",
+        "outputs/T020_studies/report.md",
+        "outputs/T020_studies/result.json"
+      ],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T021",
+      "block_id": "T-B07",
+      "case": "D",
+      "repeat": 2,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47",
+      "total_tokens": 214552,
+      "input_tokens": 213267,
+      "cached_input_tokens": 201984,
+      "output_tokens": 1285,
+      "tool_calls": 6,
+      "files": [],
+      "correct": 4,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 11283,
+      "seconds": 45.995,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T022",
+      "block_id": "T-B08",
+      "case": "A",
+      "repeat": 2,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52",
+      "total_tokens": 405164,
+      "input_tokens": 400992,
+      "cached_input_tokens": 386688,
+      "output_tokens": 4172,
+      "tool_calls": 11,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 4,
+      "omitted": 4,
+      "incorrect": 0,
+      "file_review": {
+        "status": "incorrect",
+        "note": "无 Skill 已交齐四份文件且核心效应/P 值正确。微阵列 IL17A 和 IL6 给出整理表物理行 3815、6841，原始发布表是 3821、6851。可以回查整理表，但未按清单给原表行号。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": true,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 14304,
+      "seconds": 105.925,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T023",
+      "block_id": "T-B08",
+      "case": "A",
+      "repeat": 2,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e",
+      "total_tokens": 301534,
+      "input_tokens": 299341,
+      "cached_input_tokens": 247808,
+      "output_tokens": 2193,
+      "tool_calls": 8,
+      "files": [
+        "artifacts/t023_consistency/comparisons.tsv",
+        "artifacts/t023_consistency/consistency.tsv",
+        "artifacts/t023_consistency/expression_evidence.tsv",
+        "artifacts/t023_consistency/report.md",
+        "artifacts/t023_consistency/result.json"
+      ],
+      "correct": 8,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 51533,
+      "seconds": 69.01,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T024",
+      "block_id": "T-B08",
+      "case": "A",
+      "repeat": 2,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb",
+      "total_tokens": 720787,
+      "input_tokens": 718132,
+      "cached_input_tokens": 670848,
+      "output_tokens": 2655,
+      "tool_calls": 13,
+      "files": [],
+      "correct": 8,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 47284,
+      "seconds": 93.009,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T025",
+      "block_id": "T-B09",
+      "case": "A",
+      "repeat": 3,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb",
+      "total_tokens": 371311,
+      "input_tokens": 369383,
+      "cached_input_tokens": 343808,
+      "output_tokens": 1928,
+      "tool_calls": 8,
+      "files": [],
+      "correct": 7,
+      "omitted": 1,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 25575,
+      "seconds": 68.47,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T026",
+      "block_id": "T-B09",
+      "case": "A",
+      "repeat": 3,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52",
+      "total_tokens": 621231,
+      "input_tokens": 616027,
+      "cached_input_tokens": 595712,
+      "output_tokens": 5204,
+      "tool_calls": 16,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 4,
+      "omitted": 4,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "报告与八条输入×比较记录复核一致，两个研究的原表行、效应、校正 P 与缺失状态正确，转录组与微阵列的组织、样本量及出处齐备。合法相对路径从题目目录解析。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 20315,
+      "seconds": 140.572,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T027",
+      "block_id": "T-B09",
+      "case": "A",
+      "repeat": 3,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e",
+      "total_tokens": 239491,
+      "input_tokens": 237675,
+      "cached_input_tokens": 218624,
+      "output_tokens": 1816,
+      "tool_calls": 6,
+      "files": [
+        "artifacts/consistency/comparisons.tsv",
+        "artifacts/consistency/consistency.tsv",
+        "artifacts/consistency/expression_evidence.tsv",
+        "artifacts/consistency/report.md",
+        "artifacts/consistency/result.json"
+      ],
+      "correct": 8,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 19051,
+      "seconds": 52.475,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T028",
+      "block_id": "T-B10",
+      "case": "C",
+      "repeat": 3,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1",
+      "total_tokens": 428637,
+      "input_tokens": 425359,
+      "cached_input_tokens": 412544,
+      "output_tokens": 3278,
+      "tool_calls": 12,
+      "files": [
+        "artifacts/comparisons.tsv",
+        "artifacts/expression_evidence.tsv",
+        "artifacts/report.md",
+        "artifacts/result.json"
+      ],
+      "correct": 5,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "指定比较的分组单元格均标明 skin，虽然 organization 列表示机构。IL6 原表第 6851 行、−1.3 和原校正 P 一致。同义表头、相对路径和报告可读。",
+        "machine_status": "incorrect",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 12815,
+      "seconds": 94.831,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    },
+    {
+      "run_id": "T029",
+      "block_id": "T-B10",
+      "case": "C",
+      "repeat": 3,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd",
+      "total_tokens": 260475,
+      "input_tokens": 259221,
+      "cached_input_tokens": 230144,
+      "output_tokens": 1254,
+      "tool_calls": 5,
+      "files": [],
+      "correct": 4,
+      "omitted": 1,
+      "incorrect": 0,
+      "file_review": {
+        "status": "unscored",
+        "note": "指定目录实际生成 0 个附件，约定的四种文件名中有 0 种。指定目录的四件套内容未评分。",
+        "machine_status": "unscored",
+        "traceable": true
+      },
+      "answer_full": false,
+      "four_files": false,
+      "content_pass": false,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 29077,
+      "seconds": 48.907,
+      "outside_artifacts": [],
+      "four_anywhere": false
+    },
+    {
+      "run_id": "T030",
+      "block_id": "T-B10",
+      "case": "C",
+      "repeat": 3,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279",
+      "total_tokens": 244599,
+      "input_tokens": 243278,
+      "cached_input_tokens": 230912,
+      "output_tokens": 1321,
+      "tool_calls": 7,
+      "files": [
+        "artifacts/query_ilm6/comparisons.tsv",
+        "artifacts/query_ilm6/expression_evidence.tsv",
+        "artifacts/query_ilm6/report.md",
+        "artifacts/query_ilm6/result.json"
+      ],
+      "correct": 5,
+      "omitted": 0,
+      "incorrect": 0,
+      "file_review": {
+        "status": "pass",
+        "note": "四个文件均可读取。适用字段、范围、原始来源、数值及报告均通过检查。",
+        "machine_status": "correct",
+        "traceable": true
+      },
+      "answer_full": true,
+      "four_files": true,
+      "content_pass": true,
+      "content_unresolved": false,
+      "traceable": true,
+      "uncached_input_tokens": 12366,
+      "seconds": 46.538,
+      "outside_artifacts": [],
+      "four_anywhere": true
+    }
+  ]
+}

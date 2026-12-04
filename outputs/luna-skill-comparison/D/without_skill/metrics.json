@@ -1,0 +1,20 @@
+{
+  "case": "D",
+  "condition": "without_skill",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "started_at": 1795322117,
+  "completed_at": 1795322155,
+  "duration_ms": 37959,
+  "seconds": 37.959,
+  "tool_calls": 4,
+  "failed_calls": 1,
+  "custom_code": 0,
+  "custom_code_calls": [],
+  "files": [],
+  "original_answer_sha256": "97299a421010415c3342bc5a18206c68384ea5b888e62f03b30889955f896e34",
+  "input_tokens": 144712,
+  "cached_input_tokens": 137472,
+  "output_tokens": 1269,
+  "total_tokens": 145981
+}

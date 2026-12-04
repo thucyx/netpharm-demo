@@ -1,0 +1,23 @@
+{
+  "run_id": "T004",
+  "block_id": "T-B02",
+  "case": "D",
+  "repeat": 1,
+  "position": 1,
+  "condition": "without_skill",
+  "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "started_at": 1795324559,
+  "completed_at": 1795324589,
+  "duration_ms": 30273,
+  "time_to_first_token_ms": 4178,
+  "tool_calls": 4,
+  "files": [],
+  "original_answer_sha256": "967f702295c30815aa32d2b20b654049b5bb4920db12dc95984db084f921c83b",
+  "input_tokens": 141364,
+  "cached_input_tokens": 134528,
+  "output_tokens": 818,
+  "total_tokens": 142182,
+  "outside_artifacts": []
+}

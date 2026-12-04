@@ -1,0 +1,6 @@
+{
+  "status": "incomplete",
+  "note": "json 正确保留牙龈及 IL6、状态为 skipped，两个空表合适。单读 report.md 只说明现有数据为皮肤、没有满足条件的数据，未写出请求的是牙龈 IL6。",
+  "machine_status": "manual_review",
+  "traceable": true
+}

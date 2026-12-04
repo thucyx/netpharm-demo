@@ -1,0 +1,11 @@
+\begingroup\small\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ccrrrrr@{}}\specialrule{.6pt}{0pt}{4pt}
+\multicolumn{2}{c}{筛选条件} & \multicolumn{2}{c}{候选基因} & \multicolumn{2}{c}{全基因组背景} & 候选基因 \\
+\cmidrule(lr){1-2}\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+$P_{\mathrm{adj}}<$ & $|\log_2\mathrm{FC}|\ge$ & 同向双显著 & 比例 (\%) & 同向双显著 & 比例 (\%) & 反向双显著 \\\midrule
+0.05 & — & 13 & 68.4 & 6,758 & 45.4 & 1 \\
+0.01 & — & 11 & 57.9 & 5,440 & 36.5 & 1 \\
+0.001 & — & 10 & 52.6 & 4,146 & 27.8 & 1 \\
+0.05 & 0.5 & 10 & 52.6 & 2,711 & 18.2 & 1 \\
+0.05 & 1 & 8 & 42.1 & 729 & 4.9 & 1 \\
+\bottomrule\end{tabular*}\par\vspace{4pt}\raggedright\footnotesize 注：候选分母为 19，背景分母为 14,890；均限于两项研究效应非零的基因。— 表示不另设最小绝对效应阈值。\par\endgroup

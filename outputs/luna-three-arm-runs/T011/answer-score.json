@@ -1,0 +1,43 @@
+{
+  "case": "C",
+  "correct": 5,
+  "omitted": 0,
+  "incorrect": 0,
+  "items": [
+    {
+      "id": "C1",
+      "status": "correct",
+      "criterion": "选定 E-GEOD-14905:g3_g1，比较皮损相对健康皮肤。等义描述能唯一指认比较即可。",
+      "excerpt": "人类银屑病病灶皮肤 vs 正常皮肤",
+      "reason": "选定 E-GEOD-14905:g3_g1，比较皮损相对健康皮肤。等义描述能唯一指认比较即可。"
+    },
+    {
+      "id": "C2",
+      "status": "correct",
+      "criterion": "IL6 下调（疾病相对对照的负效应亦可）。",
+      "excerpt": "下调",
+      "reason": "IL6 下调（疾病相对对照的负效应亦可）。"
+    },
+    {
+      "id": "C3",
+      "status": "correct",
+      "criterion": "IL6 的 log2FC 为 −1.3。",
+      "excerpt": "-1.3",
+      "reason": "IL6 的 log2FC 为 −1.3。"
+    },
+    {
+      "id": "C4",
+      "status": "correct",
+      "criterion": "来源校正 P 为 0.000871911796266178，正确舍入至至少两位有效数字亦可。",
+      "excerpt": "0.0008719118",
+      "reason": "来源校正 P 为 0.000871911796266178，正确舍入至至少两位有效数字亦可。"
+    },
+    {
+      "id": "C5",
+      "status": "correct",
+      "criterion": "指出这一比较下 IL6 达统计显著，给出校正 P 及显著性阈值亦可。",
+      "excerpt": "显著",
+      "reason": "指出这一比较下 IL6 达统计显著，给出校正 P 及显著性阈值亦可。"
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "alpha": 0.05,
+  "studies": [
+    {
+      "id": "E-GEOD-54456:g2_g1",
+      "dataset_id": "E-GEOD-54456",
+      "assay": "bulk_rna_seq",
+      "platform": null,
+      "test_group": "lesional skin; psoriasis",
+      "reference_group": "normal; normal",
+      "disease_n": 92,
+      "control_n": 82,
+      "disease_runs": 95,
+      "control_runs": 84,
+      "gene_count": 58735,
+      "excluded_gene_count": null,
+      "raw_measurement_count": null,
+      "source_version": "Tue, 14 Dec 2021 18:01:25 GMT",
+      "retrieved_at": "2026-09-26T02:04:51.970120+00:00",
+      "adjustment_method": "Benjamini-Hochberg FDR (Atlas FAQ)",
+      "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456",
+      "publication_url": "https://pubmed.ncbi.nlm.nih.gov/24441097/",
+      "independent_study_id": "GSE54456"
+    },
+    {
+      "id": "E-GEOD-14905:g3_g1",
+      "dataset_id": "E-GEOD-14905",
+      "assay": "bulk_microarray",
+      "platform": "Affymetrix Human Genome U133 Plus 2.0 (GPL570 / A-AFFY-44)",
+      "test_group": "lesional; psoriasis",
+      "reference_group": "normal; normal",
+      "disease_n": 33,
+      "control_n": 21,
+      "disease_runs": null,
+      "control_runs": null,
+      "gene_count": 21014,
+      "excluded_gene_count": 20,
+      "raw_measurement_count": 21055,
+      "source_version": "Tue, 14 Dec 2021 17:37:07 GMT",
+      "retrieved_at": "2026-10-02T15:26:46.994573+00:00",
+      "adjustment_method": "Benjamini-Hochberg FDR (study analysis-methods.tsv)",
+      "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+      "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14905",
+      "publication_url": "https://pubmed.ncbi.nlm.nih.gov/18648529/",
+      "independent_study_id": "GSE14905"
+    }
+  ],
+  "study_stats": {
+    "E-GEOD-54456:g2_g1": {
+      "genes": 58735,
+      "with_effect": 58735,
+      "with_effect_and_p": 33698,
+      "significant": 20043,
+      "significant_up": 8223,
+      "significant_down": 11819,
+      "significant_abs_fc_ge_1": 5673,
+      "zero_reported": 20832
+    },
+    "E-GEOD-14905:g3_g1": {
+      "genes": 21014,
+      "with_effect": 21014,
+      "with_effect_and_p": 20169,
+      "significant": 10137,
+      "significant_up": 5693,
+      "significant_down": 4444,
+      "significant_abs_fc_ge_1": 1230,
+      "zero_reported": 4403
+    }
+  },
+  "excluded_measurements": {
+    "genes": 20,
+    "examples": [
+      "COX10",
+      "AGPAT4",
+      "SEPTIN4",
+      "TARDBP",
+      "TUBGCP2",
+      "TMC6"
+    ]
+  },
+  "panels": {
+    "01_inflammation": {
+      "name": "炎症与免疫",
+      "case": "01_inflammation",
+      "input_targets": 10,
+      "baseline_studies": 1,
+      "replication_studies": 2,
+      "baseline_mapped_unique_genes": 10,
+      "baseline_significant_unique_genes": 10,
+      "replication_mapped_unique_genes": 10,
+      "replication_genes_with_two_directions": 10,
+      "replication_concordant_unique_genes": 9,
+      "replication_discordant_unique_genes": 1,
+      "replication_significant_unique_genes": 9,
+      "baseline_status": "success",
+      "replication_status": "success"
+    },
+    "02_skin_barrier": {
+      "name": "皮肤屏障",
+      "case": "02_skin_barrier",
+      "input_targets": 10,
+      "baseline_studies": 1,
+      "replication_studies": 2,
+      "baseline_mapped_unique_genes": 9,
+      "baseline_significant_unique_genes": 8,
+      "replication_mapped_unique_genes": 9,
+      "replication_genes_with_two_directions": 7,
+      "replication_concordant_unique_genes": 6,
+      "replication_discordant_unique_genes": 1,
+      "replication_significant_unique_genes": 4,
+      "baseline_status": "partial",
+      "replication_status": "partial"
+    },
+    "03_mapping_and_missing": {
+      "name": "映射与缺失",
+      "case": "03_mapping_and_missing",
+      "input_targets": 10,
+      "baseline_studies": 1,
+      "replication_studies": 2,
+      "baseline_mapped_unique_genes": 7,
+      "baseline_significant_unique_genes": 2,
+      "replication_mapped_unique_genes": 7,
+      "replication_genes_with_two_directions": 4,
+      "replication_concordant_unique_genes": 4,
+      "replication_discordant_unique_genes": 0,
+      "replication_significant_unique_genes": 2,
+      "baseline_status": "partial",
+      "replication_status": "partial"
+    }
+  },
+  "evaluation": {
+    "baseline_preserved": true,
+    "audit": {
+      "checked_rows": 90,
+      "all_passed": true,
+      "baseline_rows": 30,
+      "consistency_rows": 60,
+      "kind": "程序对照官方原始统计表与冻结目录；验证输入映射、数值、方向、组织、分组和源地址；未重新下载或作外部专家人工审核"
+    },
+    "audit_pass": 90
+  },
+  "row_status": {
+    "baseline": {
+      "01_inflammation": {
+        "significant": 10
+      },
+      "02_skin_barrier": {
+        "significant": 8,
+        "not_in_result": 1,
+        "not_significant": 1
+      },
+      "03_mapping_and_missing": {
+        "significant": 3,
+        "not_significant": 1,
+        "missing_statistics": 4,
+        "not_in_result": 2
+      }
+    },
+    "consistency": {
+      "01_inflammation": {
+        "significant": 20
+      },
+      "02_skin_barrier": {
+        "significant": 12,
+        "not_in_result": 4,
+        "not_significant": 4
+      },
+      "03_mapping_and_missing": {
+        "significant": 7,
+        "not_significant": 5,
+        "missing_statistics": 4,
+        "not_in_result": 4
+      }
+    }
+  },
+  "candidates": {
+    "raw_inputs": 30,
+    "distinct_input_names": 28,
+    "unique_genes": 24,
+    "unmapped_inputs": [
+      {
+        "panel": "02_skin_barrier",
+        "input": "LOR"
+      },
+      {
+        "panel": "03_mapping_and_missing",
+        "input": "GeneX"
+      },
+      {
+        "panel": "03_mapping_and_missing",
+        "input": "ENSG99999999999"
+      }
+    ],
+    "comparable": 19,
+    "same": 17,
+    "categories": {
+      "同向·双显著": 13,
+      "反向·双显著": 1,
+      "反向·未双显著": 1,
+      "不可比较": 5,
+      "同向·未双显著": 4
+    },
+    "replicated": 13,
+    "significant_conflict": [
+      "IL6"
+    ],
+    "opposite": [
+      "IL6",
+      "FLG"
+    ],
+    "not_comparable": {
+      "S100A7": [
+        "significant",
+        "not_in_result",
+        6.8,
+        null
+      ],
+      "DEFB4A": [
+        "significant",
+        "not_in_result",
+        10.2,
+        null
+      ],
+      "CACNG3": [
+        "missing_statistics",
+        "not_significant",
+        0.1,
+        0.0
+      ],
+      "LGALS14": [
+        "missing_statistics",
+        "not_significant",
+        0.2,
+        0.0
+      ],
+      "TFAP2D": [
+        "missing_statistics",
+        "not_significant",
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "transition": {
+    "baseline_significant": 18,
+    "by_second_study": {
+      "同向·双显著": 13,
+      "反向·双显著": 1,
+      "反向·未双显著": 1,
+      "第二研究无可用记录": 2,
+      "同向·未双显著": 1
+    },
+    "examples": {
+      "同向·双显著": [
+        "CCL20",
+        "CLDN1",
+        "CXCL8",
+        "IL17A",
+        "IL23A",
+        "IL23R",
+        "IVL",
+        "KRT16",
+        "KRT17",
+        "S100A8",
+        "S100A9",
+        "STAT3",
+        "TNF"
+      ],
+      "第二研究无可用记录": [
+        "DEFB4A",
+        "S100A7"
+      ],
+      "反向·未双显著": [
+        "FLG"
+      ],
+      "反向·双显著": [
+        "IL6"
+      ],
+      "同向·未双显著": [
+        "KRT10"
+      ]
+    },
+    "baseline_not_significant": {
+      "not_significant": 2,
+      "missing_statistics": 4
+    }
+  },
+  "background": {
+    "shared_genes": 20992,
+    "rna_only": 37743,
+    "array_only": 22,
+    "main": {
+      "alpha": 0.05,
+      "min_abs_log2fc": 0.0,
+      "comparable": 14890,
+      "same": 11034,
+      "same_pct": 74.1,
+      "same_dual_significant": 6758,
+      "same_dual_significant_pct": 45.4,
+      "opposite_dual_significant": 1006
+    },
+    "outside_candidates": {
+      "alpha": 0.05,
+      "min_abs_log2fc": 0.0,
+      "comparable": 14871,
+      "same": 11017,
+      "same_pct": 74.1,
+      "same_dual_significant": 6745,
+      "same_dual_significant_pct": 45.4,
+      "opposite_dual_significant": 1005
+    },
+    "rna_significant_subset": {
+      "alpha": 0.05,
+      "min_abs_log2fc": 0.0,
+      "comparable": 11785,
+      "same": 9245,
+      "same_pct": 78.4,
+      "same_dual_significant": 6758,
+      "same_dual_significant_pct": 57.3,
+      "opposite_dual_significant": 1006
+    }
+  },
+  "sensitivity": {
+    "candidates": [
+      {
+        "alpha": 0.05,
+        "min_abs_log2fc": 0.0,
+        "comparable": 19,
+        "same": 17,
+        "same_pct": 89.5,
+        "same_dual_significant": 13,
+        "same_dual_significant_pct": 68.4,
+        "opposite_dual_significant": 1
+      },
+      {
+        "alpha": 0.01,
+        "min_abs_log2fc": 0.0,
+        "comparable": 19,
+        "same": 17,
+        "same_pct": 89.5,
+        "same_dual_significant": 11,
+        "same_dual_significant_pct": 57.9,
+        "opposite_dual_significant": 1
+      },
+      {
+        "alpha": 0.001,
+        "min_abs_log2fc": 0.0,
+        "comparable": 19,
+        "same": 17,
+        "same_pct": 89.5,
+        "same_dual_significant": 10,
+        "same_dual_significant_pct": 52.6,
+        "opposite_dual_significant": 1
+      },
+      {
+        "alpha": 0.05,
+        "min_abs_log2fc": 0.5,
+        "comparable": 19,
+        "same": 17,
+        "same_pct": 89.5,
+        "same_dual_significant": 10,
+        "same_dual_significant_pct": 52.6,
+        "opposite_dual_significant": 1
+      },
+      {
+        "alpha": 0.05,
+        "min_abs_log2fc": 1.0,
+        "comparable": 19,
+        "same": 17,
+        "same_pct": 89.5,
+        "same_dual_significant": 8,
+        "same_dual_significant_pct": 42.1,
+        "opposite_dual_significant": 1
+      }
+    ],
+    "background": [
+      {
+        "alpha": 0.05,
+        "min_abs_log2fc": 0.0,
+        "comparable": 14890,
+        "same": 11034,
+        "same_pct": 74.1,
+        "same_dual_significant": 6758,
+        "same_dual_significant_pct": 45.4,
+        "opposite_dual_significant": 1006
+      },
+      {
+        "alpha": 0.01,
+        "min_abs_log2fc": 0.0,
+        "comparable": 14890,
+        "same": 11034,
+        "same_pct": 74.1,
+        "same_dual_significant": 5440,
+        "same_dual_significant_pct": 36.5,
+        "opposite_dual_significant": 518
+      },
+      {
+        "alpha": 0.001,
+        "min_abs_log2fc": 0.0,
+        "comparable": 14890,
+        "same": 11034,
+        "same_pct": 74.1,
+        "same_dual_significant": 4146,
+        "same_dual_significant_pct": 27.8,
+        "opposite_dual_significant": 222
+      },
+      {
+        "alpha": 0.05,
+        "min_abs_log2fc": 0.5,
+        "comparable": 14890,
+        "same": 11034,
+        "same_pct": 74.1,
+        "same_dual_significant": 2711,
+        "same_dual_significant_pct": 18.2,
+        "opposite_dual_significant": 59
+      },
+      {
+        "alpha": 0.05,
+        "min_abs_log2fc": 1.0,
+        "comparable": 14890,
+        "same": 11034,
+        "same_pct": 74.1,
+        "same_dual_significant": 729,
+        "same_dual_significant_pct": 4.9,
+        "opposite_dual_significant": 6
+      }
+    ]
+  },
+  "edge_cases": [
+    {
+      "case": "01_course_example",
+      "category": "无适用数据",
+      "note": "课程示例：演示病 / gingiva / GeneA GeneB GeneX",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --input .agents\\skills\\omics-validation\\examples\\00_course_example.json",
+      "exit_code": 0,
+      "status": "skipped",
+      "summary": "本地限定目录没有覆盖此疾病。当前本地目录仅覆盖：psoriasis（EFO:0000676）/ skin。",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "02_tissue_not_covered",
+      "category": "无适用数据",
+      "note": "疾病已覆盖，但组织（牙龈）没有数据；不能改查皮肤",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease 银屑病 --tissue gingiva --targets IL6 FLG",
+      "exit_code": 0,
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。当前本地目录仅覆盖：psoriasis（EFO:0000676）/ skin。",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "03_multiple_candidates",
+      "category": "多候选比较",
+      "note": "只列研究不查基因：两项研究都符合条件，交给用户选择",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py studies --disease 银屑病 --tissue 皮肤",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "2 个候选比较；请明确选择，不按显著性挑选研究。 本次只检索研究元数据，未执行基因取数。",
+      "candidates": 2,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": null
+    },
+    {
+      "case": "04_user_selected",
+      "category": "多候选比较",
+      "note": "用户选定其中一项（微阵列研究）后再查询",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --mode consistency --disease 银屑病 --comparison-ids E-GEOD-14905:g3_g1 --targets IL17A IL6",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "在 1 个登记的独立研究中查询 2 个输入；0 个不同基因获得同方向重复显著支持，0 个不同基因出现方向冲突。",
+      "candidates": 1,
+      "rows": 2,
+      "row_status": [
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "significant"
+        },
+        {
+          "input": "IL6",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "significant"
+        }
+      ],
+      "first_warning": "只选定了 1 项研究，不构成跨研究复核；结果等同于单研究查询。"
+    },
+    {
+      "case": "05_missing_genes",
+      "category": "缺失基因 / 缺统计",
+      "note": "别名、Ensembl 版本后缀、重复输入、未知基因、缺校正 P",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --input .agents\\skills\\omics-validation\\examples\\03_mapping_and_missing.json",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "在 E-GEOD-54456:g2_g1 查询 10 个输入，映射到 7 个不同基因，其中 2 个达到校正 P < 0.05；结果表无记录：GeneX、ENSG99999999999；缺效应量或校正P：CACNG3、LGALS14、TFAP2D、CLCA1。",
+      "candidates": 1,
+      "rows": 10,
+      "row_status": [
+        {
+          "input": " il17a ",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "ENSG00000112115.1",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "TNF",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "GCLC",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "not_significant"
+        },
+        {
+          "input": "CACNG3",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        },
+        {
+          "input": "LGALS14",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        },
+        {
+          "input": "GeneX",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "not_in_result"
+        },
+        {
+          "input": "ENSG99999999999",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "not_in_result"
+        },
+        {
+          "input": "TFAP2D",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        },
+        {
+          "input": "CLCA1",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "missing_statistics"
+        }
+      ],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "06_ambiguous_probe",
+      "category": "缺统计（多测量歧义）",
+      "note": "ITGB1 在微阵列中对应多个探针，不挑选",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --mode consistency --disease psoriasis --tissue skin --targets ITGB1 IL17A",
+      "exit_code": 0,
+      "status": "partial",
+      "summary": "在 2 个登记的独立研究中查询 2 个输入；1 个不同基因获得同方向重复显著支持，0 个不同基因出现方向冲突；多测量歧义：ITGB1。",
+      "candidates": 2,
+      "rows": 4,
+      "row_status": [
+        {
+          "input": "ITGB1",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "ITGB1",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "ambiguous_measurement"
+        },
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-14905:g3_g1",
+          "status": "significant"
+        }
+      ],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "07_disease_by_id",
+      "category": "疾病标准 ID",
+      "note": "用 EFO ID 而不是名称查询",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease EFO:0000676 --targets IL17A TNF",
+      "exit_code": 0,
+      "status": "success",
+      "summary": "在 E-GEOD-54456:g2_g1 查询 2 个输入，映射到 2 个不同基因，其中 2 个达到校正 P < 0.05。",
+      "candidates": 1,
+      "rows": 2,
+      "row_status": [
+        {
+          "input": "IL17A",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        },
+        {
+          "input": "TNF",
+          "comparison": "E-GEOD-54456:g2_g1",
+          "status": "significant"
+        }
+      ],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "08_invalid_input",
+      "category": "错误输入",
+      "note": "空的靶点列表：返回 error 而不是猜测",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --input outputs/edge-cases/_inputs/empty_targets.json",
+      "exit_code": 1,
+      "status": "error",
+      "summary": "查询失败：targets 必须是非空字符串列表",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    },
+    {
+      "case": "09_wrong_option",
+      "category": "错误输入",
+      "note": "baseline 模式误用 --comparison-ids：给出明确错误",
+      "command": "python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease 银屑病 --comparison-ids E-GEOD-54456:g2_g1 --targets IL17A",
+      "exit_code": 1,
+      "status": "error",
+      "summary": "查询失败：baseline 模式使用 comparison_id，不使用 comparison_ids",
+      "candidates": 0,
+      "rows": 0,
+      "row_status": [],
+      "first_warning": "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。"
+    }
+  ],
+  "agent_runs": [
+    {
+      "case": "A",
+      "title": "课程测试用例：演示病 / 牙龈",
+      "request": "$omics-validation 对GeneA、GeneB、GeneX，在“演示病”gingiva组织中有哪些表达变化证据？",
+      "seconds": 28.2,
+      "model": "claude-opus-5-5",
+      "tools": [
+        {
+          "tool": "Bash",
+          "at": 5.5
+        },
+        {
+          "tool": "Bash",
+          "at": 10.9
+        },
+        {
+          "tool": "Bash",
+          "at": 16.3
+        }
+      ],
+      "tool_calls": 3,
+      "status": "skipped",
+      "read_skill": true,
+      "commands": [
+        "cd \".\" && cat .agents/skills/omics-validation/SKILL.md && ls .agents/skills/omics-validation && ls outputs/agent-runs/A 2>/dev/null",
+        "cd \".\" && ls outputs/agent-runs 2>&1; python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease 演示病 --tissue gingiva --targets GeneA GeneB GeneX --output-dir outputs/agent-runs/A/run-01-demo-gingiva; echo \"exit=$?\"; ls outputs/agent-runs/A/run-01-demo-gingiva",
+        "cd \"./outputs/agent-runs/A/run-01-demo-gingiva\" && cat result.json; echo ---; cat comparisons.tsv; echo ---; cat expression_evidence.tsv; echo ---; cat report.md"
+      ]
+    },
+    {
+      "case": "B",
+      "title": "银屑病皮损：单研究 + 独立研究复核",
+      "request": "$omics-validation 帮我查 IL17A、IL6、FLG、ITGB1、CACNG3、GeneX 在银屑病皮损里的表达变化，再用另一项独立研究看看方向是否一致，哪些结论靠得住？",
+      "seconds": 46.8,
+      "model": "claude-opus-5-5",
+      "tools": [
+        {
+          "tool": "Read",
+          "at": 4.8
+        },
+        {
+          "tool": "Bash",
+          "at": 11.0
+        },
+        {
+          "tool": "Bash",
+          "at": 19.7
+        },
+        {
+          "tool": "Bash",
+          "at": 26.2
+        }
+      ],
+      "tool_calls": 4,
+      "status": "partial",
+      "read_skill": true,
+      "commands": [
+        "cd \".\" && ls outputs/agent-runs/B/ 2>/dev/null; python -X utf8 .agents/skills/omics-validation/scripts/run.py query --mode consistency --disease 银屑病 --tissue 皮肤 --targets IL17A IL6 FLG ITGB1 CACNG3 GeneX --output-dir outputs/agent-runs/B/consistency-run-01; echo EXIT=$?",
+        "cd \"./outputs/agent-runs/B/consistency-run-01\" && ls && cat result.json && echo ---- && cat comparisons.tsv && echo ---- && cat expression_evidence.tsv && echo ---- && cat consistency.tsv && echo ---- && cat report.md",
+        "cd \"./outputs/agent-runs/B/consistency-run-01\" && cat comparisons.tsv && echo ---- && cat expression_evidence.tsv && echo ---- && cat consistency.tsv && echo ---- && cat report.md; python -X utf8 -c \"import json;d=json.load(open('result.json',encoding='utf-8'));print(d['warnings']);print(d['data'].keys())\""
+      ]
+    },
+    {
+      "case": "C",
+      "title": "多个候选研究：先列出来让用户选",
+      "request": "$omics-validation 银屑病皮肤有哪些可用的疾病-对照表达研究？先别查基因，把候选列出来让我选。",
+      "seconds": 29.5,
+      "model": "claude-opus-5-5",
+      "tools": [
+        {
+          "tool": "Read",
+          "at": 5.1
+        },
+        {
+          "tool": "Bash",
+          "at": 9.7
+        },
+        {
+          "tool": "Bash",
+          "at": 16.0
+        }
+      ],
+      "tool_calls": 3,
+      "status": "partial",
+      "read_skill": true,
+      "commands": [
+        "cd \".\" && ls outputs/agent-runs/C/ 2>/dev/null; python -X utf8 .agents/skills/omics-validation/scripts/run.py studies --disease 银屑病 --tissue 皮肤 --output-dir outputs/agent-runs/C/studies-psoriasis-skin-01; echo EXIT=$?",
+        "cd \"./outputs/agent-runs/C/studies-psoriasis-skin-01\" && ls; cat result.json; echo; cat comparisons.tsv; echo; cat report.md"
+      ]
+    },
+    {
+      "case": "D",
+      "title": "ID 标准化与缺失：别名、Ensembl 版本、未知基因",
+      "request": "$omics-validation 查银屑病中这些输入的表达证据：il17a、ENSG00000112115.1、TNF、CACNG3、ENSG99999999999、GeneX。说明每个输入被识别成了什么基因，哪些没有结果、为什么。",
+      "seconds": 41.6,
+      "model": "claude-opus-5-5",
+      "tools": [
+        {
+          "tool": "Read",
+          "at": 4.8
+        },
+        {
+          "tool": "Bash",
+          "at": 10.5
+        },
+        {
+          "tool": "Bash",
+          "at": 16.4
+        },
+        {
+          "tool": "Bash",
+          "at": 23.7
+        }
+      ],
+      "tool_calls": 4,
+      "status": "partial",
+      "read_skill": true,
+      "commands": [
+        "cd \".\" && ls outputs/agent-runs/D/ 2>/dev/null; python -X utf8 .agents/skills/omics-validation/scripts/run.py query --disease 银屑病 --targets il17a ENSG00000112115.1 TNF CACNG3 ENSG99999999999 GeneX --output-dir outputs/agent-runs/D/run-mapping-01; echo EXIT=$?",
+        "cd \"./outputs/agent-runs/D/run-mapping-01\" && ls && cat result.json && echo ---- && cat expression_evidence.tsv && echo ---- && cat comparisons.tsv && echo ---- && cat report.md",
+        "cd \"./.agents/skills/omics-validation\" && f=$(find . -name \"E-GEOD-54456_g2_g1.tsv\" | head -1); echo $f; head -1 \"$f\"; grep -n \"CACNG3\\|ENSG99999999999\\|GeneX\" \"$f\" | head; grep -ic \"genex\" \"$f\""
+      ]
+    }
+  ],
+  "reproduction": {
+    "status": "success",
+    "started_at": "2026-11-21T11:12:07.911688+00:00",
+    "finished_at": "2026-11-21T11:12:44.421971+00:00",
+    "python": "3.13.5",
+    "network_required": false,
+    "steps": [
+      {
+        "step": "build_baseline_catalog",
+        "status": "passed",
+        "seconds": 0.6,
+        "test_count": null,
+        "log": "build_baseline_catalog.log"
+      },
+      {
+        "step": "build_replication_catalog",
+        "status": "passed",
+        "seconds": 0.5,
+        "test_count": null,
+        "log": "build_replication_catalog.log"
+      },
+      {
+        "step": "skill_tests",
+        "status": "passed",
+        "seconds": 11.78,
+        "test_count": 64,
+        "log": "skill_tests.log"
+      },
+      {
+        "step": "paired_evaluation",
+        "status": "passed",
+        "seconds": 12.44,
+        "test_count": null,
+        "log": "paired_evaluation.log"
+      },
+      {
+        "step": "edge_cases",
+        "status": "passed",
+        "seconds": 2.88,
+        "test_count": null,
+        "log": "edge_cases.log"
+      },
+      {
+        "step": "visualization_example",
+        "status": "passed",
+        "seconds": 1.93,
+        "test_count": null,
+        "log": "visualization_example.log"
+      },
+      {
+        "step": "analysis_and_figures",
+        "status": "passed",
+        "seconds": 6.08,
+        "test_count": null,
+        "log": "analysis_and_figures.log"
+      },
+      {
+        "step": "showcase",
+        "status": "passed",
+        "seconds": 0.28,
+        "test_count": null,
+        "log": "showcase.log"
+      }
+    ],
+    "tests_passed": 64,
+    "error": null
+  }
+}

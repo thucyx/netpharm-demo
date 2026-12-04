@@ -1,0 +1,186 @@
+{
+  "producer_skill": "omics-validation",
+  "evaluation_runner": "evaluate.py",
+  "runs": [
+    {
+      "case": "01_inflammation",
+      "mode": "baseline",
+      "status": "success",
+      "execution": {
+        "skill": "omics-validation",
+        "invocation_kind": "skill_script",
+        "started_at": "2026-11-21T08:38:25.954291+00:00",
+        "finished_at": "2026-11-21T08:38:27.517022+00:00",
+        "elapsed_seconds": 1.5626,
+        "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+        "entrypoint_sha256": "3160bcab80198946e5e2461ef18fb6770a9a1ac5f004f500c91c0b608d6c2cdc",
+        "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+        "argv": [
+          "D:\\miniconda\\python.exe",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+          "pipeline",
+          "--input",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\query-input.json",
+          "--mode",
+          "baseline",
+          "--output-dir",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation"
+        ],
+        "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+        "python_version": "3.12.7"
+      },
+      "result": "../baseline/01_inflammation/result.json",
+      "result_sha256": "bff85f03e187d87eb40f48f887c6cbf4d4edba23710c6d61db28053418ae8b64"
+    },
+    {
+      "case": "01_inflammation",
+      "mode": "consistency",
+      "status": "success",
+      "execution": {
+        "skill": "omics-validation",
+        "invocation_kind": "skill_script",
+        "started_at": "2026-11-21T08:38:27.648006+00:00",
+        "finished_at": "2026-11-21T08:38:29.596091+00:00",
+        "elapsed_seconds": 1.9485,
+        "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+        "entrypoint_sha256": "3160bcab80198946e5e2461ef18fb6770a9a1ac5f004f500c91c0b608d6c2cdc",
+        "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+        "argv": [
+          "D:\\miniconda\\python.exe",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+          "pipeline",
+          "--input",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\01_inflammation\\query-input.json",
+          "--mode",
+          "consistency",
+          "--output-dir",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\01_inflammation"
+        ],
+        "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+        "python_version": "3.12.7"
+      },
+      "result": "../consistency/01_inflammation/result.json",
+      "result_sha256": "c4efcda44b1bbefd77597ff6449ad58463ee44fac3b0b85abef70b6d91852c41"
+    },
+    {
+      "case": "02_skin_barrier",
+      "mode": "baseline",
+      "status": "partial",
+      "execution": {
+        "skill": "omics-validation",
+        "invocation_kind": "skill_script",
+        "started_at": "2026-11-21T08:38:29.759534+00:00",
+        "finished_at": "2026-11-21T08:38:31.367792+00:00",
+        "elapsed_seconds": 1.6083,
+        "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+        "entrypoint_sha256": "3160bcab80198946e5e2461ef18fb6770a9a1ac5f004f500c91c0b608d6c2cdc",
+        "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+        "argv": [
+          "D:\\miniconda\\python.exe",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+          "pipeline",
+          "--input",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\query-input.json",
+          "--mode",
+          "baseline",
+          "--output-dir",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier"
+        ],
+        "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+        "python_version": "3.12.7"
+      },
+      "result": "../baseline/02_skin_barrier/result.json",
+      "result_sha256": "5e3ddef5e1878c00f3523f4c754358f9d63d44298bafe2ce7823edd0343bc82e"
+    },
+    {
+      "case": "02_skin_barrier",
+      "mode": "consistency",
+      "status": "partial",
+      "execution": {
+        "skill": "omics-validation",
+        "invocation_kind": "skill_script",
+        "started_at": "2026-11-21T08:38:31.537325+00:00",
+        "finished_at": "2026-11-21T08:38:33.464505+00:00",
+        "elapsed_seconds": 1.9262,
+        "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+        "entrypoint_sha256": "3160bcab80198946e5e2461ef18fb6770a9a1ac5f004f500c91c0b608d6c2cdc",
+        "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+        "argv": [
+          "D:\\miniconda\\python.exe",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+          "pipeline",
+          "--input",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\02_skin_barrier\\query-input.json",
+          "--mode",
+          "consistency",
+          "--output-dir",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\02_skin_barrier"
+        ],
+        "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+        "python_version": "3.12.7"
+      },
+      "result": "../consistency/02_skin_barrier/result.json",
+      "result_sha256": "34b7d941dac33800f031e438b00c7a99da81c96a0c6ecbbe0b4ddb5c875799bf"
+    },
+    {
+      "case": "03_mapping_and_missing",
+      "mode": "baseline",
+      "status": "partial",
+      "execution": {
+        "skill": "omics-validation",
+        "invocation_kind": "skill_script",
+        "started_at": "2026-11-21T08:38:33.627073+00:00",
+        "finished_at": "2026-11-21T08:38:35.221249+00:00",
+        "elapsed_seconds": 1.5945,
+        "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+        "entrypoint_sha256": "3160bcab80198946e5e2461ef18fb6770a9a1ac5f004f500c91c0b608d6c2cdc",
+        "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+        "argv": [
+          "D:\\miniconda\\python.exe",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+          "pipeline",
+          "--input",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\03_mapping_and_missing\\query-input.json",
+          "--mode",
+          "baseline",
+          "--output-dir",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\03_mapping_and_missing"
+        ],
+        "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+        "python_version": "3.12.7"
+      },
+      "result": "../baseline/03_mapping_and_missing/result.json",
+      "result_sha256": "ae339e93831ab5a5b002b15d03e8b451d0d401451dab9a65ae2b2d02e582da26"
+    },
+    {
+      "case": "03_mapping_and_missing",
+      "mode": "consistency",
+      "status": "partial",
+      "execution": {
+        "skill": "omics-validation",
+        "invocation_kind": "skill_script",
+        "started_at": "2026-11-21T08:38:35.391201+00:00",
+        "finished_at": "2026-11-21T08:38:37.339497+00:00",
+        "elapsed_seconds": 1.9487,
+        "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+        "entrypoint_sha256": "3160bcab80198946e5e2461ef18fb6770a9a1ac5f004f500c91c0b608d6c2cdc",
+        "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+        "argv": [
+          "D:\\miniconda\\python.exe",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+          "pipeline",
+          "--input",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\query-input.json",
+          "--mode",
+          "consistency",
+          "--output-dir",
+          "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing"
+        ],
+        "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+        "python_version": "3.12.7"
+      },
+      "result": "../consistency/03_mapping_and_missing/result.json",
+      "result_sha256": "d9d9071954987e1f89b9f1d291e8b2d1f8b232c233537e7eabb81b6c0776b74c"
+    }
+  ]
+}

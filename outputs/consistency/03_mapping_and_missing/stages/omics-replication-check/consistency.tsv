@@ -1,0 +1,11 @@
+input_target	gene_id	gene_symbol	classification	replicated_significance	significant_direction_conflict	studies_requested	studies_with_gene	studies_with_statistics	studies_with_direction	up_studies	down_studies	zero_reported_studies	significant_studies	direction_agreement	producer_skill
+ il17a 	ENSG00000112115	IL17A	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+ENSG00000112115.1	ENSG00000112115	IL17A	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+TNF	ENSG00000232810	TNF	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+GCLC	ENSG00000001084	GCLC	concordant_up	False	False	2	2	2	2	2	0	0	0	1.0	omics-replication-check
+CACNG3	ENSG00000006116	CACNG3	single_study	False	False	2	2	1	1	1	0	1	0		omics-replication-check
+LGALS14	ENSG00000006659	LGALS14	single_study	False	False	2	2	1	1	1	0	1	0		omics-replication-check
+GeneX			insufficient	False	False	2	0	0	0	0	0	0	0		omics-replication-check
+ENSG99999999999			insufficient	False	False	2	0	0	0	0	0	0	0		omics-replication-check
+TFAP2D	ENSG00000008197	TFAP2D	insufficient	False	False	2	2	1	0	0	0	2	0		omics-replication-check
+CLCA1	ENSG00000016490	CLCA1	concordant_up	False	False	2	2	1	2	2	0	0	1	1.0	omics-replication-check

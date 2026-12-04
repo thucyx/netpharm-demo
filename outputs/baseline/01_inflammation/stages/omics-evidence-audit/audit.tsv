@@ -1,0 +1,11 @@
+input_target	comparison_id	status	source_row	passed	producer_skill
+IL17A	E-GEOD-54456:g2_g1	significant	4003	True	omics-evidence-audit
+TNF	E-GEOD-54456:g2_g1	significant	31077	True	omics-evidence-audit
+IL6	E-GEOD-54456:g2_g1	significant	7247	True	omics-evidence-audit
+STAT3	E-GEOD-54456:g2_g1	significant	12397	True	omics-evidence-audit
+IL23A	E-GEOD-54456:g2_g1	significant	3834	True	omics-evidence-audit
+IL23R	E-GEOD-54456:g2_g1	significant	10765	True	omics-evidence-audit
+CXCL8	E-GEOD-54456:g2_g1	significant	12593	True	omics-evidence-audit
+CCL20	E-GEOD-54456:g2_g1	significant	4354	True	omics-evidence-audit
+S100A8	E-GEOD-54456:g2_g1	significant	8422	True	omics-evidence-audit
+S100A9	E-GEOD-54456:g2_g1	significant	10950	True	omics-evidence-audit

@@ -1,0 +1,9 @@
+gene	comparison_id	log2FC	adjusted_P	direction	status	source_file	source_table_line
+IL17A	E-GEOD-54456:g2_g1	6.7	7.62148851589926e-131	up	significant	data/E-GEOD-54456_g2_g1.tsv	4003
+IL17A	E-GEOD-14905:g3_g1	0.9	0.000116888390863801	up	significant	data/E-GEOD-14905_g3_g1.tsv	3815
+IL6	E-GEOD-54456:g2_g1	2.6	2.19271784286804e-36	up	significant	data/E-GEOD-54456_g2_g1.tsv	7247
+IL6	E-GEOD-14905:g3_g1	-1.3	0.000871911796266178	down	significant	data/E-GEOD-14905_g3_g1.tsv	6841
+CACNG3	E-GEOD-54456:g2_g1	0.1	NA	up	adjusted P missing; direction not inferentially significant	data/E-GEOD-54456_g2_g1.tsv	125
+CACNG3	E-GEOD-14905:g3_g1	0	0.367088794328598	no material change	adjusted P not significant	data/E-GEOD-14905_g3_g1.tsv	118
+GeneX	E-GEOD-54456:g2_g1				missing: no matching row	data/E-GEOD-54456_g2_g1.tsv	
+GeneX	E-GEOD-14905:g3_g1				missing: no matching row	data/E-GEOD-14905_g3_g1.tsv	

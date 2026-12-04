@@ -1,0 +1,21 @@
+input_target	comparison_id	status	source_row	passed	producer_skill
+ il17a 	E-GEOD-54456:g2_g1	significant	4003	True	omics-evidence-audit
+ENSG00000112115.1	E-GEOD-54456:g2_g1	significant	4003	True	omics-evidence-audit
+TNF	E-GEOD-54456:g2_g1	significant	31077	True	omics-evidence-audit
+GCLC	E-GEOD-54456:g2_g1	not_significant	10	True	omics-evidence-audit
+CACNG3	E-GEOD-54456:g2_g1	missing_statistics	125	True	omics-evidence-audit
+LGALS14	E-GEOD-54456:g2_g1	missing_statistics	151	True	omics-evidence-audit
+GeneX	E-GEOD-54456:g2_g1	not_in_result		True	omics-evidence-audit
+ENSG99999999999	E-GEOD-54456:g2_g1	not_in_result		True	omics-evidence-audit
+TFAP2D	E-GEOD-54456:g2_g1	missing_statistics	207	True	omics-evidence-audit
+CLCA1	E-GEOD-54456:g2_g1	missing_statistics	371	True	omics-evidence-audit
+ il17a 	E-GEOD-14905:g3_g1	significant	3821	True	omics-evidence-audit
+ENSG00000112115.1	E-GEOD-14905:g3_g1	significant	3821	True	omics-evidence-audit
+TNF	E-GEOD-14905:g3_g1	significant	17458	True	omics-evidence-audit
+GCLC	E-GEOD-14905:g3_g1	not_significant	10	True	omics-evidence-audit
+CACNG3	E-GEOD-14905:g3_g1	not_significant	118	True	omics-evidence-audit
+LGALS14	E-GEOD-14905:g3_g1	not_significant	144	True	omics-evidence-audit
+GeneX	E-GEOD-14905:g3_g1	not_in_result		True	omics-evidence-audit
+ENSG99999999999	E-GEOD-14905:g3_g1	not_in_result		True	omics-evidence-audit
+TFAP2D	E-GEOD-14905:g3_g1	not_significant	200	True	omics-evidence-audit
+CLCA1	E-GEOD-14905:g3_g1	significant	361	True	omics-evidence-audit

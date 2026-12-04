@@ -1,0 +1,2 @@
+comparison_id	dataset_id	organism	tissue	assay	comparison	disease_group	control_group	disease_n	control_n	sample_count_basis	source	source_url	geo_url
+E-GEOD-54456:g2_g1	E-GEOD-54456	Homo sapiens	skin	bulk_rna_seq	'psoriasis; lesional skin' vs 'normal; normal'	lesional skin; psoriasis	normal; normal	92	82	unique SDRF Assay Name (GSM); not sequencing runs	Expression Atlas	https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456

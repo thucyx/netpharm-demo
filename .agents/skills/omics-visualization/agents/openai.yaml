@@ -1,0 +1,4 @@
+interface:
+  display_name: "表达证据可视化"
+  short_description: "把 omics-validation 的查询结果画成离线交互页面和 PNG/SVG：全基因组火山图上标出查询基因、跨研究散点、逐基因证据表"
+  default_prompt: "使用 $omics-visualization 把刚才 omics-validation 的结果画成交互图。"

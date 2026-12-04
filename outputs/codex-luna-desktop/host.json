@@ -1,0 +1,56 @@
+{
+  "host": "Codex desktop",
+  "model_requested": "gpt-5.6-luna",
+  "reasoning_effort_requested": "medium",
+  "invocation": "explicit project skill in a designated model subagent",
+  "runs": [
+    {
+      "result": "A/result.json",
+      "status": "skipped",
+      "evidence_rows": 0,
+      "sha256": "293052c5b3c5cbe12f512d7d5010463d7b6a553c89f9de16c0d5ca8f3b6d4e37",
+      "skill_sha256": "da2659739f3fbd979e44952eaf71a1a13cd82bd7103f05fdca2e64da8eb2eec5"
+    },
+    {
+      "result": "B/result.json",
+      "status": "partial",
+      "evidence_rows": 12,
+      "sha256": "1e74ade588d65dd4b8b17c704f254edc4c747b861a1727ebccc3f28a55f46276",
+      "skill_sha256": "da2659739f3fbd979e44952eaf71a1a13cd82bd7103f05fdca2e64da8eb2eec5"
+    },
+    {
+      "result": "C/result.json",
+      "status": "partial",
+      "evidence_rows": 0,
+      "sha256": "4890510de39383d6206b8a452861b2dbd67d255622568729bd1049ba21644682",
+      "skill_sha256": "da2659739f3fbd979e44952eaf71a1a13cd82bd7103f05fdca2e64da8eb2eec5"
+    },
+    {
+      "result": "C/selected-E-GEOD-14905-g3_g1/result.json",
+      "status": "success",
+      "evidence_rows": 1,
+      "sha256": "7308ed9dc3d5c6edcdc6c211c89c7b06065869707820a781d0b2b3ac427372b8",
+      "skill_sha256": "da2659739f3fbd979e44952eaf71a1a13cd82bd7103f05fdca2e64da8eb2eec5"
+    },
+    {
+      "result": "D/result.json",
+      "status": "partial",
+      "evidence_rows": 4,
+      "sha256": "bb0953f38c44513aa6d541b77bb624deb4cc1860d2daa862b649a9cbd04daf8f",
+      "skill_sha256": "da2659739f3fbd979e44952eaf71a1a13cd82bd7103f05fdca2e64da8eb2eec5"
+    },
+    {
+      "result": "D-retest/result.json",
+      "status": "partial",
+      "evidence_rows": 4,
+      "sha256": "12ab6e294df788c42d18824cecb3759b72e9ae930615a89dd377ac6239277ce3",
+      "skill_sha256": "82f8577e65cf444e29adf711cd015b809b6f8d5008f406cbf3cd09e815c50d5e"
+    }
+  ],
+  "separate_cli_attempt": {
+    "model_requested": "gpt-5.6-luna",
+    "reasoning_effort_requested": "medium",
+    "query_completed": false,
+    "observed_failure": "Windows process launch failed with helper_unknown_error: setup refresh had errors. No query result.json was produced."
+  }
+}

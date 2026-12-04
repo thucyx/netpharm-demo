@@ -1,0 +1,35 @@
+{
+  "skill": "本地目录数据检索与证据整理（未使用外部 API 或模型复核）",
+  "status": "success",
+  "summary": "按请求选择皮肤组织银屑病比较 E-GEOD-14905:g3_g1，并查询 IL6。IL6 在病灶银屑病皮肤相对正常皮肤下调（log2FC=-1.3），Benjamini-Hochberg 校正 P=0.000871911796266178，显著。",
+  "data": {
+    "gene": "IL6",
+    "tissue": "skin",
+    "disease": "psoriasis",
+    "comparison_id": "E-GEOD-14905:g3_g1",
+    "disease_n": 33,
+    "control_n": 21,
+    "log2fc": -1.3,
+    "adjusted_p": 0.000871911796266178,
+    "direction": "down"
+  },
+  "evidence": [
+    {
+      "gene": "IL6",
+      "gene_id": "ENSG00000136244",
+      "probe": "205207_at",
+      "source_file": "data/raw/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+      "source_row": 6851
+    }
+  ],
+  "warnings": [
+    "Atlas log2FC 按目录说明约保留一位小数。",
+    "结果为 bulk 微阵列单研究比较；未进行跨研究合并或查询子集重新校正。"
+  ],
+  "artifacts": [
+    "artifacts/result.json",
+    "artifacts/comparisons.tsv",
+    "artifacts/expression_evidence.tsv",
+    "artifacts/report.md"
+  ]
+}

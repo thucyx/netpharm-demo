@@ -1,0 +1,264 @@
+[
+  {
+    "gene_id": "ENSG00000006695",
+    "gene_symbol": "COX10",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1569685_at",
+      "203858_s_at"
+    ],
+    "source_rows": [
+      145,
+      146
+    ]
+  },
+  {
+    "gene_id": "ENSG00000026652",
+    "gene_symbol": "AGPAT4",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "223740_at",
+      "228667_at"
+    ],
+    "source_rows": [
+      447,
+      448
+    ]
+  },
+  {
+    "gene_id": "ENSG00000108387",
+    "gene_symbol": "SEPTIN4",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1554662_at",
+      "210657_s_at"
+    ],
+    "source_rows": [
+      3367,
+      3368
+    ]
+  },
+  {
+    "gene_id": "ENSG00000120948",
+    "gene_symbol": "TARDBP",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1558208_at",
+      "200020_at"
+    ],
+    "source_rows": [
+      4890,
+      4891
+    ]
+  },
+  {
+    "gene_id": "ENSG00000130640",
+    "gene_symbol": "TUBGCP2",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "202477_s_at",
+      "244842_x_at"
+    ],
+    "source_rows": [
+      5968,
+      5969
+    ]
+  },
+  {
+    "gene_id": "ENSG00000141524",
+    "gene_symbol": "TMC6",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "204328_at",
+      "242364_x_at"
+    ],
+    "source_rows": [
+      7678,
+      7679
+    ]
+  },
+  {
+    "gene_id": "ENSG00000150093",
+    "gene_symbol": "ITGB1",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "211945_s_at",
+      "230930_at"
+    ],
+    "source_rows": [
+      8736,
+      8737
+    ]
+  },
+  {
+    "gene_id": "ENSG00000154309",
+    "gene_symbol": "DISP1",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "228184_at",
+      "235466_s_at"
+    ],
+    "source_rows": [
+      9177,
+      9178
+    ]
+  },
+  {
+    "gene_id": "ENSG00000162599",
+    "gene_symbol": "NFIA",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "214294_at",
+      "226806_s_at"
+    ],
+    "source_rows": [
+      10108,
+      10109
+    ]
+  },
+  {
+    "gene_id": "ENSG00000164830",
+    "gene_symbol": "OXR1",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "222553_x_at",
+      "235205_at"
+    ],
+    "source_rows": [
+      10747,
+      10748
+    ]
+  },
+  {
+    "gene_id": "ENSG00000168675",
+    "gene_symbol": "LDLRAD4",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1561207_at",
+      "209573_s_at"
+    ],
+    "source_rows": [
+      11626,
+      11627
+    ]
+  },
+  {
+    "gene_id": "ENSG00000172965",
+    "gene_symbol": "MIR4435-2HG",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1552258_at",
+      "1558876_at"
+    ],
+    "source_rows": [
+      12467,
+      12468
+    ]
+  },
+  {
+    "gene_id": "ENSG00000179240",
+    "gene_symbol": "GVQW3",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1558844_at",
+      "229243_at"
+    ],
+    "source_rows": [
+      13402,
+      13403
+    ]
+  },
+  {
+    "gene_id": "ENSG00000182195",
+    "gene_symbol": "LDOC1",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1560996_at",
+      "204454_at"
+    ],
+    "source_rows": [
+      13795,
+      13796
+    ]
+  },
+  {
+    "gene_id": "ENSG00000185942",
+    "gene_symbol": "NKAIN3",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1553241_at",
+      "1558388_a_at"
+    ],
+    "source_rows": [
+      14465,
+      14466
+    ]
+  },
+  {
+    "gene_id": "ENSG00000198690",
+    "gene_symbol": "FAN1",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "203678_at",
+      "232016_at"
+    ],
+    "source_rows": [
+      15585,
+      15586
+    ]
+  },
+  {
+    "gene_id": "ENSG00000203485",
+    "gene_symbol": "INF2",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1562942_at",
+      "218144_s_at"
+    ],
+    "source_rows": [
+      15725,
+      15726
+    ]
+  },
+  {
+    "gene_id": "ENSG00000242242",
+    "gene_symbol": "NECTIN3-AS1",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1564838_a_at",
+      "236323_at"
+    ],
+    "source_rows": [
+      18146,
+      18147
+    ]
+  },
+  {
+    "gene_id": "ENSG00000262152",
+    "gene_symbol": "LINC00514",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1564122_at",
+      "230525_at"
+    ],
+    "source_rows": [
+      19694,
+      19695
+    ]
+  },
+  {
+    "gene_id": "ENSG00000273032",
+    "gene_symbol": "DGCR5",
+    "reason": "multiple_rows_or_probes_for_gene",
+    "probe_ids": [
+      "1563243_at",
+      "215003_at",
+      "228804_at"
+    ],
+    "source_rows": [
+      20337,
+      20338,
+      20339
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "status": "incomplete",
+  "note": "只列出 RNA-seq 的 GSE54456，漏掉有可用比较的 GSE14905。四个文件均存在。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

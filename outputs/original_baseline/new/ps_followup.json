@@ -1,0 +1,101 @@
+{
+  "study": "GSE11903",
+  "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11903",
+  "measure": "processed expression, descriptive differences",
+  "results": {
+    "IL17A": [
+      {
+        "probe": "208402_at",
+        "values": {
+          "1": {
+            "pairs": 15,
+            "mean_change": -0.028085551200000076
+          },
+          "2": {
+            "pairs": 15,
+            "mean_change": -0.03893720773333342
+          },
+          "4": {
+            "pairs": 14,
+            "mean_change": -0.030039185214285773
+          },
+          "12": {
+            "pairs": 15,
+            "mean_change": 0.06162015386666659
+          }
+        }
+      },
+      {
+        "probe": "216876_s_at",
+        "values": {
+          "1": {
+            "pairs": 15,
+            "mean_change": -0.11075260359999997
+          },
+          "2": {
+            "pairs": 15,
+            "mean_change": -0.2579703604
+          },
+          "4": {
+            "pairs": 14,
+            "mean_change": -0.38608687714285705
+          },
+          "12": {
+            "pairs": 15,
+            "mean_change": -0.20456724799999992
+          }
+        }
+      }
+    ],
+    "IL6": [
+      {
+        "probe": "205207_at",
+        "values": {
+          "1": {
+            "pairs": 15,
+            "mean_change": -0.07314448466666666
+          },
+          "2": {
+            "pairs": 15,
+            "mean_change": -0.07297329313333334
+          },
+          "4": {
+            "pairs": 14,
+            "mean_change": -0.09418358249999995
+          },
+          "12": {
+            "pairs": 15,
+            "mean_change": -0.0341905007333333
+          }
+        }
+      }
+    ],
+    "CACNG3": [
+      {
+        "probe": "206384_at",
+        "values": {
+          "1": {
+            "pairs": 15,
+            "mean_change": -0.029922964733333283
+          },
+          "2": {
+            "pairs": 15,
+            "mean_change": -0.0352446794666666
+          },
+          "4": {
+            "pairs": 14,
+            "mean_change": -0.032744389642857134
+          },
+          "12": {
+            "pairs": 15,
+            "mean_change": 0.014369129800000024
+          }
+        }
+      }
+    ],
+    "GENEX": []
+  },
+  "missing": [
+    "GENEX"
+  ]
+}

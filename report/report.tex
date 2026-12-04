@@ -1,0 +1,313 @@
+% !TeX program = xelatex
+% All quantitative tables and macros are generated from archived structured evidence.
+\documentclass[UTF8,a4paper,11pt,scheme=plain]{ctexart}
+\usepackage[top=23mm,bottom=23mm,left=18mm,right=18mm,headheight=16pt,headsep=8mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,longtable,array,graphicx,caption,float,xcolor}
+\usepackage{fancyhdr,needspace}
+\usepackage[hidelinks,unicode]{hyperref}
+\definecolor{ink}{HTML}{322D43}
+\definecolor{accent}{HTML}{6B4C8E}
+\definecolor{hairline}{HTML}{D4C9E0}
+\definecolor{lilac}{HTML}{EDE4F5}
+\definecolor{mint}{HTML}{DFF0E8}
+\definecolor{peach}{HTML}{F9E2E9}
+\definecolor{sky}{HTML}{DFEBF7}
+\definecolor{cream}{HTML}{FFF0D4}
+\linespread{1.10}
+\setlength{\columnsep}{7mm}
+\setlength{\dbltextfloatsep}{12pt}
+\renewcommand{\dbltopfraction}{.92}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.8}
+\renewcommand{\dblfloatpagefraction}{.8}
+\raggedbottom
+\clubpenalty=8000
+\widowpenalty=8000
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{2em}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\LTcapwidth}{\linewidth}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{18pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\fc}{\ensuremath{\log_2\mathrm{FC}}}
+\newcommand{\padj}{\ensuremath{P_{\mathrm{adj}}}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\DeclareRobustCommand{\ablationterm}[1]{{\xeCJKsetup{CJKecglue={}}#1}}
+\pdfstringdefDisableCommands{\def\ablationterm#1{#1}}
+\newcommand{\pasteltoprule}{\specialrule{.55pt}{0pt}{0pt}\noalign{\begingroup\color{tablewash}\hrule height\ht\strutbox depth\dp\strutbox\kern-\ht\strutbox\kern-\dp\strutbox\endgroup}}
+\captionsetup{font=small,labelfont=bf,labelsep=quad,justification=raggedright,singlelinecheck=false}
+\captionsetup[table]{position=top,skip=5pt}
+\captionsetup[figure]{position=bottom,skip=6pt}
+\renewcommand{\figurename}{图}\renewcommand{\tablename}{表}\renewcommand{\refname}{参考文献}
+\ctexset{section={format=\raggedright\large\bfseries,beforeskip=16pt,afterskip=7pt},subsection={format=\raggedright\normalsize\bfseries,beforeskip=11pt,afterskip=5pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize 疾病表达证据验证：跨研究复核与治疗随访}
+\fancyhead[R]{\footnotesize 第四组}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\renewcommand{\sectionmark}[1]{}\renewcommand{\subsectionmark}[1]{}
+\urlstyle{tt}
+\graphicspath{{figures/}{../outputs/analysis/figures/}}
+\hypersetup{pdftitle={面向疾病表达证据验证的 Agent Skill：跨研究复核与治疗随访分析},pdfauthor={陈宇轩、陈奕帆、田语盈},bookmarksdepth=2}
+\input{generated/numbers.tex}
+\input{generated/extension_numbers.tex}
+\begin{document}
+\colorlet{tablewash}{lilac}\let\toprule\pasteltoprule
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{18}{25}\selectfont\bfseries 面向疾病表达证据验证的 Agent Skill：\\跨研究复核与治疗随访分析\par}
+\vspace{8pt}
+{\normalsize 第四组：陈宇轩\quad 陈奕帆\quad 田语盈}\par
+\vspace{3pt}
+{\small 交叉项目训练——生物信息学概论与实践\quad 2026 年秋季学期}
+\end{center}
+\vspace{5pt}
+\pdfbookmark[0]{摘要}{abstract}
+\begin{center}\bfseries 摘\quad 要\end{center}
+\begingroup\small
+公开转录组资料可为网络药理学候选靶点提供表达关联证据，但研究选择、统计口径和缺失信息处理会影响结论的可核查性。针对课程第四组的疾病表达证据检索任务，本研究构建 Agent Skill，基于 Expression Atlas 的两项银屑病病例对照研究实施基因标准化、差异统计提取与独立研究方向复核，并利用四项 GEO 表达矩阵开展严重程度分组及治疗前后配对描述。对三组预设查询的 \nAuditRows{} 行输出逐行核查，结果均与来源一致；\nBaseSig{} 个单研究显著基因中，\nTrSame{} 个在独立研究中同向且显著，IL6 则呈显著方向冲突。新增分析覆盖银屑病及三种其他疾病，其中四个新增疾病与组织组合获得 \Ext{ra}{pairs}、\Ext{cd_colon}{pairs}、\Ext{cd_ileum}{pairs} 和 \Ext{uc}{pairs} 对治疗随访样本。原始程序在原目录及登记同一新研究的两种条件下，对这四项任务均返回无表达证据；银屑病阳性对照证实原入口仍可完成原病例对照查询。归档的同模型 Skill 消融中，两组各十场均交齐规定文件，有 Skill 组在十对任务中均使用更少总 token、耗时更短。结果表明，该实现提高了证据的可追溯性并扩展了可回答的研究问题；随访均值差仅为描述性表达关联，不能直接解释为治疗疗效。\par
+\vspace{5pt}\noindent\textbf{关键词：}Agent Skill；转录组；跨研究复核；治疗随访；表达证据；可复现性
+\endgroup
+\vspace{10pt}
+\begin{center}
+{\bfseries An Agent Skill for Disease Expression Evidence Validation:\\Cross-study Replication and Treatment Follow-up Analysis}\par
+\vspace{5pt}\textbf{Abstract}
+\end{center}
+\begingroup\small\setlength{\parindent}{0pt}
+Public transcriptomic data provide expression associations for candidate targets, but study selection, statistical definitions and missing data affect the auditability of conclusions. To address the fourth group’s course assignment on disease expression evidence, we developed an Agent Skill that standardizes gene identifiers, retrieves published differential statistics and checks directional replication across two psoriasis case--control studies in Expression Atlas. Four additional GEO matrices support descriptive severity comparisons and within-patient treatment follow-up. All \nAuditRows{} audited output rows from three prespecified query panels agreed with their sources. Of \nBaseSig{} genes significant in the single-study analysis, \nTrSame{} were significant in the same direction in the independent study, whereas IL6 showed a significant directional conflict. The extension covers psoriasis and three additional diseases; the four additional disease--tissue cohorts contained \Ext{ra}{pairs}, \Ext{cd_colon}{pairs}, \Ext{cd_ileum}{pairs} and \Ext{uc}{pairs} paired patients. The original program returned no expression evidence for these four tasks with either its original catalog or a catalog registering the same new studies. A psoriasis positive control confirmed that its original case--control query remained functional. In an archived, paired Skill ablation, both groups delivered the four required files in all ten runs; the Skill group used fewer total tokens and less time in all ten pairs. The implementation improves traceability and extends task coverage. Follow-up mean differences remain descriptive expression associations and do not establish treatment efficacy.\par
+\vspace{4pt}\textbf{Keywords:} Agent Skill; transcriptomics; cross-study replication; treatment follow-up; expression evidence; reproducibility
+\endgroup
+\clearpage
+\twocolumn
+
+\section{引言}
+公开转录组数据可用于判断候选靶点在特定疾病组织中的表达变化，为网络药理学的靶点筛选与机制解释提供关联性证据。Expression Atlas 提供经处理的差异表达结果及比较元数据，GEO 则保存研究者提交的表达矩阵与样本描述\cite{atlas,geo}。然而，研究、组织和对照定义不一致，以及统计量缺失或标识映射歧义，均可能改变对同一基因的解释。仅报告某项研究中的显著性，不能说明其表达方向是否在独立样本中重复。
+
+自然语言 Agent 可以辅助定位资料和组织回答，但结果仍需由可审计的程序产生。特别是，候选基因子集不应重新进行多重检验校正，未知基因不能被解释为无表达，不同研究的效应量也不宜在未经模型化的情况下直接合并。除疾病与健康对照外，严重程度分组和治疗随访进一步要求明确样本归属、患者标识和时间窗口。这些问题需要不同的数据结构和统计定义。
+
+本研究构建 \code{\$omics-validation}，分别回答三个问题：候选基因的表达方向是否在两项独立研究中一致；基因在轻重分组或同一患者治疗随访中呈何种描述性变化；新增任务是否超出最初程序的支持范围。研究同时利用归档会话评估自然语言调用、Skill 消融及跨模型结果的一致性。本文将“单研究与双研究比较”用于表达证据复核，将“原始程序 A/B 对照”用于能力范围验证，两者分别设计和报告。
+
+\subsection{作业要求与项目贡献}\label{sec:course-alignment}
+本项目对应《网络药理学 Skill 课程大作业》中第四组“疾病表达证据检索与靶点支持分析”的任务。课程要求以疾病名称或 ID 与动态候选靶点为输入，从限定数据库获取已处理的疾病—对照比较，保留组织、分组、样本量、方向及来源；输出候选比较表、逐靶点表达证据、结果简报和统一的结构化状态。验收还要求比较 baseline 与一项改进，对多组查询的前 10 项结果进行来源核查，并测试多候选、缺失基因、缺失统计和无适用数据情形。本文的主线据此组织，逐条对应关系见表~\ref{tab:req}。
+
+基础任务使用银屑病皮损与健康皮肤的真实病例对照统计表完成，包含疾病和靶点标准化、严格条件筛选、本地缓存及来源审计。课程明确允许限定少量支持疾病，因此本项目不以疾病数量代替数据质量，也不将新增随访队列冒充新增疾病的标准病例对照目录。课程中的 baseline 与改进分别落实为单研究查询与独立研究方向复核。
+
+在此基础上，项目贡献分为三个层次。首先，跨研究复核将单项显著结果进一步区分为重复支持、显著方向冲突和证据不足，以同一组预设候选验证增加独立证据对结论的影响。其次，落实课程“表达矩阵重新分析”的选做方向，增加严重程度分组及患者内治疗随访，扩展至四种疾病，并通过原始程序 A/B 对照验证任务支持范围的变化。最后，在工程验证上增加同模型 Skill 消融、跨模型归档核对、共享证据驱动的论文与交互展示，以及保护历史记录的离线复现流程。这里的创新是相对于初始项目的任务、证据与工程能力拓展，不宣称提出新的差异表达算法或发现新的治疗机制。
+
+\section{材料与方法}\label{sec:design}
+\subsection{数据来源与研究选择}\label{sec:studies}
+病例对照分析使用 GSE54456 的 RNA-seq 比较与 GSE14905 的微阵列比较，统计量取自 Expression Atlas 发布结果\cite{li2014,yao2008}。两项比较均为银屑病皮损相对健康人皮肤，分别纳入 \nRnaDisease{} 份皮损、\nRnaControl{} 份健康皮肤和 \nArrDisease{} 份皮损、\nArrControl{} 份健康皮肤。两项研究登记的 GSM 无重叠。GSE14905 中患者非皮损样本未用于本比较；存在样本复用记录的 GSE13355 未作为独立复核来源。
+
+严重程度与随访分析使用四项已核验的 GEO Series Matrix：GSE78097、GSE11903、GSE24742 和 GSE16879\cite{gse78097,gse11903,gse24742,gse16879}。表~\ref{tab:six-studies} 概括六项研究的用途。严重程度比较限于银屑病治疗前皮肤；随访分析分别保留治疗、部位及观察窗口。治疗随访不能代替未经治疗的自然病程观察。
+
+\begin{table*}[t]\centering\small
+\caption{纳入研究、平台与分析设计。样本数为本研究实际使用的分组或配对数。}\label{tab:six-studies}
+\begin{tabularx}{\linewidth}{@{}P{22mm}P{23mm}P{31mm}Y@{}}\toprule
+研究 & 平台 & 疾病与组织 & 分析设计及样本数\\\midrule
+GSE54456 & RNA-seq & 银屑病皮肤 & \nRnaDisease{} 份皮损与 \nRnaControl{} 份健康皮肤；发布的病例对照统计量\\
+GSE14905 & 微阵列 GPL570 & 银屑病皮肤 & \nArrDisease{} 份皮损与 \nArrControl{} 份健康皮肤；独立研究复核\\
+GSE78097 & 微阵列 GPL570 & 银屑病皮肤 & 治疗前轻症 \Ext{ps_severity}{mild_n} 份、重症 \Ext{ps_severity}{severe_n} 份\\
+GSE11903 & 微阵列 GPL571 & 银屑病皮损 & 依那西普治疗第 1、2、4、12 周；分别 \Ext{ps_followup}{pair_sequence} 对\\
+GSE24742 & 微阵列 GPL570 & 类风湿关节炎滑膜 & 利妥昔单抗治疗第 \Ext{ra}{window} 周；\Ext{ra}{pairs} 对\\
+GSE16879 & 微阵列 GPL570 & 克罗恩病及溃疡性结肠炎肠黏膜 & 英夫利昔单抗治疗后 4--6 周；克罗恩病结肠 \Ext{cd_colon}{pairs} 对、回肠 \Ext{cd_ileum}{pairs} 对，溃疡性结肠炎结肠 \Ext{uc}{pairs} 对\\
+\bottomrule\end{tabularx}
+\end{table*}
+
+\subsection{查询、标识映射与来源保留}\label{sec:disease}
+用户输入疾病名称或标准 ID、候选基因，可进一步限定组织和比较编号。病例对照查询以疾病、物种、组织及比较类型筛选研究，不自行放宽组织条件。存在多个候选而未指定研究时返回候选列表；无适用比较时返回 \code{skipped}。自然语言入口保留问题原文及实际采用的组织条件。图~\ref{fig:arch} 概括病例对照、严重程度分组和治疗随访三类研究设计，以及独立的原始程序能力对照。
+
+\begin{figure*}[p]\centering
+\includegraphics[width=.92\linewidth,height=.79\textheight,keepaspectratio]{integrated-main.pdf}
+\caption{疾病表达证据验证的统一流程与真实结果。A--D：银屑病皮损相对健康皮肤的独立研究复核，沿用发布的 $\log_2\mathrm{FC}$ 与全基因集校正 P；火山图纵轴为平方根刻度。E：治疗前轻重分组均值；F：各周相对本人基线的配对均值差与配对人数；G：四个新增疾病--组织队列与原始程序 A/B 对照。E--G 均展示 IL6 探针 205207\_at，均值差沿用研究表达单位，不含额外显著性推断或跨研究幅度排名。}\label{fig:arch}
+\end{figure*}
+
+基因符号按大小写不敏感规则匹配，Ensembl ID 去除数字版本后缀后查询研究发布表。一个符号对应多个 ID 时保留歧义，不猜测映射。输入顺序和重复记录保留，统计候选基因数时按标准 ID 去重。病例对照微阵列中多测量映射不按效应或 P 值选择探针，而返回测量歧义；矩阵随访分析则保留每个单基因注释探针的独立结果，不将其自动合并为单一基因结论。
+
+来源记录包括研究编号、比较分组、统计定义、源表行号、探针和文件 SHA-256。病例对照数据目录保留样本描述与原始统计表，核查程序可从官方原始表重新定位输出值。后续可复现命令使用相对路径，原始归档中的历史机器路径作为记录保留，不作为运行依赖。接口和状态定义见附录~\ref{app:interface}。
+
+\subsection{病例对照统计与跨研究方向复核}\label{sec:improve}
+病例对照分析沿用 Expression Atlas 发布的 \fc{} 和全基因集校正 P 值，不对候选子集重新校正，不合并两项研究的效应或 P 值。多重检验口径沿用来源的 Benjamini--Hochberg 方法\cite{bh}。默认显著性阈值为 $\alpha=0.05$；方向由效应符号确定，与显著性分别报告。来源报告的 0 保留为“报告为零”，而统计量缺失与结果表无记录分别标记。
+
+记基因 $g$ 在研究 $k$ 的发布效应为 $x_{gk}$、校正 P 为 $p_{gk}$。仅在两项研究均报告非零效应时比较方向：
+\begin{equation}
+\begin{aligned} C_g&=\operatorname{sign}(x_{g1})\operatorname{sign}(x_{g2}),\\
+S_g&=\mathbf{1}(p_{g1}<\alpha\ \land\ p_{g2}<\alpha).\end{aligned}
+\end{equation}
+$C_g=1$ 表示同向，$C_g=-1$ 表示方向冲突；在 $S_g=1$ 时进一步标注为双显著。缺少任一校正 P 时不能判定双显著。复核还要求研究来源独立，并具有相同疾病、组织、物种和对照定义。同一研究的多个比较不计作独立重复。
+
+\subsection{严重程度比较与患者内治疗随访}\label{sec:trend-method}
+严重程度分析按 GSE78097 样本描述选择治疗前轻症和重症皮肤，计算各探针组内均值及重症减轻症的均值差。对于随访分析，先按患者标识、疾病和组织匹配治疗前与治疗后样本，再计算配对差值。设探针在患者 $i$、随访时点或窗口 $t$ 的发布表达值为 $y_{it}$，则
+\begin{equation}
+\overline{\Delta}_t=\frac{1}{n_t}\sum_{i\in I_t}(y_{it}-y_{i0}),
+\end{equation}
+其中 $I_t$ 为该时间点有完整配对的患者集合，$n_t=|I_t|$。缺少某次随访的患者仅不参与该时点计算。克罗恩病的结肠与回肠分别匹配和统计；4--6 周按研究记录的窗口报告，不改写为精确第 5 周。
+
+上述差值使用各研究发布矩阵的表达单位。当前输出提供描述性均值差、配对人数及可用的样本名，不包含新的差异检验、置信区间或治疗因果估计。多探针分别保留，无匹配基因标记缺失。不同研究的均值差不在同一量尺上排序，也不转换为病例对照 \fc{}。
+
+\section{实验设计}
+\subsection{预设候选查询与逐行核查}\label{sec:manual}
+三组查询各含 10 个输入，共 \nRawInputs{} 个输入、\nDistinctInputs{} 种原始写法，映射后去重得到 \nCandGenes{} 个基因。候选在独立研究复核前已固定。每组分别执行单研究和双研究查询，使用相同输入与同一 RNA-seq 数据快照。核查覆盖单研究 \nAuditBase{} 行、双研究 \nAuditCons{} 行输出，对照源表验证数值、方向、标识、组织、分组、样本数及来源，同时检查双研究中 RNA-seq 一侧与单研究返回是否一致。输入和逐行明细见附录~\ref{app:audit}。
+
+阈值敏感性分析固定“两项研究均有非零效应”的分母，分别收紧校正 P 阈值，或增加两项研究均满足的最小绝对效应要求。全基因组背景比例用于描述候选所处的数据背景，不据此进行候选富集显著性推断。
+
+\subsection{新增任务与原始程序 A/B 对照}\label{sec:original-design}
+新增任务均查询 IL17A、IL6、CACNG3、GeneX，包括银屑病轻重比较、银屑病治疗随访，以及类风湿关节炎滑膜、克罗恩病结肠与回肠、溃疡性结肠炎结肠四项随访，共六项任务。新增实现以微信交付 ZIP 为开发起点；能力对照使用小组另行保存的最初程序，两者来源不同。
+
+A 条件使用原始查询代码与原数据目录；B 条件保留原始代码，通过其已有 \code{--catalog} 接口登记新版使用的真实研究、矩阵、组织、平台和比较类型。每个条件各执行六次原入口调用，保存状态、表达证据行数及代码哈希。旧入口没有轻重或随访时间参数，因此仅提供其接受的疾病、组织和靶点参数；新版另按对应研究设计调用。银屑病任务作为阳性对照，用于区分原程序无法运行与任务支持范围不符。此实验属于程序入口实测，不是新增的一轮模型评测。
+
+\subsection{边界情况、自然语言与模型对照}\label{sec:course-model}
+边界验证覆盖 \nEdgeCases{} 种研究选择、组织不匹配、缺失与歧义及非法输入情况。四项自然语言归档调用使用 Codex GPT-5.6-Luna（medium），分别检查候选检索、指定比较、跨研究复核和无适用组织时的处理。
+
+Skill 消融使用同模型、同版本本地数据和独立会话，比较“有 Skill”与“无 Skill（附交付清单）”两组。四种题型分别重复 3、2、3、2 次，共十对。两组均获知四份交付文件及内容要求，后者自行使用终端和 Python 查询资料。按同题同次配对比较文件完整性、数值、解释、状态和资源用量。每场 token 使用最后一个累计用量检查点；总 token 为输入与输出之和，缓存输入包含在输入中。耗时为单场任务完成时长。
+
+跨模型对照另取 Claude Opus 5.5 与 Codex GPT-5.6-Luna 在适配阶段的三项配对归档，每模型每条件一次。比较条件为演示病牙龈查询、银屑病皮肤六基因双研究查询和候选研究检索。所有会话均为原有记录，本次排版与展示更新不重新调用模型。
+
+\section{结果}
+\colorlet{tablewash}{mint}
+\subsection{跨研究证据及来源一致性}\label{sec:compare}
+全部 \nAuditPass{}/\nAuditRows{} 行输出通过来源核对，双研究模式中 RNA-seq 的对应字段与单研究一致。\nCandGenes{} 个成功映射的候选中，\nComparable{} 个在两项研究中均有非零效应，其中 \nSame{} 个同向（\pSame\%）。以单研究显著的 \nBaseSig{} 个基因为分母，\nTrSame{} 个在独立研究中同向且显著；其余包括 IL6 的显著方向冲突、FLG 的反向但未双显著、KRT10 的同向但未双显著，以及两项无独立记录的基因（表~\ref{tab:transition}）。
+
+\begin{table*}[t]\centering\small
+\caption{单研究显著候选在加入独立研究后的分类。分母为 \nBaseSig{} 个基因。}\label{tab:transition}
+\input{generated/tab_transition.tex}
+\end{table*}
+
+IL17A 在两项研究中的 \fc{} 分别为 \G{IL17A}{rnafc} 和 \G{IL17A}{arrayfc}，校正 P 均小于 0.05。IL6 则分别为 \G{IL6}{rnafc} 和 \G{IL6}{arrayfc}，两项研究均显著但方向相反。CACNG3 在 RNA-seq 中缺少校正 P，微阵列报告效应为 \G{CACNG3}{arrayfc}、校正 P 为 \G{CACNG3}{arrayp}，不能据此认定方向重复。GeneX 在两项研究中均无匹配记录，不能解释为零表达。完整候选证据见附录~\ref{app:cands}。
+
+\subsection{阈值敏感性}
+以两项研究均有非零效应的 \nComparable{} 个候选为固定分母，仅将校正 P 阈值收紧到 0.001，同向双显著者为 \nCandDualStrict{} 个；在校正 P $<0.05$ 且两项研究均满足 $|\fc|\ge1$ 时为 \nCandDualFC{} 个。IL6 在表~\ref{tab:sens} 的各组阈值下均为唯一反向双显著候选。共有非零效应背景包含 \nBgComparable{} 个基因，其中 \nBgSame{} 个同向（\pBgSame\%）。这些比例是预设候选与已发布表的描述，不构成治疗靶点有效性的检验。
+
+\begin{table*}[t]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{候选与全基因组背景的阈值敏感性。方向比较的分母保持不变。}\label{tab:sens}
+\input{generated/tab_sensitivity.tex}
+\end{table*}
+
+\subsection{严重程度与治疗随访结果}\label{sec:trend-result}
+GSE78097 的轻症和重症样本数分别为 \Ext{ps_severity}{mild_n} 和 \Ext{ps_severity}{severe_n}。IL6 轻症均值为 \Ext{ps_severity}{mild_mean}，重症均值为 \Ext{ps_severity}{severe_mean}，重症减轻症为 \Ext{ps_severity}{delta}。GSE11903 中 IL6 在第 1、2、4、12 周相对本人治疗前的平均差分别为 \Ext{ps_followup}{delta_sequence}，对应配对人数为 \Ext{ps_followup}{pair_sequence}。第 4 周可用配对较其他时点少一对，分母据实调整。时间序列仅描述各时点已有配对样本，不将缺失访视填补为零。
+
+\begin{table}[htbp]\centering\small
+\caption{银屑病治疗随访中的 IL6 配对变化（GSE11903，探针 205207\_at）。平均差为随访减治疗前，使用发布矩阵表达单位。}\label{tab:ps-followup}
+\input{generated/tab_ps_followup.tex}
+\end{table}
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\linewidth]{treatment-followup.pdf}
+\caption{治疗随访中的 IL6 平均配对差。左侧为银屑病四次随访（配对人数见表~\ref{tab:ps-followup}），右侧各队列分别呈现其观察窗口的均值差及人数。各面板使用独立量尺，不能按幅度作跨研究疗效比较；图中不包含显著性检验或置信区间。}\label{fig:followup}
+\end{figure*}
+
+三种新增疾病的四个组织队列均获得配对结果（表~\ref{tab:followup}）。IL6 在类风湿关节炎滑膜、克罗恩病回肠和溃疡性结肠炎结肠的均值差为负，在克罗恩病结肠为正。该方向描述限定于相应治疗、组织和队列，不外推为疾病的统一表达方向。
+
+\begin{table*}[t]\centering\small
+\caption{新增疾病队列中 IL6 的治疗前后描述性变化（探针 205207\_at）。}\label{tab:followup}
+\input{generated/tab_extension_followup.tex}
+\end{table*}
+
+所有矩阵查询均逐探针保留 IL17A 的两项测量，GeneX 无匹配记录。不同探针的方向可能不一致，未选择其中一个作为整个基因的单一结论。随包 JSON 保留精确数值和可用的配对样本名，正文显示值保留三位小数。
+
+\subsection{原始程序支持范围的实测}\label{sec:original-result}
+对四项新增疾病与部位任务，A 和 B 条件均返回 \code{skipped}，表达证据为 0 行。A 的原目录只有银屑病比较，未匹配新疾病；B 虽登记了同一新研究，但原始筛选逻辑仅接受人类 bulk RNA-seq 病例对照，新研究的微阵列平台不符合条件，程序在读取表达数值前停止。GSE16879 含正常黏膜，即使登记病例对照，仍不能通过平台条件；GSE24742 的本次队列为治疗前后滑膜，没有健康组。
+
+\begin{table*}[t]\centering\small\setlength{\tabcolsep}{3pt}
+\caption{原始程序 A/B 与新版的六项任务对照。A 使用原目录；B 登记同一新研究。行数为原入口返回的表达证据行数。}\label{tab:original}
+\input{generated/tab_original_baseline.tex}
+\end{table*}
+
+银屑病阳性对照中，A 两次均返回四行记录、状态 \code{partial}，IL6 的原病例对照 \fc{} 为 \Ext{ps_severity}{original_il6}。旧入口接收的疾病、组织和基因参数相同，无法区分轻重比较与随访要求，因此两次返回相同类型的原有结果。B 的两项微阵列研究均被筛除；新版分别完成轻重分组与按周配对分析。这些结果证明任务支持范围得到扩展，但不构成不同统计量之间的准确率比较。“0 行”表示无返回证据，不能解释为基因表达为零。
+
+\subsection{自然语言、Skill 消融与跨模型结果}\label{sec:luna-paired}\label{sec:models}
+四项自然语言查询均按指定任务调用主 Skill：列出两项候选研究、查询指定微阵列比较、解释跨研究方向和缺失状态，以及在无牙龈数据时说明覆盖限制。九个边界用例保留了不同的运行状态和缺失语义，详见附录~\ref{app:edge}。
+
+Skill 消融的两组各十场均交齐四份文件。在候选研究检索中，有 Skill 组两次均列全两项研究，无 Skill（附交付清单）组有一次漏列微阵列研究。后一组另有一场在文字说明无适用组织后将结构化状态写为 \code{success}，以及一份报告将研究内显著性解释为研究间差异显著；已有统计量并未检验两研究效应之差。详细核查结果见附录~\ref{app:ablation}。
+
+\input{generated/luna_course_usage.tex}
+
+三项跨模型配对中，两模型对研究选择、IL17A 重复支持、IL6 方向冲突和 GeneX 无记录的解释一致。双研究任务的两份逐基因证据表各有 12 行，两份分类表各有六行，同名文件分别逐字节一致。每种条件仅有一次归档调用，不能将其概括为模型总体性能相同。
+
+\section{讨论}
+\subsection{表达复核与能力扩展的意义}
+独立研究复核使单项显著结果进一步分为重复支持、方向冲突和证据不足。IL6 的例子表明，仅引用 GSE54456 的上调会遗漏 GSE14905 的下调。两项研究同时改变了队列与平台，当前资料不能确定冲突来自人群、样本组成、技术测量或其他因素。分别保留每项研究的效应和来源，比将其平均为单一方向更符合现有证据。
+
+原始程序 A/B 对照进一步区分数据目录覆盖与查询能力。B 将相同新研究登记给原程序，仍因原有平台和比较设计约束停止；新增实现则显式读取样本表、按患者和组织配对。因此，此对照支持的是任务范围扩大。银屑病阳性对照也显示，原始程序的原有病例对照功能仍有效，不能将不支持新问题等同于程序整体失效。
+
+\subsection{局限性}
+第一，跨研究结论仅覆盖两项特定银屑病比较和预设候选集合，候选支持比例不应外推至全部基因。第二，矩阵随访结果为描述性均值差，未建模治疗分组、临床应答或其他混杂因素，也未估计统计不确定性，不能据此宣称疗效或因果作用。第三，多探针差异和来源四舍五入限制基因层面的统一解释，缺失值需要保持独立状态。
+
+第四，归档的 Skill 消融仅覆盖一个模型、四种题型和十对会话。总 token 差额主要来自缓存输入，未缓存输入并未同步减少，因而总 token 不能直接换算为实际费用。跨模型示例没有重复调用，且两者使用同一查询脚本，其一致性主要说明本次证据调用与解释一致。最后，完整重跑原始程序 A/B 需要提供独立保存的最初源码目录；随包归档可用于核查结果，但不能替代缺失的外部源码。
+
+\section{结论}
+本项目以课程第四组要求为基准，完成真实疾病—对照数据接入、动态靶点查询、统一交付、逐行核查及边界测试；跨研究方向复核构成课程要求的主要改进，严重程度与治疗随访构成矩阵分析的选做拓展。
+
+本研究实现了可追溯的疾病表达证据查询与跨研究方向复核，并将分析扩展到严重程度分组和患者内治疗随访。预设查询的全部 \nAuditRows{} 行结果与来源一致，\nBaseSig{} 个单研究显著候选中 \nTrSame{} 个获得独立研究同向显著支持。六项新增任务的原始程序 A/B 对照明确了旧入口与新分析设计的支持边界。研究结果以来源、统计定义和缺失信息共同约束解释，可用于候选靶点的表达关联核查，而非替代治疗有效性或因果机制验证。
+
+\begin{thebibliography}{99}\small
+\bibitem{atlas} Moreno P, Fexova S, George N, et al. Expression Atlas update: gene and protein expression in multiple species[J]. Nucleic Acids Research, 2022, 50(D1): D129--D140.
+\bibitem{geo} Barrett T, Wilhite SE, Ledoux P, et al. NCBI GEO: archive for functional genomics data sets---update[J]. Nucleic Acids Research, 2013, 41(D1): D991--D995.
+\bibitem{li2014} Li B, Tsoi LC, Swindell WR, et al. Transcriptome analysis of psoriasis in a large case--control sample: RNA-seq provides insights into disease mechanisms[J]. Journal of Investigative Dermatology, 2014, 134(7): 1828--1838. PMID: 24441097.
+\bibitem{yao2008} Yao Y, Richman L, Morehouse C, et al. Type I interferon: potential therapeutic target for psoriasis?[J]. PLoS One, 2008, 3(7): e2737. PMID: 18648529.
+\bibitem{gse78097} NCBI Gene Expression Omnibus. GSE78097: 银屑病严重程度比较的 Series Matrix 与样本记录[DS/OL]. \url{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78097}. 本文使用随包核验快照。
+\bibitem{gse11903} NCBI Gene Expression Omnibus. GSE11903: 银屑病依那西普治疗随访的 Series Matrix 与样本记录[DS/OL]. \url{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11903}. 本文使用随包核验快照。
+\bibitem{gse24742} NCBI Gene Expression Omnibus. GSE24742: 类风湿关节炎利妥昔单抗治疗前后滑膜表达记录[DS/OL]. \url{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24742}. 本文使用随包核验快照。
+\bibitem{gse16879} NCBI Gene Expression Omnibus. GSE16879: 炎症性肠病英夫利昔单抗治疗前后黏膜表达记录[DS/OL]. \url{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16879}. 本文使用随包核验快照。
+\bibitem{bh} Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing[J]. Journal of the Royal Statistical Society: Series B, 1995, 57(1): 289--300.
+\end{thebibliography}
+\clearpage
+\onecolumn
+\appendix
+\ctexset{section/name={附录,}}
+\colorlet{tablewash}{sky}
+\section{接口、状态与课程要求}\label{app:interface}\label{sec:skillmd}\label{sec:cache}
+主 Skill 接收研究查询并返回结构化证据；两个辅助 Skill 分别负责绘图与报告组织。现有病例对照命令保持兼容，新增 \code{trend} 入口按研究设计进行描述性分析。下表是病例对照查询的接口，随访 JSON 另保留研究、探针、均值差、配对人数及缺失基因。
+\input{sections/interface_fields.tex}
+\input{sections/status_semantics.tex}
+\input{sections/course_requirements.tex}
+
+\section{输入与逐行来源核查}\label{app:audit}
+三组输入见表~\ref{tab:panels}。下列单研究表以及独立微阵列表共同展示源行核查；完整 \nAuditRows{} 行记录见 \path{outputs/evaluation/audit.tsv}。这里“单研究”指 GSE54456 查询模式，与原始程序 A/B 对照不同。
+\begin{table}[H]\centering\small\caption{预设三组查询输入。}\label{tab:panels}\input{generated/tab_panels_input.tex}\end{table}
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{3pt}\caption{炎症与免疫组单研究输出。}\label{tab:audit1}\input{generated/tab_audit_01_inflammation.tex}\end{table}
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{3pt}\caption{皮肤屏障组单研究输出。}\label{tab:audit2}\input{generated/tab_audit_02_skin_barrier.tex}\end{table}
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{3pt}\caption{映射与缺失组单研究输出。}\label{tab:audit3}\input{generated/tab_audit_03_mapping_and_missing.tex}\end{table}
+{\small\setlength{\tabcolsep}{2pt}\input{generated/tab_audit_array.tex}}
+
+\section{候选基因与来源表概况}\label{app:cands}
+{\scriptsize\let\footnotesize\scriptsize\setlength{\tabcolsep}{2pt}\input{generated/tab_candidates.tex}}
+\begin{table}[H]\centering\small\caption{两项病例对照研究的元数据与快照信息。}\label{tab:studies}\input{generated/tab_studies.tex}\end{table}
+\begin{table}[H]\centering\small\caption{病例对照来源统计表概况。}\label{tab:stats}\input{generated/tab_study_stats.tex}\end{table}
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{3pt}\caption{三组查询的配对指标。组间基因有重叠，不可直接相加。}\label{tab:panelmetrics}\resizebox{\linewidth}{!}{\input{generated/tab_panel_metrics.tex}}\end{table}
+
+\section{边界用例与自然语言归档}\label{app:edge}
+以下结果属于原有病例对照功能的归档验证，其数据覆盖说明不代表新增随访模块的完整范围。
+{\small\input{generated/tab_edge_cases.tex}}
+\begin{table}[H]\centering\small\caption{四项 Codex 自然语言归档调用。}\label{tab:luna}\input{generated/tab_agent_runs.tex}\end{table}
+
+\section{Skill 消融逐项核查}\label{app:ablation}
+两组均使用 GPT-5.6-Luna（medium），各十场。A 题复核两项皮肤研究的四个基因；B 题查找适用牙龈数据；C 题查询指定微阵列中的 IL6；D 题列出候选研究。两组均获得交付清单，表中分母为各项要求适用的场数。
+\input{generated/luna_course_results.tex}
+\input{generated/luna_course_status.tex}
+
+\section{回答摘录与证据定位}\label{app:answers}
+下列文字为两项自然语言归档答复，保留其原有措辞；本文的讨论与结论不将归档回答中的表达关联扩展为因果判断。完整问题、实参及输出位于 \path{outputs/tissue-grounding/}。
+\subsection*{跨研究复核}
+\textbf{用户提问：}帮我查 IL17A、IL6、CACNG3、GeneX 在银屑病的表达变化，用两个独立研究复核。请说出哪些结果可以确定，哪些缺东西。
+\par\begingroup\small\input{generated/answer_A.tex}\endgroup
+\subsection*{指定牙龈组织}
+\textbf{用户提问：}这次我只看银屑病患者的牙龈组织，请查 IL6。
+\par\begingroup\small\input{generated/answer_B.tex}\endgroup
+
+\section{离线复现与归档说明}\label{app:repro}
+项目根目录的相对路径为复现基准。复现过程在项目工作目录中使用隔离副本，完成后仅发布派生结果；本轮验证摘要与日志写入 \path{outputs/verification/latest/}，历史归档保留。查询使用 Python 标准库，图件生成依赖 matplotlib；PDF 编译依赖 XeLaTeX、ctex 及本机可用字体。已具备环境时执行：
+\begin{verbatim}
+python -X utf8 reproduce.py
+python -X utf8 reproduce.py --report
+\end{verbatim}
+原始程序 A/B 的完整重跑另需最初源码目录，应指定新的输出位置，避免覆盖归档。新版随访使用随包矩阵；模型展示使用已有会话，不将离线重建写成重新执行的模型评测。历史运行记录中的机器路径作为原始证据保留，正式说明与展示采用项目相对路径。
+\begin{table}[H]\centering\small\caption{一次归档离线运行的步骤耗时。日期为 \reproDate{}（UTC），Python 为 \reproPython{}，不作为本次版面更新的运行计时。}\label{tab:step-timings}\input{generated/tab_reproduction.tex}\end{table}
+主 Skill 的完整使用说明在 \path{.agents/skills/omics-validation/SKILL.md}；新增随访与原程序证据在 \path{outputs/original_baseline/}。论文与网页通过同一证据汇总模块读取这些记录，显示数值按统一精度格式化，原始值保留在结构化文件中。
+\end{document}

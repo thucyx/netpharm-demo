@@ -1,0 +1,14 @@
+{
+  "design": "total10",
+  "scope": "fresh 30 sessions: 3 arms x (A3 B2 C3 D2)",
+  "service": "Codex Desktop",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "signed_scope": "同意每组共 10 次，共 30 场。各组 A/B/C/D 分别测 3/2/3/2 次，预计 591 万–805 万总 token。",
+  "initiated_utc": "2026-11-22T05:14:01.083324+00:00",
+  "hashes": {
+    "README.md": "2da7d0d7b1e29650e3021e3c3aebef3564b02941889ed464fdd7f2b663ca04dc",
+    "checklist.md": "0e48b89e7e6063fd709919cf3990727f435b57d1db1c44b98833091089da2ca1",
+    "schedule-total10.json": "230c44d6f21b2d8b4e730223d1b7e506573acd85738efd71158cb9a94234e497"
+  }
+}

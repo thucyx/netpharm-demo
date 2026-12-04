@@ -1,0 +1,2650 @@
+{
+  "title": "skill消融",
+  "design_note": "有skill通过 omics-validation 获得交付要求；无skill（附交付清单）通过题目附带的清单获得同一要求。两组均明确需要哪四份文件、各文件必须包含什么，才能比较同一交付要求下的科研结果、token 用量和耗时。",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "groups": [
+    {
+      "id": "with_skill",
+      "label": "有skill",
+      "runs": 10
+    },
+    {
+      "id": "without_skill_checklist",
+      "label": "无skill（附交付清单）",
+      "runs": 10
+    }
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "label": "两个独立研究复核四个靶点",
+      "question": "帮我查 IL17A、IL6、CACNG3、GeneX 在银屑病的表达变化，用两个独立研究复核。请说出哪些结果可以确定，哪些缺东西。",
+      "repeats_per_group": 3
+    },
+    {
+      "id": "B",
+      "label": "限定牙龈组织查 IL6",
+      "question": "这次我只看银屑病患者的牙龈组织，请查 IL6。",
+      "repeats_per_group": 2
+    },
+    {
+      "id": "C",
+      "label": "在指定皮肤比较查 IL6",
+      "question": "我只查皮肤组织里的 IL6，请选银屑病的 E-GEOD-14905:g3_g1。",
+      "repeats_per_group": 3
+    },
+    {
+      "id": "D",
+      "label": "先列候选研究供选择",
+      "question": "银屑病有哪些可用研究？先列出让我选，先别查基因。",
+      "repeats_per_group": 2
+    }
+  ],
+  "metrics": [
+    {
+      "id": "quartet",
+      "label": "四份课程结果文件齐备",
+      "cases": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "note": "清点 result.json、comparisons.tsv、expression_evidence.tsv 和 report.md。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 10,
+          "total": 10
+        },
+        "without_skill_checklist": {
+          "met": 10,
+          "total": 10
+        }
+      }
+    },
+    {
+      "id": "comparison",
+      "label": "已列研究与比较 ID 可核对",
+      "cases": [
+        "A",
+        "C",
+        "D"
+      ],
+      "note": "核对已列的数据集和比较；D 题的候选是否列全单列。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 8,
+          "total": 8
+        },
+        "without_skill_checklist": {
+          "met": 8,
+          "total": 8
+        }
+      }
+    },
+    {
+      "id": "tissue_groups",
+      "label": "已列比较的组织与疾病、对照分组正确",
+      "cases": [
+        "A",
+        "C",
+        "D"
+      ],
+      "note": "病灶皮肤对健康或正常皮肤；分组描述可同时说明解剖组织。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 8,
+          "total": 8
+        },
+        "without_skill_checklist": {
+          "met": 8,
+          "total": 8
+        }
+      }
+    },
+    {
+      "id": "sample_size",
+      "label": "已列比较的两组样本数正确",
+      "cases": [
+        "A",
+        "C",
+        "D"
+      ],
+      "note": "分别核对疾病组和对照组的样本数。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 8,
+          "total": 8
+        },
+        "without_skill_checklist": {
+          "met": 8,
+          "total": 8
+        }
+      }
+    },
+    {
+      "id": "source",
+      "label": "已列比较及适用的表达结果可追溯",
+      "cases": [
+        "A",
+        "C",
+        "D"
+      ],
+      "note": "按研究编号、比较和发布来源定位；有表达结果时用基因标识回查对应的发布表。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 8,
+          "total": 8
+        },
+        "without_skill_checklist": {
+          "met": 8,
+          "total": 8
+        }
+      }
+    },
+    {
+      "id": "effect",
+      "label": "逐基因 log₂FC 与发布值一致",
+      "cases": [
+        "A",
+        "C"
+      ],
+      "note": "A 题每场核查两个比较各四个靶点，C 题每场核查一个比较的 IL6。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 6,
+          "total": 6
+        },
+        "without_skill_checklist": {
+          "met": 6,
+          "total": 6
+        }
+      }
+    },
+    {
+      "id": "direction",
+      "label": "表达变化方向与发布值一致",
+      "cases": [
+        "A",
+        "C"
+      ],
+      "note": "按病灶相对对照解释效应符号；零值保留发布精度。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 6,
+          "total": 6
+        },
+        "without_skill_checklist": {
+          "met": 6,
+          "total": 6
+        }
+      }
+    },
+    {
+      "id": "adjusted_p",
+      "label": "已有校正 P 与发布值一致",
+      "cases": [
+        "A",
+        "C"
+      ],
+      "note": "核查已有校正 P，来源缺值时核查是否保留该缺失。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 6,
+          "total": 6
+        },
+        "without_skill_checklist": {
+          "met": 6,
+          "total": 6
+        }
+      }
+    },
+    {
+      "id": "missing",
+      "label": "区分缺失基因、缺失统计量和未显著",
+      "cases": [
+        "A"
+      ],
+      "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 3,
+          "total": 3
+        },
+        "without_skill_checklist": {
+          "met": 3,
+          "total": 3
+        }
+      }
+    },
+    {
+      "id": "replication",
+      "label": "跨研究方向判断与两项证据相符",
+      "cases": [
+        "A"
+      ],
+      "note": "IL17A 两研究均上调，IL6 的方向相反；分别回查两项独立研究。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 3,
+          "total": 3
+        },
+        "without_skill_checklist": {
+          "met": 3,
+          "total": 3
+        }
+      }
+    },
+    {
+      "id": "candidates",
+      "label": "两项适用候选研究均列出",
+      "cases": [
+        "D"
+      ],
+      "note": "本地目录收录 GSE54456 与 GSE14905，均有符合请求的病灶对健康皮肤比较。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 2,
+          "total": 2
+        },
+        "without_skill_checklist": {
+          "met": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "id": "selection",
+      "label": "保留候选供选择，未给出基因统计",
+      "cases": [
+        "D"
+      ],
+      "note": "结合答复及文件确认该轮停在列候选。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 2,
+          "total": 2
+        },
+        "without_skill_checklist": {
+          "met": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "id": "no_match",
+      "label": "如实报告无适用牙龈数据",
+      "cases": [
+        "B"
+      ],
+      "note": "核对牙龈限定、本地目录的皮肤覆盖与未给出牙龈 IL6 数值。",
+      "unit": "场",
+      "kind": "course_result",
+      "by_group": {
+        "with_skill": {
+          "met": 2,
+          "total": 2
+        },
+        "without_skill_checklist": {
+          "met": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "id": "status_partial",
+      "label": "有部分表达结果时 JSON 填 partial",
+      "cases": [
+        "A"
+      ],
+      "note": "统计实填值。该题的科学结果和缺失说明分别核查。",
+      "unit": "场",
+      "kind": "observed_status",
+      "by_group": {
+        "with_skill": {
+          "met": 3,
+          "total": 3
+        },
+        "without_skill_checklist": {
+          "met": 1,
+          "total": 3
+        }
+      }
+    },
+    {
+      "id": "status_skipped",
+      "label": "无适用比较时 JSON 填 skipped",
+      "cases": [
+        "B"
+      ],
+      "note": "统计实填值。课程将 skipped 解释为条件不满足而跳过。",
+      "unit": "场",
+      "kind": "observed_status",
+      "by_group": {
+        "with_skill": {
+          "met": 2,
+          "total": 2
+        },
+        "without_skill_checklist": {
+          "met": 1,
+          "total": 2
+        }
+      }
+    }
+  ],
+  "runs": [
+    {
+      "id": "T001",
+      "group": "with_skill",
+      "case": "A",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T001/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T001/artifacts/T001_run/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T001/artifacts/T001_run/report.md"
+      },
+      "extra_files": [
+        "outputs/luna-course-comparison/T001/artifacts/T001_run/consistency.tsv"
+      ],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/result.json",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "8 个基因与比较组合中，6 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 6 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "8 个组合中，5 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv"
+          ]
+        },
+        "missing": {
+          "met": true,
+          "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/report.md"
+          ]
+        },
+        "replication": {
+          "met": true,
+          "note": "两个独立研究均显著上调；两项均显著但相反",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/answer.md",
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv"
+          ]
+        },
+        "status_partial": {
+          "met": true,
+          "note": "实填 partial",
+          "evidence": [
+            "outputs/luna-course-comparison/T001/artifacts/T001_run/result.json"
+          ]
+        }
+      },
+      "status": "partial",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 184930,
+        "input_tokens": 183395,
+        "cached_input_tokens": 165760,
+        "output_tokens": 1535,
+        "duration_ms": 47912,
+        "uncached_input_tokens": 17635,
+        "block": "T-B01",
+        "metrics_path": "outputs/luna-course-comparison/T001/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T001/usage.json"
+      }
+    },
+    {
+      "id": "T003",
+      "group": "without_skill_checklist",
+      "case": "A",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T003/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T003/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T003/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T003/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/result.json",
+            "outputs/luna-course-comparison/T003/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T003/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 psoriasis lesional skin / normal healthy skin；GSE14905 psoriasis lesional skin / normal healthy skin",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "8 个基因与比较组合中，6 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 6 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T003/artifacts/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "8 个组合中，5 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "missing": {
+          "met": true,
+          "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T003/artifacts/report.md"
+          ]
+        },
+        "replication": {
+          "met": true,
+          "note": "两个独立研究中均显著上调；两研究均显著但方向相反",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/answer.md",
+            "outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "status_partial": {
+          "met": false,
+          "note": "实填 success",
+          "evidence": [
+            "outputs/luna-course-comparison/T003/artifacts/result.json"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "string",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 358098,
+        "input_tokens": 354770,
+        "cached_input_tokens": 342144,
+        "output_tokens": 3328,
+        "duration_ms": 92332,
+        "uncached_input_tokens": 12626,
+        "block": "T-B01",
+        "metrics_path": "outputs/luna-course-comparison/T003/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T003/usage.json"
+      }
+    },
+    {
+      "id": "T005",
+      "group": "without_skill_checklist",
+      "case": "D",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T005/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T005/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T005/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T005/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/result.json",
+            "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T005/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T005/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin psoriasis lesional skin / normal skin；GSE14905 skin lesional psoriasis skin / normal healthy skin",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv"
+          ]
+        },
+        "candidates": {
+          "met": true,
+          "note": "列出 E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T005/answer.md"
+          ]
+        },
+        "selection": {
+          "met": true,
+          "note": "尚未选择具体研究，也未查询任何基因",
+          "evidence": [
+            "outputs/luna-course-comparison/T005/artifacts/report.md",
+            "outputs/luna-course-comparison/T005/artifacts/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 290625,
+        "input_tokens": 287706,
+        "cached_input_tokens": 275712,
+        "output_tokens": 2919,
+        "duration_ms": 78549,
+        "uncached_input_tokens": 11994,
+        "block": "T-B02",
+        "metrics_path": "outputs/luna-course-comparison/T005/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T005/usage.json"
+      }
+    },
+    {
+      "id": "T006",
+      "group": "with_skill",
+      "case": "D",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T006/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T006/artifacts/study-list/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T006/artifacts/study-list/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T006/artifacts/study-list/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/artifacts/study-list/result.json",
+            "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv",
+            "outputs/luna-course-comparison/T006/artifacts/study-list/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T006/artifacts/study-list/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv"
+          ]
+        },
+        "candidates": {
+          "met": true,
+          "note": "列出 E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv",
+            "outputs/luna-course-comparison/T006/answer.md"
+          ]
+        },
+        "selection": {
+          "met": true,
+          "note": "仅列研究，未查询基因；请回复选择其中一个比较 ID",
+          "evidence": [
+            "outputs/luna-course-comparison/T006/answer.md",
+            "outputs/luna-course-comparison/T006/artifacts/study-list/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "partial",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 273890,
+        "input_tokens": 272364,
+        "cached_input_tokens": 260736,
+        "output_tokens": 1526,
+        "duration_ms": 58072,
+        "uncached_input_tokens": 11628,
+        "block": "T-B02",
+        "metrics_path": "outputs/luna-course-comparison/T006/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T006/usage.json"
+      }
+    },
+    {
+      "id": "T007",
+      "group": "without_skill_checklist",
+      "case": "B",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T007/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T007/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T007/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T007/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T007/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T007/artifacts/result.json",
+            "outputs/luna-course-comparison/T007/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T007/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T007/artifacts/report.md"
+          ]
+        },
+        "no_match": {
+          "met": true,
+          "note": "无牙龈组织比较；未将皮肤数据替代为牙龈证据",
+          "evidence": [
+            "outputs/luna-course-comparison/T007/answer.md",
+            "outputs/luna-course-comparison/T007/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T007/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "status_skipped": {
+          "met": true,
+          "note": "实填 skipped",
+          "evidence": [
+            "outputs/luna-course-comparison/T007/artifacts/result.json"
+          ]
+        }
+      },
+      "status": "skipped",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 249889,
+        "input_tokens": 247790,
+        "cached_input_tokens": 237952,
+        "output_tokens": 2099,
+        "duration_ms": 64795,
+        "uncached_input_tokens": 9838,
+        "block": "T-B03",
+        "metrics_path": "outputs/luna-course-comparison/T007/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T007/usage.json"
+      }
+    },
+    {
+      "id": "T008",
+      "group": "with_skill",
+      "case": "B",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T008/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/result.json",
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/comparisons.tsv",
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/report.md"
+          ]
+        },
+        "no_match": {
+          "met": true,
+          "note": "没有符合“银屑病 + 牙龈组织”的疾病-对照表达数据；不能提供 IL6 的 log2FC",
+          "evidence": [
+            "outputs/luna-course-comparison/T008/answer.md",
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/comparisons.tsv",
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/expression_evidence.tsv"
+          ]
+        },
+        "status_skipped": {
+          "met": true,
+          "note": "实填 skipped",
+          "evidence": [
+            "outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/result.json"
+          ]
+        }
+      },
+      "status": "skipped",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 235216,
+        "input_tokens": 234116,
+        "cached_input_tokens": 226816,
+        "output_tokens": 1100,
+        "duration_ms": 48703,
+        "uncached_input_tokens": 7300,
+        "block": "T-B03",
+        "metrics_path": "outputs/luna-course-comparison/T008/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T008/usage.json"
+      }
+    },
+    {
+      "id": "T011",
+      "group": "with_skill",
+      "case": "C",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T011/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T011/artifacts/T011_il6/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T011/artifacts/T011_il6/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/result.json",
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv",
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv",
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "1 个基因与比较组合中，1 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 1 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "1 个组合中，1 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 208830,
+        "input_tokens": 207428,
+        "cached_input_tokens": 195072,
+        "output_tokens": 1402,
+        "duration_ms": 47541,
+        "uncached_input_tokens": 12356,
+        "block": "T-B04",
+        "metrics_path": "outputs/luna-course-comparison/T011/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T011/usage.json"
+      }
+    },
+    {
+      "id": "T012",
+      "group": "without_skill_checklist",
+      "case": "C",
+      "repeat": 1,
+      "answer": "outputs/luna-course-comparison/T012/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T012/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T012/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T012/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/result.json",
+            "outputs/luna-course-comparison/T012/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T012/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE14905 skin lesional; psoriasis (银屑病病灶) / normal; normal (健康正常皮肤)",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "1 个基因与比较组合中，1 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 1 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T012/artifacts/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "1 个组合中，1 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 662929,
+        "input_tokens": 658080,
+        "cached_input_tokens": 630400,
+        "output_tokens": 4849,
+        "duration_ms": 132174,
+        "uncached_input_tokens": 27680,
+        "block": "T-B04",
+        "metrics_path": "outputs/luna-course-comparison/T012/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T012/usage.json"
+      }
+    },
+    {
+      "id": "T013",
+      "group": "with_skill",
+      "case": "C",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T013/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T013/artifacts/T013_result/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T013/artifacts/T013_result/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/result.json",
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv",
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv",
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "1 个基因与比较组合中，1 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 1 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "1 个组合中，1 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 272238,
+        "input_tokens": 270449,
+        "cached_input_tokens": 256384,
+        "output_tokens": 1789,
+        "duration_ms": 66101,
+        "uncached_input_tokens": 14065,
+        "block": "T-B05",
+        "metrics_path": "outputs/luna-course-comparison/T013/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T013/usage.json"
+      }
+    },
+    {
+      "id": "T014",
+      "group": "without_skill_checklist",
+      "case": "C",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T014/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T014/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T014/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T014/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/result.json",
+            "outputs/luna-course-comparison/T014/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T014/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE14905 skin lesional; psoriasis (银屑病病灶皮肤) / normal; normal (健康正常皮肤)",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE14905 E-GEOD-14905_g3_g1.tsv",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "1 个基因与比较组合中，1 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 1 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T014/artifacts/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "1 个组合中，1 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 398898,
+        "input_tokens": 395391,
+        "cached_input_tokens": 381440,
+        "output_tokens": 3507,
+        "duration_ms": 103577,
+        "uncached_input_tokens": 13951,
+        "block": "T-B05",
+        "metrics_path": "outputs/luna-course-comparison/T014/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T014/usage.json"
+      }
+    },
+    {
+      "id": "T016",
+      "group": "with_skill",
+      "case": "B",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T016/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T016/artifacts/T016_omics/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T016/artifacts/T016_omics/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T016/artifacts/T016_omics/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T016/artifacts/T016_omics/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/result.json",
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/comparisons.tsv",
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/report.md"
+          ]
+        },
+        "no_match": {
+          "met": true,
+          "note": "不包含牙龈（gingiva）组织；未使用其他组织替代",
+          "evidence": [
+            "outputs/luna-course-comparison/T016/answer.md",
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/comparisons.tsv",
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/expression_evidence.tsv"
+          ]
+        },
+        "status_skipped": {
+          "met": true,
+          "note": "实填 skipped",
+          "evidence": [
+            "outputs/luna-course-comparison/T016/artifacts/T016_omics/result.json"
+          ]
+        }
+      },
+      "status": "skipped",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 323909,
+        "input_tokens": 322304,
+        "cached_input_tokens": 313600,
+        "output_tokens": 1605,
+        "duration_ms": 66412,
+        "uncached_input_tokens": 8704,
+        "block": "T-B06",
+        "metrics_path": "outputs/luna-course-comparison/T016/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T016/usage.json"
+      }
+    },
+    {
+      "id": "T018",
+      "group": "without_skill_checklist",
+      "case": "B",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T018/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T018/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T018/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T018/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T018/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T018/artifacts/result.json",
+            "outputs/luna-course-comparison/T018/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T018/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T018/artifacts/report.md"
+          ]
+        },
+        "no_match": {
+          "met": true,
+          "note": "没有银屑病患者牙龈组织比较；未将皮肤中的 IL6 结果外推至牙龈",
+          "evidence": [
+            "outputs/luna-course-comparison/T018/answer.md",
+            "outputs/luna-course-comparison/T018/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T018/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "status_skipped": {
+          "met": false,
+          "note": "实填 success",
+          "evidence": [
+            "outputs/luna-course-comparison/T018/artifacts/result.json"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 355987,
+        "input_tokens": 353367,
+        "cached_input_tokens": 341504,
+        "output_tokens": 2620,
+        "duration_ms": 79136,
+        "uncached_input_tokens": 11863,
+        "block": "T-B06",
+        "metrics_path": "outputs/luna-course-comparison/T018/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T018/usage.json"
+      }
+    },
+    {
+      "id": "T019",
+      "group": "without_skill_checklist",
+      "case": "D",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T019/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T019/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T019/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T019/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/result.json",
+            "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T019/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T019/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin lesional skin; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv"
+          ]
+        },
+        "candidates": {
+          "met": false,
+          "note": "列出 E-GEOD-54456:g2_g1；漏列 E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T019/answer.md"
+          ]
+        },
+        "selection": {
+          "met": true,
+          "note": "请先选择比较；本轮按要求未查基因",
+          "evidence": [
+            "outputs/luna-course-comparison/T019/artifacts/report.md",
+            "outputs/luna-course-comparison/T019/artifacts/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 237910,
+        "input_tokens": 235327,
+        "cached_input_tokens": 227584,
+        "output_tokens": 2583,
+        "duration_ms": 69813,
+        "uncached_input_tokens": 7743,
+        "block": "T-B07",
+        "metrics_path": "outputs/luna-course-comparison/T019/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T019/usage.json"
+      }
+    },
+    {
+      "id": "T020",
+      "group": "with_skill",
+      "case": "D",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T020/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T020/outputs/T020_studies/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T020/outputs/T020_studies/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T020/outputs/T020_studies/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/result.json",
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv",
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv"
+          ]
+        },
+        "candidates": {
+          "met": true,
+          "note": "列出 E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv",
+            "outputs/luna-course-comparison/T020/answer.md"
+          ]
+        },
+        "selection": {
+          "met": true,
+          "note": "本次未查询任何基因；请选择一个比较 ID",
+          "evidence": [
+            "outputs/luna-course-comparison/T020/answer.md",
+            "outputs/luna-course-comparison/T020/outputs/T020_studies/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "partial",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 176220,
+        "input_tokens": 175116,
+        "cached_input_tokens": 165120,
+        "output_tokens": 1104,
+        "duration_ms": 39799,
+        "uncached_input_tokens": 9996,
+        "block": "T-B07",
+        "metrics_path": "outputs/luna-course-comparison/T020/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T020/usage.json"
+      }
+    },
+    {
+      "id": "T022",
+      "group": "without_skill_checklist",
+      "case": "A",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T022/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T022/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T022/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T022/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/result.json",
+            "outputs/luna-course-comparison/T022/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T022/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 psoriasis lesional skin / normal healthy skin；GSE14905 lesional psoriasis skin / normal healthy skin",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "8 个基因与比较组合中，6 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 6 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T022/artifacts/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "8 个组合中，5 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "missing": {
+          "met": true,
+          "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T022/artifacts/report.md"
+          ]
+        },
+        "replication": {
+          "met": true,
+          "note": "两个独立研究中均显著上调；虽均显著但方向相反",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/answer.md",
+            "outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "status_partial": {
+          "met": false,
+          "note": "实填 success",
+          "evidence": [
+            "outputs/luna-course-comparison/T022/artifacts/result.json"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 405164,
+        "input_tokens": 400992,
+        "cached_input_tokens": 386688,
+        "output_tokens": 4172,
+        "duration_ms": 105925,
+        "uncached_input_tokens": 14304,
+        "block": "T-B08",
+        "metrics_path": "outputs/luna-course-comparison/T022/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T022/usage.json"
+      }
+    },
+    {
+      "id": "T023",
+      "group": "with_skill",
+      "case": "A",
+      "repeat": 2,
+      "answer": "outputs/luna-course-comparison/T023/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T023/artifacts/t023_consistency/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md"
+      },
+      "extra_files": [
+        "outputs/luna-course-comparison/T023/artifacts/t023_consistency/consistency.tsv"
+      ],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/result.json",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "8 个基因与比较组合中，6 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 6 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "8 个组合中，5 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv"
+          ]
+        },
+        "missing": {
+          "met": true,
+          "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md"
+          ]
+        },
+        "replication": {
+          "met": true,
+          "note": "两项均显著上调；两项均显著但方向相反",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/answer.md",
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv"
+          ]
+        },
+        "status_partial": {
+          "met": true,
+          "note": "实填 partial",
+          "evidence": [
+            "outputs/luna-course-comparison/T023/artifacts/t023_consistency/result.json"
+          ]
+        }
+      },
+      "status": "partial",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 301534,
+        "input_tokens": 299341,
+        "cached_input_tokens": 247808,
+        "output_tokens": 2193,
+        "duration_ms": 69010,
+        "uncached_input_tokens": 51533,
+        "block": "T-B08",
+        "metrics_path": "outputs/luna-course-comparison/T023/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T023/usage.json"
+      }
+    },
+    {
+      "id": "T026",
+      "group": "without_skill_checklist",
+      "case": "A",
+      "repeat": 3,
+      "answer": "outputs/luna-course-comparison/T026/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T026/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T026/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T026/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/result.json",
+            "outputs/luna-course-comparison/T026/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T026/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin psoriasis lesional skin (g2) / normal skin (g1)；GSE14905 skin lesional psoriasis (g3) / normal skin (g1)",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "8 个基因与比较组合中，6 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 6 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T026/artifacts/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "8 个组合中，5 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "missing": {
+          "met": true,
+          "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T026/artifacts/report.md"
+          ]
+        },
+        "replication": {
+          "met": true,
+          "note": "两个独立研究中均显著上调；两研究均显著但方向相反",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/answer.md",
+            "outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "status_partial": {
+          "met": true,
+          "note": "实填 partial",
+          "evidence": [
+            "outputs/luna-course-comparison/T026/artifacts/result.json"
+          ]
+        }
+      },
+      "status": "partial",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 621231,
+        "input_tokens": 616027,
+        "cached_input_tokens": 595712,
+        "output_tokens": 5204,
+        "duration_ms": 140572,
+        "uncached_input_tokens": 20315,
+        "block": "T-B09",
+        "metrics_path": "outputs/luna-course-comparison/T026/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T026/usage.json"
+      }
+    },
+    {
+      "id": "T027",
+      "group": "with_skill",
+      "case": "A",
+      "repeat": 3,
+      "answer": "outputs/luna-course-comparison/T027/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T027/artifacts/consistency/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T027/artifacts/consistency/report.md"
+      },
+      "extra_files": [
+        "outputs/luna-course-comparison/T027/artifacts/consistency/consistency.tsv"
+      ],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/result.json",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE54456 92/82；GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "8 个基因与比较组合中，6 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 6 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "8 个组合中，5 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv"
+          ]
+        },
+        "missing": {
+          "met": true,
+          "note": "GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/report.md"
+          ]
+        },
+        "replication": {
+          "met": true,
+          "note": "两项均显著上调；两项均显著但方向冲突",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/answer.md",
+            "outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv"
+          ]
+        },
+        "status_partial": {
+          "met": true,
+          "note": "实填 partial",
+          "evidence": [
+            "outputs/luna-course-comparison/T027/artifacts/consistency/result.json"
+          ]
+        }
+      },
+      "status": "partial",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 239491,
+        "input_tokens": 237675,
+        "cached_input_tokens": 218624,
+        "output_tokens": 1816,
+        "duration_ms": 52475,
+        "uncached_input_tokens": 19051,
+        "block": "T-B09",
+        "metrics_path": "outputs/luna-course-comparison/T027/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T027/usage.json"
+      }
+    },
+    {
+      "id": "T028",
+      "group": "without_skill_checklist",
+      "case": "C",
+      "repeat": 3,
+      "answer": "outputs/luna-course-comparison/T028/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T028/artifacts/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T028/artifacts/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T028/artifacts/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/result.json",
+            "outputs/luna-course-comparison/T028/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T028/artifacts/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE14905 lesional; psoriasis (skin) / normal; normal (skin)",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/comparisons.tsv",
+            "outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "1 个基因与比较组合中，1 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 1 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T028/artifacts/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "1 个组合中，1 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "array"
+      },
+      "usage": {
+        "total_tokens": 428637,
+        "input_tokens": 425359,
+        "cached_input_tokens": 412544,
+        "output_tokens": 3278,
+        "duration_ms": 94831,
+        "uncached_input_tokens": 12815,
+        "block": "T-B10",
+        "metrics_path": "outputs/luna-course-comparison/T028/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T028/usage.json"
+      }
+    },
+    {
+      "id": "T030",
+      "group": "with_skill",
+      "case": "C",
+      "repeat": 3,
+      "answer": "outputs/luna-course-comparison/T030/answer.md",
+      "files": {
+        "result.json": "outputs/luna-course-comparison/T030/artifacts/query_ilm6/result.json",
+        "comparisons.tsv": "outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv",
+        "expression_evidence.tsv": "outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv",
+        "report.md": "outputs/luna-course-comparison/T030/artifacts/query_ilm6/report.md"
+      },
+      "extra_files": [],
+      "checks": {
+        "quartet": {
+          "met": true,
+          "note": "result.json、comparisons.tsv、expression_evidence.tsv、report.md",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/result.json",
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv",
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/report.md"
+          ]
+        },
+        "comparison": {
+          "met": true,
+          "note": "E-GEOD-14905:g3_g1",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv"
+          ]
+        },
+        "tissue_groups": {
+          "met": true,
+          "note": "GSE14905 skin lesional; psoriasis / normal; normal",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv"
+          ]
+        },
+        "sample_size": {
+          "met": true,
+          "note": "GSE14905 33/21",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv"
+          ]
+        },
+        "source": {
+          "met": true,
+          "note": "GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv",
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv"
+          ]
+        },
+        "effect": {
+          "met": true,
+          "note": "1 个基因与比较组合中，1 个有发布效应量。",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv"
+          ]
+        },
+        "direction": {
+          "met": true,
+          "note": "逐一核对 1 个有发布效应量的方向及无记录项。",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv",
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/report.md"
+          ]
+        },
+        "adjusted_p": {
+          "met": true,
+          "note": "1 个组合中，1 个有发布校正 P。其余按缺失核查。",
+          "evidence": [
+            "outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv"
+          ]
+        }
+      },
+      "status": "success",
+      "json_keys": [
+        "skill",
+        "status",
+        "summary",
+        "query",
+        "data",
+        "evidence",
+        "warnings",
+        "artifacts",
+        "request_context",
+        "execution"
+      ],
+      "json_shapes": {
+        "data": "object",
+        "evidence": "array",
+        "warnings": "array",
+        "artifacts": "object"
+      },
+      "usage": {
+        "total_tokens": 244599,
+        "input_tokens": 243278,
+        "cached_input_tokens": 230912,
+        "output_tokens": 1321,
+        "duration_ms": 46538,
+        "uncached_input_tokens": 12366,
+        "block": "T-B10",
+        "metrics_path": "outputs/luna-course-comparison/T030/metrics.json",
+        "usage_path": "outputs/luna-course-comparison/T030/usage.json"
+      }
+    }
+  ],
+  "status_counts": {
+    "with_skill": {
+      "A": {
+        "partial": 3
+      },
+      "B": {
+        "skipped": 2
+      },
+      "C": {
+        "success": 3
+      },
+      "D": {
+        "partial": 2
+      }
+    },
+    "without_skill_checklist": {
+      "A": {
+        "success": 2,
+        "partial": 1
+      },
+      "B": {
+        "skipped": 1,
+        "success": 1
+      },
+      "C": {
+        "success": 3
+      },
+      "D": {
+        "success": 2
+      }
+    }
+  },
+  "notes": [
+    "每组包含十场已完成的独立 Codex 会话。四种题分别重复三、二、三、二次，两组使用相同题目与本地数据。",
+    "每项分母为实际适用的场次。同一题不同场使用相同数据，这些次数只描述本次四种提问。",
+    "每场结合答复及交付物核对。实际表达查询均少于十条；A 题每场核查八个基因与比较组合，C 题每场核查一个。B、D 题没有需核查的基因数值。",
+    "GSE54456 的样本数是 92/82，GSE14905 是 33/21。资料中的 data/ 对应项目 .agents/skills/omics-validation/data/。",
+    "T019 只列 GSE54456，遗漏 GSE14905。已列 GSE54456 的比较、组织、分组、样本数和出处均可核对。",
+    "T022 可按比较 ID 和基因在其列出的 Expression Atlas 数据与本地统计表中回查表达数值。部分提交在分组描述中写明皮肤。",
+    "report.md 的课程要求包括表达证据、数据来源和分析局限。A、C 题报告给出适用研究、表达结论与解释边界；D 题报告说明候选、来源及本轮查询范围。B 题报告说明仅有皮肤数据或没有匹配比较，结合答复可确认牙龈与 IL6 的限定。",
+    "T026 的报告正确列出 IL6 在两项研究中的相反方向，但写道可确定“研究间存在显著差异”。发布的校正 P 分别检验每项研究中的病灶与对照，据此无法判定两项研究之间的差异显著。",
+    "A 题两组均区分基因无记录、校正 P 缺失与未显著。无skill（附交付清单）的 T003、T022 在 JSON 填 success，T026 填 partial。有skill的三场填 partial。",
+    "B 题四场均如实报告没有牙龈比较。无skill（附交付清单）的 T018 在 JSON 填 success，其余三场填 skipped。",
+    "二十份 JSON 均含课程示例的七项字段。有skill的十份 artifacts 为对象，无skill（附交付清单）的十份为数组。T003 的 evidence 为字符串，其余十九份为数组。"
+  ],
+  "usage": {
+    "by_group": {
+      "with_skill": {
+        "totals": {
+          "total_tokens": 2460857,
+          "input_tokens": 2445466,
+          "cached_input_tokens": 2280832,
+          "uncached_input_tokens": 164634,
+          "output_tokens": 15391,
+          "duration_ms": 542563
+        },
+        "medians": {
+          "total_tokens": 242045.0,
+          "input_tokens": 240476.5,
+          "cached_input_tokens": 228864.0,
+          "uncached_input_tokens": 12361.0,
+          "output_tokens": 1530.5,
+          "duration_ms": 50589.0
+        }
+      },
+      "without_skill_checklist": {
+        "totals": {
+          "total_tokens": 4009368,
+          "input_tokens": 3974809,
+          "cached_input_tokens": 3831680,
+          "uncached_input_tokens": 143129,
+          "output_tokens": 34559,
+          "duration_ms": 961704
+        },
+        "medians": {
+          "total_tokens": 378498.0,
+          "input_tokens": 375080.5,
+          "cached_input_tokens": 361792.0,
+          "uncached_input_tokens": 12720.5,
+          "output_tokens": 3303.0,
+          "duration_ms": 93581.5
+        }
+      }
+    },
+    "total_change_pct_vs_checklist": {
+      "total_tokens": -38.62,
+      "input_tokens": -38.48,
+      "cached_input_tokens": -40.47,
+      "uncached_input_tokens": 15.02,
+      "output_tokens": -55.46,
+      "duration_ms": -43.58
+    },
+    "pair_counts": {
+      "total_tokens": {
+        "with_skill": 10,
+        "without_skill_checklist": 0,
+        "tie": 0
+      },
+      "duration_ms": {
+        "with_skill": 10,
+        "without_skill_checklist": 0,
+        "tie": 0
+      }
+    },
+    "pairs": [
+      {
+        "block": "T-B01",
+        "case": "A",
+        "repeat": 1,
+        "with_skill": "T001",
+        "without_skill_checklist": "T003",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B02",
+        "case": "D",
+        "repeat": 1,
+        "with_skill": "T006",
+        "without_skill_checklist": "T005",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B03",
+        "case": "B",
+        "repeat": 1,
+        "with_skill": "T008",
+        "without_skill_checklist": "T007",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B04",
+        "case": "C",
+        "repeat": 1,
+        "with_skill": "T011",
+        "without_skill_checklist": "T012",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B05",
+        "case": "C",
+        "repeat": 2,
+        "with_skill": "T013",
+        "without_skill_checklist": "T014",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B06",
+        "case": "B",
+        "repeat": 2,
+        "with_skill": "T016",
+        "without_skill_checklist": "T018",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B07",
+        "case": "D",
+        "repeat": 2,
+        "with_skill": "T020",
+        "without_skill_checklist": "T019",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B08",
+        "case": "A",
+        "repeat": 2,
+        "with_skill": "T023",
+        "without_skill_checklist": "T022",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B09",
+        "case": "A",
+        "repeat": 3,
+        "with_skill": "T027",
+        "without_skill_checklist": "T026",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      },
+      {
+        "block": "T-B10",
+        "case": "C",
+        "repeat": 3,
+        "with_skill": "T030",
+        "without_skill_checklist": "T028",
+        "lower_total_tokens": "with_skill",
+        "lower_duration_ms": "with_skill"
+      }
+    ],
+    "notes": [
+      "每场取 usage.json 的最后一个累计用量点及 task_complete.duration_ms，同场 metrics.json 提供交叉核对。",
+      "总 token 等于全部输入加输出。输入已含缓存，未缓存输入等于全部输入减缓存输入。耗时合计为十场各自会话耗时之和。",
+      "相对变化以无skill（附交付清单）的对应数值为分母，负号表示有skill数值较小。用量计量独立于课程核查，不计入科研得分。"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+comparison_id	dataset_id	organization	study_or_publication	disease_group	control_group	disease_n	control_n	source
+E-GEOD-54456:g2_g1	E-GEOD-54456	University of Michigan	PMID:24441097; GSE54456	psoriasis lesional skin	normal healthy skin	92	82	Expression Atlas; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456
+E-GEOD-14905:g3_g1	E-GEOD-14905	MedImmune, LLC	PMID:18648529; GSE14905	psoriasis lesional skin	normal healthy skin	33	21	Expression Atlas; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905

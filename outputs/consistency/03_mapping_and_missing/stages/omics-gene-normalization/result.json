@@ -1,0 +1,178 @@
+{
+  "skill": "omics-gene-normalization",
+  "status": "partial",
+  "summary": "10 个输入，映射到 7 个不同基因；输入顺序和重复保留。",
+  "query": {
+    "targets": [
+      " il17a ",
+      "ENSG00000112115.1",
+      "TNF",
+      "GCLC",
+      "CACNG3",
+      "LGALS14",
+      "GeneX",
+      "ENSG99999999999",
+      "TFAP2D",
+      "CLCA1"
+    ]
+  },
+  "data": {
+    "mapping": [
+      {
+        "input_index": 0,
+        "input_target": " il17a ",
+        "normalized_target": "IL17A",
+        "gene_id": "ENSG00000112115",
+        "gene_symbol": "IL17A",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000112115",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 1,
+        "input_target": "ENSG00000112115.1",
+        "normalized_target": "ENSG00000112115",
+        "gene_id": "ENSG00000112115",
+        "gene_symbol": "IL17A",
+        "mapping_status": "ensembl",
+        "candidate_gene_ids": "ENSG00000112115",
+        "duplicate_of": 0
+      },
+      {
+        "input_index": 2,
+        "input_target": "TNF",
+        "normalized_target": "TNF",
+        "gene_id": "ENSG00000232810",
+        "gene_symbol": "TNF",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000232810",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 3,
+        "input_target": "GCLC",
+        "normalized_target": "GCLC",
+        "gene_id": "ENSG00000001084",
+        "gene_symbol": "GCLC",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000001084",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 4,
+        "input_target": "CACNG3",
+        "normalized_target": "CACNG3",
+        "gene_id": "ENSG00000006116",
+        "gene_symbol": "CACNG3",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000006116",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 5,
+        "input_target": "LGALS14",
+        "normalized_target": "LGALS14",
+        "gene_id": "ENSG00000006659",
+        "gene_symbol": "LGALS14",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000006659",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 6,
+        "input_target": "GeneX",
+        "normalized_target": "GENEX",
+        "gene_id": null,
+        "gene_symbol": null,
+        "mapping_status": "unmapped",
+        "candidate_gene_ids": "",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 7,
+        "input_target": "ENSG99999999999",
+        "normalized_target": "ENSG99999999999",
+        "gene_id": null,
+        "gene_symbol": null,
+        "mapping_status": "unmapped",
+        "candidate_gene_ids": "",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 8,
+        "input_target": "TFAP2D",
+        "normalized_target": "TFAP2D",
+        "gene_id": "ENSG00000008197",
+        "gene_symbol": "TFAP2D",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000008197",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 9,
+        "input_target": "CLCA1",
+        "normalized_target": "CLCA1",
+        "gene_id": "ENSG00000016490",
+        "gene_symbol": "CLCA1",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000016490",
+        "duplicate_of": null
+      }
+    ],
+    "targets": [
+      " il17a ",
+      "ENSG00000112115.1",
+      "TNF",
+      "GCLC",
+      "CACNG3",
+      "LGALS14",
+      "GeneX",
+      "ENSG99999999999",
+      "TFAP2D",
+      "CLCA1"
+    ],
+    "reference_comparisons": [
+      "E-GEOD-54456:g2_g1",
+      "E-GEOD-14905:g3_g1"
+    ],
+    "reference_scope": "来源研究缓存中的 Ensembl ID / gene symbol；不是全物种基因同义词服务",
+    "unique_mapped_genes": 7
+  },
+  "evidence": [
+    {
+      "type": "upstream_result",
+      "skill": "omics-study-selection",
+      "file": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\stages\\omics-study-selection\\result.json",
+      "sha256": "b9f054ccb9c96b817cbacac1f02963a4d220afc9b2aa732d5616a9ccb7965430"
+    }
+  ],
+  "warnings": [
+    "映射到唯一 ID 不代表具有唯一芯片测量；多探针歧义在证据提取阶段保留。"
+  ],
+  "artifacts": {
+    "mapping": "gene_mapping.tsv",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-gene-normalization",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T08:38:35.658618+00:00",
+    "finished_at": "2026-11-21T08:38:36.043052+00:00",
+    "elapsed_seconds": 0.3839,
+    "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\gene_normalization.py",
+    "entrypoint_sha256": "a46e5de1e564f81f51bdfbaf35394e94987b4a41965f2e977c1312d5d3445ff2",
+    "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+    "argv": [
+      "D:\\miniconda\\python.exe",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\gene_normalization.py",
+      "--selection",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\stages\\omics-study-selection\\result.json",
+      "--input",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\mapping-input.json",
+      "--output-dir",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\consistency\\03_mapping_and_missing\\stages\\omics-gene-normalization"
+    ],
+    "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+    "python_version": "3.12.7"
+  }
+}

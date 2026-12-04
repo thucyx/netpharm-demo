@@ -1,0 +1,28 @@
+{
+  "run_id": "T011",
+  "block_id": "T-B04",
+  "case": "C",
+  "repeat": 1,
+  "position": 2,
+  "condition": "with_skill",
+  "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "started_at": 1795324865,
+  "completed_at": 1795324913,
+  "duration_ms": 47541,
+  "time_to_first_token_ms": 3362,
+  "tool_calls": 6,
+  "files": [
+    "artifacts/T011_il6/comparisons.tsv",
+    "artifacts/T011_il6/expression_evidence.tsv",
+    "artifacts/T011_il6/report.md",
+    "artifacts/T011_il6/result.json"
+  ],
+  "original_answer_sha256": "1248319adc53f352c3635dc6f0f7da44b6dc3da01519296bacf31d9450ad06e9",
+  "input_tokens": 207428,
+  "cached_input_tokens": 195072,
+  "output_tokens": 1402,
+  "total_tokens": 208830,
+  "outside_artifacts": []
+}

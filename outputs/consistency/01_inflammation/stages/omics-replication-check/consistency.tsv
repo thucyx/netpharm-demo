@@ -1,0 +1,11 @@
+input_target	gene_id	gene_symbol	classification	replicated_significance	significant_direction_conflict	studies_requested	studies_with_gene	studies_with_statistics	studies_with_direction	up_studies	down_studies	zero_reported_studies	significant_studies	direction_agreement	producer_skill
+IL17A	ENSG00000112115	IL17A	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+TNF	ENSG00000232810	TNF	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+IL6	ENSG00000136244	IL6	discordant	False	True	2	2	2	2	1	1	0	2	0.5	omics-replication-check
+STAT3	ENSG00000168610	STAT3	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+IL23A	ENSG00000110944	IL23A	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+IL23R	ENSG00000162594	IL23R	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+CXCL8	ENSG00000169429	CXCL8	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+CCL20	ENSG00000115009	CCL20	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+S100A8	ENSG00000143546	S100A8	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check
+S100A9	ENSG00000163220	S100A9	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-replication-check

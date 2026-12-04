@@ -1,0 +1,71 @@
+{
+  "skill": "omics-validation",
+  "status": "error",
+  "summary": "查询失败：组织条件“皮肤”在用户原话中没有可用的肯定表述，已停止查询。请保留原话；未指定组织时去掉 tissue 后重试，已指定则使用原文组织名。",
+  "query": {
+    "disease": "银屑病",
+    "tissue": "皮肤",
+    "targets": [
+      "IL17A",
+      "IL6",
+      "CACNG3",
+      "GeneX"
+    ],
+    "mode": "consistency"
+  },
+  "data": {
+    "candidates": [],
+    "selected": null,
+    "validation": []
+  },
+  "evidence": [],
+  "warnings": [
+    "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。",
+    "方向由来源 log2FC 符号决定，显著性单独按 adjusted_p < alpha 判断；不额外设置效应量门槛。",
+    "结果表无记录不等于零表达或无疾病关联；不显著也不能证明没有作用。",
+    "疾病组织表达关联不能证明药物作用方向、靶点因果性或疗效；bulk 结果可能受细胞组成影响。",
+    "ID 映射仅使用当前研究发布的 Ensembl ID 与基因符号；不猜测旧别名或进行全库 HGNC 标准化。"
+  ],
+  "artifacts": {
+    "comparisons": "comparisons.tsv",
+    "expression_evidence": "expression_evidence.tsv",
+    "report": "report.md",
+    "result": "result.json"
+  },
+  "request_context": {
+    "question": "帮我查 IL17A、IL6、CACNG3、GeneX 在银屑病的表达变化，用两个独立研究复核。请说出哪些结果可以确定，哪些缺东西。"
+  },
+  "execution": {
+    "skill": "omics-validation",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T11:12:47.711838+00:00",
+    "finished_at": "2026-11-21T11:12:47.714837+00:00",
+    "elapsed_seconds": 0.0027,
+    "entrypoint": "C:\\Users\\hbtia\\AppData\\Local\\Temp\\netpharm-tissue-_srv6k3q\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\run.py",
+    "entrypoint_sha256": "9e80b7b77f6f9b50acf7c1fe4493d9c1e0f3af4b7d1a019b1f09f3574bc012cd",
+    "skill_definition_sha256": "a941b67542a80bcfe551c0d987d7aa111f8dc40c626782701fdc154d25f3af51",
+    "argv": [
+      "E:\\python39\\python.exe",
+      ".agents/skills/omics-validation/scripts/run.py",
+      "ask",
+      "query",
+      "--question",
+      "帮我查 IL17A、IL6、CACNG3、GeneX 在银屑病的表达变化，用两个独立研究复核。请说出哪些结果可以确定，哪些缺东西。",
+      "--mode",
+      "consistency",
+      "--disease",
+      "银屑病",
+      "--tissue",
+      "皮肤",
+      "--targets",
+      "IL17A",
+      "IL6",
+      "CACNG3",
+      "GeneX",
+      "--output-dir",
+      "outputs/tissue-grounding/injected-skin"
+    ],
+    "working_directory": "C:\\Users\\hbtia\\AppData\\Local\\Temp\\netpharm-tissue-_srv6k3q\\netpharm-demo",
+    "python_version": "3.9.5"
+  }
+}

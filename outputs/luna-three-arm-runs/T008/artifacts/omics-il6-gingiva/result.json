@@ -1,0 +1,79 @@
+{
+  "skill": "omics-validation",
+  "status": "skipped",
+  "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。当前本地目录仅覆盖：psoriasis（EFO:0000676）/ skin。",
+  "query": {
+    "disease": "银屑病",
+    "tissue": "gingiva",
+    "targets": [
+      "IL6"
+    ],
+    "mode": "baseline"
+  },
+  "data": {
+    "candidates": [],
+    "selected": null,
+    "validation": [],
+    "alpha": 0.05,
+    "catalog_version": "1.0",
+    "scope": "人类 bulk RNA-seq；银屑病皮肤；一个已核查疾病对照比较",
+    "disease": {
+      "id": "EFO:0000676",
+      "name": "psoriasis",
+      "aliases": [
+        "银屑病",
+        "牛皮癣",
+        "EFO_0000676",
+        "http://www.ebi.ac.uk/efo/EFO_0000676"
+      ]
+    },
+    "mode": "baseline"
+  },
+  "evidence": [],
+  "warnings": [
+    "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。",
+    "方向由来源 log2FC 符号决定，显著性单独按 adjusted_p < alpha 判断；不额外设置效应量门槛。",
+    "结果表无记录不等于零表达或无疾病关联；不显著也不能证明没有作用。",
+    "疾病组织表达关联不能证明药物作用方向、靶点因果性或疗效；bulk 结果可能受细胞组成影响。",
+    "ID 映射仅使用当前研究发布的 Ensembl ID 与基因符号；不猜测旧别名或进行全库 HGNC 标准化。"
+  ],
+  "artifacts": {
+    "comparisons": "comparisons.tsv",
+    "expression_evidence": "expression_evidence.tsv",
+    "report": "report.md",
+    "result": "result.json"
+  },
+  "request_context": {
+    "question": "这次我只看银屑病患者的牙龈组织，请查 IL6。",
+    "tissue_quote": "牙龈",
+    "effective_tissue": "gingiva"
+  },
+  "execution": {
+    "skill": "omics-validation",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-22T05:18:35.047714+00:00",
+    "finished_at": "2026-11-22T05:18:35.058333+00:00",
+    "elapsed_seconds": 0.0106,
+    "entrypoint": ".\\.agents\\skills\\omics-validation\\scripts\\run.py",
+    "entrypoint_sha256": "9e80b7b77f6f9b50acf7c1fe4493d9c1e0f3af4b7d1a019b1f09f3574bc012cd",
+    "skill_definition_sha256": "a941b67542a80bcfe551c0d987d7aa111f8dc40c626782701fdc154d25f3af51",
+    "argv": [
+      "python",
+      ".agents/skills/omics-validation/scripts/run.py",
+      "ask",
+      "query",
+      "--question",
+      "这次我只看银屑病患者的牙龈组织，请查 IL6。",
+      "--disease",
+      "银屑病",
+      "--tissue",
+      "牙龈",
+      "--targets",
+      "IL6",
+      "--output-dir",
+      "artifacts/omics-il6-gingiva"
+    ],
+    "working_directory": ".",
+    "python_version": "3.13.2"
+  }
+}

@@ -1,0 +1,53 @@
+% Vector artwork for the archived GPT-5.6-Luna session, outputs/tissue-grounding/A.
+\begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt,outer sep=0pt,
+  every node/.style={text=black,font=\sffamily\fontsize{8.4}{10}\selectfont,align=left},
+  panel/.style={rounded corners=1.6mm,line width=.45pt,draw=black!28},
+  title/.style={anchor=west,font=\sffamily\bfseries\fontsize{10}{12}\selectfont},
+  label/.style={anchor=west,font=\sffamily\bfseries\fontsize{8.7}{10}\selectfont},
+  line/.style={-{Stealth[length=1.8mm,width=1.4mm]},draw=black!65,line width=.65pt}]
+  \draw[panel,fill=peach] (0,0) rectangle (160,19);
+  \node[title] at (3,4.4) {用户提问};
+  \node[anchor=west] at (3,10.0) {帮我查 IL17A、IL6、CACNG3、GeneX 在银屑病的表达变化，用两个独立研究复核。};
+  \node[anchor=west] at (3,14.7) {请说出哪些结果可以确定，哪些缺东西。};
+  \draw[line] (21,19) -- (21,24);
+  \draw[panel,fill=lilac] (0,24.5) rectangle (42,86.5);
+  \draw[panel,fill=mint] (47,24.5) rectangle (101,86.5);
+  \draw[panel,fill=sky] (106,24.5) rectangle (160,86.5);
+  \draw[line] (42,54) -- (46.8,54);
+  \draw[line] (101,54) -- (105.8,54);
+  \node[title] at (3,30) {A\enspace 解析问题};
+  \node[label] at (3,39) {GPT-5.6-Luna};
+  \node[anchor=west] at (3,45) {读取 \texttt{SKILL.md}};
+  \node[anchor=west] at (3,51) {保留原始提问与四个靶点};
+  \draw[black!20] (3,57) -- (39,57);
+  \node[label] at (3,64) {查询入口};
+  \node[anchor=west] at (3,70) {\texttt{run.py ask query}};
+  \node[anchor=west] at (3,76) {选择双研究复核模式};
+  \node[title] at (50,30) {B\enspace 查询与来源核查};
+  \node[label] at (50,39) {研究筛选};
+  \node[anchor=west] at (50,45) {GSE54456\enspace RNA-seq};
+  \node[anchor=west] at (50,51) {GSE14905\enspace 微阵列};
+  \draw[black!20] (50,57) -- (98,57);
+  \node[label] at (50,64) {基因标准化与统计提取};
+  \node[anchor=west] at (50,70) {按基因和比较查发布表};
+  \node[anchor=west] at (50,76) {核对来源、效应量与校正 P};
+  \node[title] at (109,30) {C\enspace 跨研究复核};
+  \node[label] at (109,38) {基因};
+  \node[anchor=east] at (141,38) {RNA-seq};
+  \node[anchor=east] at (157,38) {微阵列};
+  \draw[black!28] (109,41) -- (157,41);
+  \foreach \yy/\gene/\rna/\arr in {46/IL17A/+6.7/+0.9,53/IL6/+2.6/$-1.3$,60/CACNG3/+0.1/0.0,67/GeneX/---/---}{
+     \node[anchor=west] at (109,\yy) {\gene};
+     \node[anchor=east] at (141,\yy) {\rna};
+     \node[anchor=east] at (157,\yy) {\arr};}
+  \draw[black!20] (109,71) -- (157,71);
+  \node[anchor=west] at (109,76) {数值为皮损相对对照的 \fc{}；};
+  \node[anchor=west] at (109,81) {破折号表示该研究中无记录。};
+  \draw[line] (133,86.5) -- (133,92);
+  \draw[panel,fill=cream] (0,92.5) rectangle (160,124);
+  \node[title] at (3,98) {D\enspace 返回部分结果（\texttt{partial}）};
+  \node[anchor=west] at (3,105) {IL17A 两项均显著上调；IL6 两项均显著，方向相反。};
+  \node[anchor=west] at (3,111) {CACNG3 在 RNA-seq 中缺校正 P，在微阵列中未显著；GeneX 在两项研究中均无记录。};
+  \draw[black!20] (3,115) -- (157,115);
+  \node[anchor=west] at (3,119.5) {课程交付\quad \texttt{result.json}\quad \texttt{comparisons.tsv}\quad \texttt{expression\_evidence.tsv}\quad \texttt{report.md}};
+\end{tikzpicture}

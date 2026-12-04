@@ -1,0 +1,11 @@
+test_archive_and_audit_agree_for_all_six_tasks (test_evidence_summary.SharedEvidenceTests.test_archive_and_audit_agree_for_all_six_tasks) ... ok
+test_display_path_conversion_preserves_urls_and_numbers (test_evidence_summary.SharedEvidenceTests.test_display_path_conversion_preserves_urls_and_numbers) ... ok
+test_modified_audit_is_rejected (test_evidence_summary.SharedEvidenceTests.test_modified_audit_is_rejected) ... ok
+test_failed_external_rerun_keeps_audit_and_preserves_archive (test_reproduce_isolation.ReproductionIsolationTests.test_failed_external_rerun_keeps_audit_and_preserves_archive) ... ok
+test_internal_mode_is_rejected_in_the_original_project (test_reproduce_isolation.ReproductionIsolationTests.test_internal_mode_is_rejected_in_the_original_project) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.626s
+
+OK
+复现失败；原始证据和正式派生产物未覆盖。诊断见 outputs/verification/latest/。

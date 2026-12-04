@@ -1,0 +1,11 @@
+input_target	gene_id	gene_symbol	classification	replicated_significance	significant_direction_conflict	studies_requested	studies_with_gene	studies_with_statistics	studies_with_direction	up_studies	down_studies	zero_reported_studies	significant_studies	direction_agreement	producer_skill
+FLG	ENSG00000143631	FLG	single_study	False	False	1	1	1	1	0	1	0	1		omics-replication-check
+LOR			insufficient	False	False	1	0	0	0	0	0	0	0		omics-replication-check
+IVL	ENSG00000163207	IVL	single_study	False	False	1	1	1	1	1	0	0	1		omics-replication-check
+KRT16	ENSG00000186832	KRT16	single_study	False	False	1	1	1	1	1	0	0	1		omics-replication-check
+KRT17	ENSG00000128422	KRT17	single_study	False	False	1	1	1	1	1	0	0	1		omics-replication-check
+S100A7	ENSG00000143556	S100A7	single_study	False	False	1	1	1	1	1	0	0	1		omics-replication-check
+DEFB4A	ENSG00000171711	DEFB4A	single_study	False	False	1	1	1	1	1	0	0	1		omics-replication-check
+KRT10	ENSG00000186395	KRT10	single_study	False	False	1	1	1	1	1	0	0	1		omics-replication-check
+CLDN1	ENSG00000163347	CLDN1	single_study	False	False	1	1	1	1	0	1	0	1		omics-replication-check
+DSG1	ENSG00000134760	DSG1	single_study	False	False	1	1	1	1	1	0	0	0		omics-replication-check

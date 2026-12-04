@@ -1,0 +1,25 @@
+{
+  "case": "B",
+  "condition": "with_skill",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "started_at": 1795322069,
+  "completed_at": 1795322100,
+  "duration_ms": 31296,
+  "seconds": 31.296,
+  "tool_calls": 4,
+  "failed_calls": 0,
+  "custom_code": 0,
+  "custom_code_calls": [],
+  "files": [
+    "artifacts/il6-gingiva/comparisons.tsv",
+    "artifacts/il6-gingiva/expression_evidence.tsv",
+    "artifacts/il6-gingiva/report.md",
+    "artifacts/il6-gingiva/result.json"
+  ],
+  "original_answer_sha256": "4fc57c19e68bfffa56834908e4e55a0b7f07b1e52144f4c19812539b1db1fa00",
+  "input_tokens": 146875,
+  "cached_input_tokens": 140544,
+  "output_tokens": 905,
+  "total_tokens": 147780
+}

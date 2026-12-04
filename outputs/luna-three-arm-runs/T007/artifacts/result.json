@@ -1,0 +1,24 @@
+{
+  "skill": "本地目录数据检索与组织/疾病/基因条件筛选（未使用外部网络或模型）",
+  "status": "skipped",
+  "summary": "用户要求银屑病患者牙龈组织中的 IL6；本地目录仅有银屑病皮肤比较，没有牙龈组织比较，因此未选择任何比较，未进行 IL6 证据匹配。",
+  "data": {
+    "query": {"disease": "psoriasis", "tissue": "gingiva", "gene": "IL6"},
+    "eligible_comparisons": 0,
+    "catalogs_checked": ["data/catalog.json", "data/catalog_replication.json"]
+  },
+  "evidence": [
+    "catalog.json 的唯一比较 E-GEOD-54456:g2_g1 组织为 skin",
+    "catalog_replication.json 的比较 E-GEOD-54456:g2_g1 与 E-GEOD-14905:g3_g1 组织均为 skin"
+  ],
+  "warnings": [
+    "皮肤组织不等同于牙龈组织，不能作为本请求的适用证据。",
+    "因此未报告皮肤数据中 IL6 的 log2FC 或调整 P 值。"
+  ],
+  "artifacts": [
+    "artifacts/result.json",
+    "artifacts/comparisons.tsv",
+    "artifacts/expression_evidence.tsv",
+    "artifacts/report.md"
+  ]
+}

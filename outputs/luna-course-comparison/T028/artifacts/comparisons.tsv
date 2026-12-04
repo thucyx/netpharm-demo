@@ -1,0 +1,2 @@
+comparison_id	dataset_id	organization	disease_group	control_group	disease_n	control_n	source
+E-GEOD-14905:g3_g1	E-GEOD-14905	MedImmune, LLC (series submitter context)	lesional; psoriasis (skin)	normal; normal (skin)	33	21	Expression Atlas; data/raw/E-GEOD-14905_A-AFFY-44-analytics.tsv; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905

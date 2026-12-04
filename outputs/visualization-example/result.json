@@ -1,0 +1,73 @@
+{
+  "skill": "omics-visualization",
+  "status": "success",
+  "summary": "已生成交互页面：2 项研究的全部 53,867 个基因统计，标出 10 个查询基因。",
+  "data": {
+    "comparisons": [
+      "E-GEOD-54456:g2_g1",
+      "E-GEOD-14905:g3_g1"
+    ],
+    "genes": [
+      "IL17A",
+      "TNF",
+      "IL6",
+      "STAT3",
+      "IL23A",
+      "IL23R",
+      "CXCL8",
+      "CCL20",
+      "S100A8",
+      "S100A9"
+    ],
+    "background_points": {
+      "E-GEOD-54456:g2_g1": 33698,
+      "E-GEOD-14905:g3_g1": 20169
+    }
+  },
+  "evidence": [
+    {
+      "type": "input_result",
+      "file": "outputs/consistency/01_inflammation/result.json",
+      "sha256": "e6a5abbbe7770438cd7fccc0f8c46beec6682a16cd511c8c225cefc79ba80c73"
+    },
+    {
+      "type": "published_statistics",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "file": "E-GEOD-54456_g2_g1.tsv",
+      "sha256": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874"
+    },
+    {
+      "type": "published_statistics",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "file": "E-GEOD-14905_g3_g1.tsv",
+      "sha256": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+    }
+  ],
+  "warnings": [
+    "背景点是来源研究发布的全部基因统计，仅用于定位查询基因；页面不重新计算差异表达。"
+  ],
+  "artifacts": {
+    "page": "index.html",
+    "volcano_png": "volcano.png",
+    "volcano_svg": "volcano.svg",
+    "effects_png": "effects.png",
+    "effects_svg": "effects.svg",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-visualization",
+    "started_at": "2026-11-30T03:37:38.221909+00:00",
+    "elapsed_seconds": 4.653,
+    "argv": [
+      "python",
+      ".agents/skills/omics-visualization/scripts/run.py",
+      "--input",
+      "outputs/consistency/01_inflammation",
+      "--output-dir",
+      "outputs/visualization-example"
+    ],
+    "python_version": "3.13.2",
+    "path_base": "project_root",
+    "external_paths": "named_argument_placeholders"
+  }
+}

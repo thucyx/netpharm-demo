@@ -1,0 +1,3 @@
+input_target	gene_id	gene_symbol	classification	replicated_significance	significant_direction_conflict	studies_requested	studies_with_gene	studies_with_statistics	studies_with_direction	up_studies	down_studies	zero_reported_studies	significant_studies	direction_agreement	producer_skill
+IL17A	ENSG00000112115	IL17A	single_study	False	False	1	1	1	1	1	0	0	1		omics-validation
+IL6	ENSG00000136244	IL6	single_study	False	False	1	1	1	1	0	1	0	1		omics-validation

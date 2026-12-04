@@ -1,0 +1,66 @@
+# 疾病表达证据：跨平台方向复核
+
+生成 Skill：`omics-validation` · 入口：`scripts/run.py`
+
+运行状态：partial
+
+在 1 个登记的独立研究中查询 2 个输入；0 个不同基因获得同方向重复显著支持，0 个不同基因出现方向冲突。
+
+所有输出路径相对于本报告所在目录。结果按输入顺序展示，不是基因重要性排序。
+
+## 候选比较
+
+| 比较 ID | 测量技术 | 组织 | 疾病组 | 对照组 | 样本数 疾病/对照 | 测量记录数 |
+| --- | --- | --- | --- | --- | --- | --- |
+| E-GEOD-14905:g3_g1 | bulk_microarray | skin | lesional; psoriasis | normal; normal | 33/21 | 33/21 |
+
+## 跨研究汇总
+
+方向一致不等于两项研究均显著；相反方向即使其中一项不显著，也记录为方向冲突。
+
+| 输入 | 基因 | 方向分类 | 有方向研究数 / 所选研究数 | 重复显著支持 | 显著反向证据 |
+| --- | --- | --- | --- | --- | --- |
+| IL17A | IL17A | single_study | 1/1 | False | False |
+| IL6 | IL6 | single_study | 1/1 | False | False |
+
+## 靶点证据
+
+显著性规则：已有校正 P < 0.05；方向与显著性分别记录。
+
+| 输入 | 比较 | Ensembl ID | 符号 | log2FC 疾病/对照 | 已有校正 P | 方向 | 状态 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| IL17A | E-GEOD-14905:g3_g1 | ENSG00000112115 | IL17A | 0.9 | 0.000116888390863801 | up | significant |
+| IL6 | E-GEOD-14905:g3_g1 | ENSG00000136244 | IL6 | -1.3 | 0.000871911796266178 | down | significant |
+
+状态：significant=显著；not_significant=不显著；not_in_result=结果表无匹配记录；
+missing_statistics=缺少效应量或校正 P；ambiguous_id=一个符号对应多个 ID，需要指定 Ensembl ID。
+ambiguous_measurement=来源同一基因存在多个测量记录，保留歧义而不任意挑选。
+zero_reported=来源报告为零，可能受舍入影响。NA 表示缺失。重复输入保留，独立基因计数去重。
+
+## 数据来源与版本
+
+- [E-GEOD-14905](https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905)；[原始统计表](https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv)
+- 上游 Last-Modified：Tue, 14 Dec 2021 17:37:07 GMT；下载时间：2026-10-02T15:26:46.994573+00:00
+- 原始表 SHA256：2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880
+- 对比定义：test (psoriasis lesional skin) / reference (healthy normal skin)；校正：Benjamini-Hochberg FDR (study analysis-methods.tsv)
+- 多测量歧义记录：E-GEOD-14905_g3_g1_excluded_measurements.json（位于技能的数据目录，原始测量值仍保留在来源表）
+
+## 局限
+
+- 只选定了 1 项研究，不构成跨研究复核；结果等同于单研究查询。
+- 沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。
+- 方向由来源 log2FC 符号决定，显著性单独按 adjusted_p < alpha 判断；不额外设置效应量门槛。
+- 结果表无记录不等于零表达或无疾病关联；不显著也不能证明没有作用。
+- 疾病组织表达关联不能证明药物作用方向、靶点因果性或疗效；bulk 结果可能受细胞组成影响。
+- ID 映射仅使用当前研究发布的 Ensembl ID 与基因符号；不猜测旧别名或进行全库 HGNC 标准化。
+- 这是 bulk 微阵列与 bulk RNA-seq 的跨平台复核；两项研究的效应量尺度、检测灵敏度和统计方法不同，不合并表达矩阵或效应量。
+- 只使用病灶皮肤对健康人皮肤；同研究中的非病灶比较不计作独立研究。
+- Atlas 标准表中的 log2FC 约保留一位小数；零值不能解释为确定无变化。
+- 保留上游已调整 P 值和 NA；不对查询子集重新校正，不从其他发布表拼接更精细的数值。
+- 重复基因或歧义探针关系全部记入排除表；未排除的测量仍继承 Atlas 处理和注释的局限。
+- 独立性基于研究登记、机构、论文与无重叠 GSM；公开脱敏登记无法穷尽证明受试者身份没有重合。
+- 跨平台方向复核分别保留 RNA-seq 与微阵列的来源效应量和校正 P；不平均 log2FC、不合并 P 值。
+- 方向一致按有非零效应量的独立研究判断；来源报告零不参与方向判断。校正 P 缺失不提供显著性支持。
+- 重复显著支持要求至少两个独立研究各自显著且方向一致，并且没有其他已观察到的相反方向；不是新的统计检验。
+- 独立性依据公开研究、论文、样本标识及登记资料；无法用脱敏公开资料证明不存在任何受试者重叠。
+- 微阵列多测量歧义保留为 ambiguous_measurement，不按最大效应量或最小 P 值挑选。

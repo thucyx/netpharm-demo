@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "note": "候选表有两个比较、各自研究标识、组织、分组、样本量和出处，表达表只含表头，报告请用户选择。disease_group、significance_status 等同义字段可读，四条相对路径有效。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

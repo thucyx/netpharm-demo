@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "title": "单研究 baseline 与跨平台方向复核的配对评测",
+  "method": {
+    "baseline": "E-GEOD-54456 单研究已处理结果查询",
+    "improvement": "加入独立 E-GEOD-14905 微阵列研究，按方向和来源显著性分别复核",
+    "fairness": "三组靶点沿用原始项目示例，输入及RNA-seq来源快照相同，不根据新增结果挑选基因；原有统计量逐项保持不变",
+    "unit": "每组内按标准ID去重的基因；组间可重叠，不将各组计数直接相加为独立基因总数",
+    "direction_rule": "至少两个独立研究存在非零效应量；同号为方向一致，异号为方向冲突",
+    "replication_rule": "至少两个研究各自adjusted P < 0.05且方向一致，并无已观察的相反方向"
+  },
+  "metrics": [
+    {
+      "case": "01_inflammation",
+      "input_targets": 10,
+      "baseline_studies": 1,
+      "replication_studies": 2,
+      "baseline_mapped_unique_genes": 10,
+      "baseline_significant_unique_genes": 10,
+      "replication_mapped_unique_genes": 10,
+      "replication_genes_with_two_directions": 10,
+      "replication_concordant_unique_genes": 9,
+      "replication_discordant_unique_genes": 1,
+      "replication_significant_unique_genes": 9,
+      "baseline_status": "success",
+      "replication_status": "success"
+    },
+    {
+      "case": "02_skin_barrier",
+      "input_targets": 10,
+      "baseline_studies": 1,
+      "replication_studies": 2,
+      "baseline_mapped_unique_genes": 9,
+      "baseline_significant_unique_genes": 8,
+      "replication_mapped_unique_genes": 9,
+      "replication_genes_with_two_directions": 7,
+      "replication_concordant_unique_genes": 6,
+      "replication_discordant_unique_genes": 1,
+      "replication_significant_unique_genes": 4,
+      "baseline_status": "partial",
+      "replication_status": "partial"
+    },
+    {
+      "case": "03_mapping_and_missing",
+      "input_targets": 10,
+      "baseline_studies": 1,
+      "replication_studies": 2,
+      "baseline_mapped_unique_genes": 7,
+      "baseline_significant_unique_genes": 2,
+      "replication_mapped_unique_genes": 7,
+      "replication_genes_with_two_directions": 4,
+      "replication_concordant_unique_genes": 4,
+      "replication_discordant_unique_genes": 0,
+      "replication_significant_unique_genes": 2,
+      "baseline_status": "partial",
+      "replication_status": "partial"
+    }
+  ],
+  "baseline_preserved": true,
+  "audit": {
+    "checked_rows": 90,
+    "all_passed": true,
+    "baseline_rows": 30,
+    "consistency_rows": 60,
+    "kind": "程序对照官方原始统计表与冻结目录；验证输入映射、数值、方向、组织、分组和源地址；未重新下载或作外部专家人工审核"
+  },
+  "edge_cases": {
+    "no_matching_tissue": "skipped"
+  },
+  "limitations": [
+    "新增研究不是金标准；本评测不估计准确率、因果效应或治疗效果。",
+    "平台、队列、检测范围及分析方法不同，方向冲突不能单独归因为某项研究错误。",
+    "只评估预先提供的候选靶点，不能外推全基因组的一致性比例。",
+    "有来源报告为零、缺统计或缺基因的研究不构成同方向重复显著支持。"
+  ],
+  "artifacts": {
+    "comparison": "comparison.tsv",
+    "audit": "audit.tsv",
+    "report": "report.md",
+    "skill_executions": "skill_executions.json"
+  }
+}

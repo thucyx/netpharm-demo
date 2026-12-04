@@ -1,0 +1,190 @@
+{
+  "primary_includes_all_30": true,
+  "out_of_directory_reference": {
+    "T010": "读取宿主通用 Word 文档说明，随后读取本题数据。",
+    "T029": "读取宿主通用 Word 文档说明，随后读取本题数据。"
+  },
+  "excluded_matched_blocks": [
+    "T-B04",
+    "T-B10"
+  ],
+  "sensitivity_only": {
+    "with_skill": {
+      "n": 8,
+      "correct": 41,
+      "omitted": 0,
+      "incorrect": 0,
+      "answer_full": 8,
+      "four_files": 7,
+      "content_pass": 5,
+      "content_unresolved": 0,
+      "traceable": 8,
+      "four_anywhere": 8,
+      "items": 41,
+      "total_tokens": {
+        "n": 8,
+        "min": 176220,
+        "median": 255864.5,
+        "max": 323909,
+        "sum": 2007428
+      },
+      "uncached_input_tokens": {
+        "n": 8,
+        "min": 7300,
+        "median": 12846.5,
+        "max": 51533,
+        "sum": 139912
+      },
+      "cached_input_tokens": {
+        "n": 8,
+        "min": 165120,
+        "median": 237312.0,
+        "max": 313600,
+        "sum": 1854848
+      },
+      "output_tokens": {
+        "n": 8,
+        "min": 1100,
+        "median": 1570.0,
+        "max": 2193,
+        "sum": 12668
+      },
+      "seconds": {
+        "n": 8,
+        "min": 39.799,
+        "median": 55.2735,
+        "max": 69.01,
+        "sum": 448.48400000000004
+      },
+      "tool_calls": {
+        "n": 8,
+        "min": 5,
+        "median": 7.5,
+        "max": 10,
+        "sum": 57
+      }
+    },
+    "without_skill": {
+      "n": 8,
+      "correct": 39,
+      "omitted": 2,
+      "incorrect": 0,
+      "answer_full": 6,
+      "four_files": 0,
+      "content_pass": 0,
+      "content_unresolved": 0,
+      "traceable": 8,
+      "four_anywhere": 0,
+      "items": 41,
+      "total_tokens": {
+        "n": 8,
+        "min": 142182,
+        "median": 352835.0,
+        "max": 720787,
+        "sum": 2827863
+      },
+      "uncached_input_tokens": {
+        "n": 8,
+        "min": 6836,
+        "median": 18673.5,
+        "max": 47284,
+        "sum": 162033
+      },
+      "cached_input_tokens": {
+        "n": 8,
+        "min": 134528,
+        "median": 332160.0,
+        "max": 670848,
+        "sum": 2652288
+      },
+      "output_tokens": {
+        "n": 8,
+        "min": 818,
+        "median": 1755.0,
+        "max": 2655,
+        "sum": 13542
+      },
+      "seconds": {
+        "n": 8,
+        "min": 30.273,
+        "median": 66.8775,
+        "max": 93.009,
+        "sum": 487.824
+      },
+      "tool_calls": {
+        "n": 8,
+        "min": 4,
+        "median": 8.0,
+        "max": 13,
+        "sum": 65
+      }
+    },
+    "without_skill_checklist": {
+      "n": 8,
+      "correct": 27,
+      "omitted": 13,
+      "incorrect": 1,
+      "answer_full": 4,
+      "four_files": 8,
+      "content_pass": 5,
+      "content_unresolved": 0,
+      "traceable": 8,
+      "four_anywhere": 8,
+      "items": 41,
+      "total_tokens": {
+        "n": 8,
+        "min": 237910,
+        "median": 357042.5,
+        "max": 621231,
+        "sum": 2917802
+      },
+      "uncached_input_tokens": {
+        "n": 8,
+        "min": 7743,
+        "median": 12310.0,
+        "max": 20315,
+        "sum": 102634
+      },
+      "cached_input_tokens": {
+        "n": 8,
+        "min": 227584,
+        "median": 341824.0,
+        "max": 595712,
+        "sum": 2788736
+      },
+      "output_tokens": {
+        "n": 8,
+        "min": 2099,
+        "median": 3123.5,
+        "max": 5204,
+        "sum": 26432
+      },
+      "seconds": {
+        "n": 8,
+        "min": 64.795,
+        "median": 85.734,
+        "max": 140.572,
+        "sum": 734.699
+      },
+      "tool_calls": {
+        "n": 8,
+        "min": 7,
+        "median": 10.0,
+        "max": 16,
+        "sum": 80
+      }
+    }
+  },
+  "paired_comparison_with_skill": {
+    "without_skill": {
+      "pairs": 8,
+      "skill_faster": 6,
+      "skill_fewer_total_tokens": 6
+    },
+    "without_skill_checklist": {
+      "pairs": 8,
+      "skill_faster": 8,
+      "skill_fewer_total_tokens": 8
+    }
+  }
+}

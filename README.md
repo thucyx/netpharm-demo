@@ -132,3 +132,5 @@ python tools/build_pages.py
 ## 开源与引用
 
 原创代码采用 [MIT 许可证](LICENSE)。第三方表达数据与注释的使用条件不因本仓库开源而改变，见 [第三方资料说明](THIRD_PARTY_NOTICES.md)。本仓库保留随包数据、课程报告、PPT、演示视频及历史评测证据，以支持离线核查。
+
+演示视频与 PPT 体积较大，单独放在 [GitHub Releases](https://github.com/thucyx/netpharm-demo/releases)，本地原文件保留。

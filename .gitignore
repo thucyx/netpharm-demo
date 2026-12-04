@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.venv/
+verification/browser-runtime/
+work/
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+
+# Local/editor/build artifacts
+~$*
+*.tmp
+*.bak
+.env
+.env.*
+!.env.example
+report/**/*.aux
+report/**/*.log
+report/**/*.out
+report/**/*.toc
+report/**/*.synctex.gz
+
+# Large presentation files are distributed as GitHub Release assets.
+/第四组demo.mp4
+/第四组ppt.pptx

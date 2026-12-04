@@ -1,0 +1,143 @@
+{
+  "skill": "omics-evidence-audit",
+  "status": "success",
+  "summary": "直接对照官方原始统计表核对 10 行，10 行通过。",
+  "query": {
+    "disease": "银屑病",
+    "tissue": "皮肤",
+    "species": "human",
+    "targets": [
+      "IL17A",
+      "TNF",
+      "IL6",
+      "STAT3",
+      "IL23A",
+      "IL23R",
+      "CXCL8",
+      "CCL20",
+      "S100A8",
+      "S100A9"
+    ]
+  },
+  "data": {
+    "audit": [
+      {
+        "input_target": "IL17A",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "4003",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "TNF",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "31077",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "IL6",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "7247",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "STAT3",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "12397",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "IL23A",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "3834",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "IL23R",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "10765",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "CXCL8",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "12593",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "CCL20",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "4354",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "S100A8",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "8422",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      },
+      {
+        "input_target": "S100A9",
+        "comparison_id": "E-GEOD-54456:g2_g1",
+        "status": "significant",
+        "source_row": "10950",
+        "passed": true,
+        "producer_skill": "omics-evidence-audit"
+      }
+    ],
+    "checked_rows": 10,
+    "all_passed": true
+  },
+  "evidence": [
+    {
+      "type": "upstream_result",
+      "skill": "omics-expression-query",
+      "file": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\stages\\omics-expression-query\\result.json",
+      "sha256": "2d7642942d7e5d3bd0ddf780e673ec73312945e965283840f8417b7f6c7112c0"
+    }
+  ],
+  "warnings": [
+    "这是程序来源一致性审计，不是独立专家审核或生物学验证。"
+  ],
+  "artifacts": {
+    "audit": "audit.tsv",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-evidence-audit",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T08:38:27.287154+00:00",
+    "finished_at": "2026-11-21T08:38:27.499285+00:00",
+    "elapsed_seconds": 0.2126,
+    "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\evidence_audit.py",
+    "entrypoint_sha256": "06cf28edeec353b55863316dc7323cd4c9e422cf7279790346d11a19056d754d",
+    "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+    "argv": [
+      "D:\\miniconda\\python.exe",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\evidence_audit.py",
+      "--input",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\stages\\omics-expression-query\\result.json",
+      "--output-dir",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\stages\\omics-evidence-audit"
+    ],
+    "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+    "python_version": "3.12.7"
+  }
+}

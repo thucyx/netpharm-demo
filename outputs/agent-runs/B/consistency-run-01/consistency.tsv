@@ -1,0 +1,7 @@
+input_target	gene_id	gene_symbol	classification	replicated_significance	significant_direction_conflict	studies_requested	studies_with_gene	studies_with_statistics	studies_with_direction	up_studies	down_studies	zero_reported_studies	significant_studies	direction_agreement	producer_skill
+IL17A	ENSG00000112115	IL17A	concordant_up	True	False	2	2	2	2	2	0	0	2	1.0	omics-validation
+IL6	ENSG00000136244	IL6	discordant	False	True	2	2	2	2	1	1	0	2	0.5	omics-validation
+FLG	ENSG00000143631	FLG	discordant	False	False	2	2	2	2	1	1	0	1	0.5	omics-validation
+ITGB1	ENSG00000150093	ITGB1	single_study	False	False	2	2	1	1	0	1	0	1		omics-validation
+CACNG3	ENSG00000006116	CACNG3	single_study	False	False	2	2	1	1	1	0	1	0		omics-validation
+GeneX			insufficient	False	False	2	0	0	0	0	0	0	0		omics-validation

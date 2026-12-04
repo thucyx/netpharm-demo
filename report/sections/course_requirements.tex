@@ -1,0 +1,15 @@
+\begin{table}[H]\centering\small
+\caption{作业 4 的要求与实现证据。基础验收与额外拓展分别列示。}\label{tab:req}
+\begin{tabularx}{\linewidth}{@{}P{36mm}YP{35mm}@{}}\toprule
+课程要求 & 实现与验收口径 & 证据位置 \\\midrule
+(1) 真实人类 bulk 数据；疾病名称/ID 匹配 & Expression Atlas 银屑病病例对照；名称、别名与 EFO ID 解析，限定数据覆盖 & 第~\ref{sec:studies}、\ref{sec:disease} 节 \\
+(2) 元数据、来源版本与离线目录 & 保存组织、分组、样本量、方向、发布统计量、原始文件与哈希 & 表~\ref{tab:six-studies}；附录~\ref{app:repro} \\
+(3) 条件筛选与异常返回 & 不放宽组织；多个候选提示选择，无适用数据返回 skipped & 表~\ref{tab:edge}、\ref{tab:luna} \\
+(4) 靶点标准化与统计语义 & 符号/Ensembl 映射；沿用全基因集校正 P；区分不显著、缺统计、无记录与歧义 & 第~\ref{sec:improve} 节；表~\ref{tab:status} \\
+(5) baseline 与一项改进 & 单研究查询为 baseline，独立研究方向复核为主要改进 & 第~\ref{sec:compare} 节 \\
+多组动态查询，每组核查前 10 项 & 三组各 10 个输入；单研究 30 行与双研究 60 行逐行核查 & 附录~\ref{app:audit} \\
+规范接口与 Skill 交付 & 三份课程文件、统一 result.json；SKILL.md、脚本及小型示例 & 表~\ref{tab:result}；主 Skill 目录 \\\midrule
+选做：表达矩阵分析 & 四项 GEO 矩阵，轻重分组及按患者/组织配对随访 & 第~\ref{sec:trend-method}、\ref{sec:trend-result} 节 \\
+额外验证与工程拓展 & 原程序 A/B 支持范围验证；Skill 消融、模型归档核查和可复现展示 & 第~\ref{sec:original-result}、\ref{sec:luna-paired} 节 \\\bottomrule
+\end{tabularx}
+\end{table}

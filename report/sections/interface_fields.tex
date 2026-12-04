@@ -1,0 +1,14 @@
+\begin{table}[H]\centering\small
+\caption{\code{result.json} 的字段。}\label{tab:result}
+\begin{tabularx}{\linewidth}{@{}P{24mm}Y@{}}\toprule
+字段 & 内容 \\\midrule
+\code{skill} & \code{omics-validation} \\
+\code{status} & \code{success} / \code{partial} / \code{error} / \code{skipped}（表~\ref{tab:status}） \\
+\code{summary} & 一句话结论；partial 时直接列出无记录、缺统计、歧义的输入，skipped 时说明当前覆盖范围 \\
+\code{data} & \code{candidates}（候选比较）、\code{selected}、\code{validation}（逐输入 × 逐比较长表）、\code{counts}；consistency 模式另有 \code{consistency}（逐基因跨研究判断） \\
+\code{evidence} & 每个比较的来源 URL、版本、下载时间、原始文件与标准化文件的 SHA-256、效应量定义、校正方法 \\
+\code{warnings} & 统计口径与研究局限（不重新校正、不合并 P、表达关联不等于因果等） \\
+\code{artifacts} & 四个输出文件的相对路径 \\
+\code{query}, \code{execution} & 原始查询；实际调用记录（额外字段） \\\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,4 @@
+case	input_targets	baseline_studies	replication_studies	baseline_mapped_unique_genes	baseline_significant_unique_genes	replication_mapped_unique_genes	replication_genes_with_two_directions	replication_concordant_unique_genes	replication_discordant_unique_genes	replication_significant_unique_genes	baseline_status	replication_status
+01_inflammation	10	1	2	10	10	10	10	9	1	9	success	success
+02_skin_barrier	10	1	2	9	8	9	7	6	1	4	partial	partial
+03_mapping_and_missing	10	1	2	7	2	7	4	4	0	2	partial	partial

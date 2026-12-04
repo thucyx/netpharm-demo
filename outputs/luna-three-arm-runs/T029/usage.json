@@ -1,0 +1,64 @@
+{
+  "checkpoints": [
+    {
+      "timestamp_utc": "2026-11-22T05:30:19.258Z",
+      "input_tokens": 26179,
+      "cached_input_tokens": 25856,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 235,
+      "reasoning_output_tokens": 22,
+      "total_tokens": 26414
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:30:26.531Z",
+      "input_tokens": 61459,
+      "cached_input_tokens": 51712,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 387,
+      "reasoning_output_tokens": 45,
+      "total_tokens": 61846
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:30:34.733Z",
+      "input_tokens": 98210,
+      "cached_input_tokens": 86784,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 590,
+      "reasoning_output_tokens": 67,
+      "total_tokens": 98800
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:30:43.544Z",
+      "input_tokens": 151480,
+      "cached_input_tokens": 123392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 825,
+      "reasoning_output_tokens": 80,
+      "total_tokens": 152305
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:30:53.208Z",
+      "input_tokens": 205229,
+      "cached_input_tokens": 176512,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1040,
+      "reasoning_output_tokens": 185,
+      "total_tokens": 206269
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:30:58.576Z",
+      "input_tokens": 259221,
+      "cached_input_tokens": 230144,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1254,
+      "reasoning_output_tokens": 243,
+      "total_tokens": 260475
+    }
+  ],
+  "task_complete": {
+    "started_at": 1795325410,
+    "completed_at": 1795325458,
+    "duration_ms": 48907,
+    "time_to_first_token_ms": 3538
+  }
+}

@@ -1,0 +1,67 @@
+test_ambiguous_symbol_not_arbitrarily_selected (test_baseline.BoundaryTests) ... ok
+test_corrupt_cache_rejected (test_baseline.BoundaryTests) ... ok
+test_disease_ambiguity (test_baseline.BoundaryTests) ... ok
+test_duplicate_gene_id_rejected (test_baseline.BoundaryTests) ... ok
+test_explicit_id_resolves_ambiguous_symbol (test_baseline.BoundaryTests) ... ok
+test_invalid_query (test_baseline.BoundaryTests) ... ok
+test_invalid_statistics_rejected (test_baseline.BoundaryTests) ... ok
+test_missing_cache_rejected (test_baseline.BoundaryTests) ... ok
+test_missing_is_not_nonsignificance (test_baseline.BoundaryTests) ... ok
+test_multiple_comparisons_require_selection (test_baseline.BoundaryTests) ... ok
+test_no_matching_data (test_baseline.BoundaryTests) ... ok
+test_normalization_preserves_order_and_marks_duplicates (test_baseline.BoundaryTests) ... ok
+test_p_value_not_recomputed_for_target_subset (test_baseline.BoundaryTests) ... ok
+test_path_escape_rejected (test_baseline.BoundaryTests) ... ok
+test_raw_p_not_mislabelled_adjusted (test_baseline.BoundaryTests) ... ok
+test_significance_boundary_and_direction (test_baseline.BoundaryTests) ... ok
+test_species_and_tissue_aliases (test_baseline.BoundaryTests) ... ok
+test_cli_errors_produce_four_outputs (test_baseline.RealDataTests) ... ok
+test_cli_utf8_target_file_and_paths_with_spaces (test_baseline.RealDataTests) ... ok
+test_verified_real_values_and_metadata_offline (test_baseline.RealDataTests) ... ok
+test_ambiguous_microarray_measurements_are_not_cherry_picked (test_consistency.ConsistencyReferenceTests) ... ok
+test_default_baseline_excludes_microarray (test_consistency.ConsistencyReferenceTests) ... ok
+test_different_comparison_conditions_return_no_combined_evidence (test_consistency.ConsistencyReferenceTests) ... ok
+test_invalid_selection_does_not_silently_expand_study_scope (test_consistency.ConsistencyReferenceTests) ... ok
+test_reference_matrix_keeps_direction_missingness_and_significance_distinct (test_consistency.ConsistencyReferenceTests) ... ok
+test_repeated_input_does_not_inflate_gene_or_replication_counts (test_consistency.ConsistencyReferenceTests) ... ok
+test_same_study_cannot_be_counted_twice (test_consistency.ConsistencyReferenceTests) ... ok
+test_single_selected_study_never_counts_as_replication (test_consistency.ConsistencyReferenceTests) ... ok
+test_source_effects_and_p_values_remain_separate (test_consistency.ConsistencyReferenceTests) ... ok
+test_symbol_with_different_gene_ids_cannot_replicate (test_consistency.ConsistencyReferenceTests) ... ok
+test_third_observed_opposite_direction_blocks_replication (test_consistency.ConsistencyReferenceTests) ... ok
+test_unregistered_independence_is_rejected (test_consistency.ConsistencyReferenceTests) ... ok
+test_choose_array_from_list (test_host_workflow.HostWorkflowTests) ... ok
+test_pipeline_cannot_widen_explicit_selection (test_host_workflow.HostWorkflowTests) ... ok
+test_studies_rejects_targets_in_json (test_host_workflow.HostWorkflowTests) ... ok
+test_case_control_orientation_cannot_be_silently_reversed (test_replication_atlas.ReplicationAdapterBoundaryTests) ... ok
+test_does_not_choose_largest_effect_or_smallest_p_probe (test_replication_atlas.ReplicationAdapterBoundaryTests) ... ok
+test_rebuild_preserves_baseline_and_rejects_corrupt_cache (test_replication_atlas.ReplicationAdapterBoundaryTests) ... ok
+test_shared_probe_excludes_all_affected_genes (test_replication_atlas.ReplicationAdapterBoundaryTests) ... ok
+test_disease_and_healthy_samples_and_known_direction_conflict (test_replication_atlas.ReplicationSourceAuditTests) ... ok
+test_every_retained_value_and_probe_match_its_original_source_line (test_replication_atlas.ReplicationSourceAuditTests) ... ok
+test_excluded_genes_remain_auditable_and_are_not_in_retained_results (test_replication_atlas.ReplicationSourceAuditTests) ... ok
+test_analysis_denominator_and_conflict_strength (test_research_tasks.ResearchTaskTests) ... ok
+test_analysis_rejects_modified_source_value (test_research_tasks.ResearchTaskTests) ... ok
+test_metadata_search_does_not_require_placeholder_gene (test_research_tasks.ResearchTaskTests) ... ok
+test_multiple_candidates_require_selection (test_research_tasks.ResearchTaskTests) ... ok
+test_unsupported_tissue_stays_unsupported (test_research_tasks.ResearchTaskTests) ... ok
+test_empty_cache_is_not_reported_as_absent_target (test_review.DeliveryReviewTests)
+Header-only data cannot substantiate 'not_in_result', even if its hash matches. ... ok
+test_entire_normalized_table_preserves_published_values (test_review.DeliveryReviewTests)
+Full-table transform audit uses the bundled official source, no significance recomputation. ... ok
+test_incomplete_catalog_metadata_returns_structured_error (test_review.DeliveryReviewTests)
+A damaged custom catalog must not crash halfway through report generation. ... ok
+test_raw_and_normalized_files_are_checked_independently (test_review.DeliveryReviewTests) ... ok
+test_relocated_skill_runs_outside_project_cwd (test_review.DeliveryReviewTests)
+Data lookup must follow the script location, including non-ASCII and space paths. ... ok
+test_duplicate_study_cannot_inflate_replication (test_scientific_stages.ScientificStageContracts) ... ok
+test_multiple_studies_require_explicit_selection (test_scientific_stages.ScientificStageContracts) ... ok
+test_normalization_preserves_duplicates_version_and_missing (test_scientific_stages.ScientificStageContracts) ... ok
+test_raw_source_audit_detects_changed_effect (test_scientific_stages.ScientificStageContracts) ... ok
+test_replication_separates_significant_conflict_from_nonsignificant_opposite (test_scientific_stages.ScientificStageContracts) ... ok
+test_unsupported_tissue_never_relaxes_selection (test_scientific_stages.ScientificStageContracts) ... ok
+
+----------------------------------------------------------------------
+Ran 58 tests in 9.083s
+
+OK

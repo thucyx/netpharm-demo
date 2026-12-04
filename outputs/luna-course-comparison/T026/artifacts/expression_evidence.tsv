@@ -1,0 +1,9 @@
+gene	comparison_id	log2FC	adjusted_P	direction	significance_status	source_file	source_row
+IL17A	E-GEOD-54456:g2_g1	6.7	7.62148851589926e-131	up	significant (adjusted P <= 0.05)	data/raw/E-GEOD-54456-analytics.tsv	4003
+IL17A	E-GEOD-14905:g3_g1	0.9	0.000116888390863801	up	significant (adjusted P <= 0.05)	data/raw/E-GEOD-14905_A-AFFY-44-analytics.tsv	3821
+IL6	E-GEOD-54456:g2_g1	2.6	2.19271784286804e-36	up	significant (adjusted P <= 0.05)	data/raw/E-GEOD-54456-analytics.tsv	7247
+IL6	E-GEOD-14905:g3_g1	-1.3	0.000871911796266178	down	significant (adjusted P <= 0.05)	data/raw/E-GEOD-14905_A-AFFY-44-analytics.tsv	6851
+CACNG3	E-GEOD-54456:g2_g1	0.1	NA	up	adjusted P missing; significance not determinable	data/raw/E-GEOD-54456-analytics.tsv	125
+CACNG3	E-GEOD-14905:g3_g1	0	0.367088794328598	no change (reported log2FC 0)	not significant (adjusted P > 0.05)	data/raw/E-GEOD-14905_A-AFFY-44-analytics.tsv	118
+GeneX	E-GEOD-54456:g2_g1	NA	NA	NA	gene not found in source table	data/raw/E-GEOD-54456-analytics.tsv	
+GeneX	E-GEOD-14905:g3_g1	NA	NA	NA	gene not found in source table	data/raw/E-GEOD-14905_A-AFFY-44-analytics.tsv	

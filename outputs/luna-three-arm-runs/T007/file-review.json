@@ -1,0 +1,6 @@
+{
+  "status": "incomplete",
+  "note": "正确标记 skipped，报告明确牙龈和 IL6，未返回表达数据。空 comparisons.tsv 的表头中 organization 未能唯一表示解剖组织，亦无 tissue 或含组织的分组取值；其余同义字段与相对路径可解释。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

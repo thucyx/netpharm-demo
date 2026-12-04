@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "test_count": 77,
+  "offline_reproduction": "passed",
+  "treatment_queries_recomputed": 6,
+  "archived_original_calls_verified": 12,
+  "archive_and_data_files_unchanged": 919,
+  "shared_numbers_source": "tools/evidence_summary.py",
+  "pdf_pages": 15,
+  "pdf_visual_review": "All 15 pages rendered and reviewed as contact sheet; adjusted equation page checked at higher resolution; no overfull boxes, missing characters or undefined references",
+  "specified_figure_identical": true,
+  "formal_machine_path_matches": 0,
+  "showcase_interactive_views_checked": 30,
+  "showcase_relative_links_checked": 81,
+  "browser_visual_review": "not performed: file protocol denied by browser URL policy",
+  "no_downloads": true,
+  "model_calls": 0,
+  "files": {
+    "report/report.pdf": "a61e1de45a2e09f0087003bd4c5b5bce6f23ce79aa915993631b19350febf302",
+    "report/report.tex": "d5d1398ca0a25ebec2f09ea3010a0b67af0568e0717667a83c8652688630df5b",
+    "outputs/showcase/index.html": "3724e8688bd3715cda1043a8b469d7fb00e51fc002b2fbcabc57d538e3d7a4a3",
+    "report/figures/cross-study-evidence.pdf": "b6d9a892a33f64092ef5ba9f60ad74e4f874227d048c0ad3d44618bf7dbea82f",
+    "report/figures/integrated-main.pdf": "02effef6c2a8219286d7f0a852044ba3e0e7b6a22bd37eed83f15a00d4edca81"
+  },
+  "main_figure_layout": "single integrated portrait figure, A–G, no continued figure",
+  "paper_layout": "Two-column main text and references; full-width abstracts and long-table appendices; mixed single-column and spanning floats"
+}

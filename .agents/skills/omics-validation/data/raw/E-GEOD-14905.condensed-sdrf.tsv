@@ -1,0 +1,574 @@
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	characteristic	individual	1
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-1	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	characteristic	individual	10
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-10	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	characteristic	individual	11
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-11	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	characteristic	individual	12
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-12	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	characteristic	individual	13
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-13	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	characteristic	individual	14
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-14	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	characteristic	individual	15
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-15	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	characteristic	individual	16
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-16	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	characteristic	individual	17
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-17	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	characteristic	individual	18
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-18	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	characteristic	individual	19
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-19	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	characteristic	individual	2
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-2	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	characteristic	individual	20
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-20	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	characteristic	individual	21
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-21	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	characteristic	individual	22
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-22	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	characteristic	individual	23
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-23	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	characteristic	individual	24
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-24	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	characteristic	individual	25
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-25	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	characteristic	individual	26
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-26	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	characteristic	individual	27
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-27	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	characteristic	individual	28
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-28	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	characteristic	individual	29
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-29	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	characteristic	individual	3
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-3	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	characteristic	individual	30
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-30	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	characteristic	individual	31
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-31	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	characteristic	individual	32
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-32	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	characteristic	individual	33
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-33	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	characteristic	individual	4
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-4	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	characteristic	individual	5
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-5	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	characteristic	individual	6
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-6	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	characteristic	individual	7
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-7	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	characteristic	individual	8
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-8	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	characteristic	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	characteristic	individual	9
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	factor	clinical information	lesional
+E-GEOD-14905	A-AFFY-44	Lesion Skin, LS-9	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	characteristic	individual	1
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-1	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	characteristic	individual	10
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-10	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	characteristic	individual	11
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-11	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	characteristic	individual	12
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-12	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	characteristic	individual	13
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-13	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	characteristic	individual	14
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-14	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	characteristic	individual	15
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-15	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	characteristic	individual	16
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-16	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	characteristic	individual	17
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-17	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	characteristic	individual	18
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-18	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	characteristic	individual	19
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-19	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	characteristic	individual	2
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-2	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	characteristic	individual	20
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-20	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	characteristic	individual	21
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-21	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	characteristic	individual	3
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-3	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	characteristic	individual	4
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-4	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	characteristic	individual	5
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-5	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	characteristic	individual	6
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-6	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	characteristic	individual	7
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-7	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	characteristic	individual	8
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-8	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	characteristic	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	characteristic	individual	9
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Normal Skin, Normal-9	factor	disease	normal	http://purl.obolibrary.org/obo/PATO_0000461
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	characteristic	individual	1
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-1	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	characteristic	individual	11
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-11	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	characteristic	individual	12
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-12	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	characteristic	individual	13
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-13	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	characteristic	individual	14
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-14	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	characteristic	individual	16
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-16	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	characteristic	individual	17
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-17	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	characteristic	individual	18
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-18	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	characteristic	individual	19
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-19	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	characteristic	individual	2
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-2	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	characteristic	individual	20
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-20	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	characteristic	individual	21
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-21	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	characteristic	individual	22
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-22	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	characteristic	individual	23
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-23	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	characteristic	individual	24
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-24	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	characteristic	individual	25
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-25	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	characteristic	individual	26
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-26	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	characteristic	individual	27
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-27	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	characteristic	individual	28
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-28	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	characteristic	individual	29
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-29	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	characteristic	individual	3
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-3	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	characteristic	individual	30
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-30	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	characteristic	individual	4
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-4	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	characteristic	individual	5
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-5	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	characteristic	individual	6
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-6	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	characteristic	individual	7
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-7	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	characteristic	individual	8
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-8	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	characteristic	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	characteristic	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	characteristic	individual	9
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	characteristic	organism	Homo sapiens	http://purl.obolibrary.org/obo/NCBITaxon_9606
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	characteristic	organism part	skin	http://purl.obolibrary.org/obo/UBERON_0000014
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	factor	clinical information	non-lesional
+E-GEOD-14905	A-AFFY-44	Uninvolved Skin, NS-9	factor	disease	psoriasis	http://www.ebi.ac.uk/efo/EFO_0000676

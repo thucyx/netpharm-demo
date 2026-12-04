@@ -1,0 +1,7 @@
+interface:
+  display_name: "组学表达证据验证"
+  short_description: "查询候选靶点在疾病组织公开转录组比较中的表达变化，并可用第二项独立研究复核方向"
+  default_prompt: "使用 $omics-validation 查询 IL17A、IL6、FLG、GeneX 在银屑病皮肤中的表达证据，并用独立研究复核方向。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#428DBB"

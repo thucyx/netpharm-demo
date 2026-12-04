@@ -1,0 +1,6 @@
+{
+  "disease": "银屑病",
+  "tissue": "皮肤",
+  "species": "human",
+  "targets": ["IL17A", "TNF", "IL6", "STAT3", "IL23A", "IL23R", "CXCL8", "CCL20", "S100A8", "S100A9"]
+}

@@ -1,0 +1,98 @@
+{
+  "original_sha256": {
+    "run.py": "b2989ac0831c3d772e7d5b50f645418b2e9aed573210a14e6d8709ce27816874",
+    "omics_baseline\\__init__.py": "8eaf9ee788a4834959cd68eb9639f2d1eb78697a3c36790b96c9eb51b8b7e60b",
+    "omics_baseline\\atlas.py": "33a622688b43a969c573f0d16bc9d977378147699a497930a034f881bced8de2",
+    "omics_baseline\\cli.py": "723f19d1788c2172c3424c8a11e9c74b600cd94dc52101b12cd6ca4e402adada",
+    "omics_baseline\\query.py": "165e0d1d091e6938683a40749c43cfc879af4b1d1cd34b394a497bb181dab3e2",
+    "omics_baseline\\report.py": "4297519605b8b8420d193e6435b774085e0ff7d00daaa7b6ece3a69eb7598760",
+    "omics_baseline\\storage.py": "167409e0fa1011a3a038d2938e3a1746fba49415868a1ffbb0f840653584887a",
+    "data\\catalog.json": "deac2c9508c3b8fb28522af3e408ebd777ac04352c441e58b55da94387763782"
+  },
+  "results": [
+    {
+      "arm": "A",
+      "task": "ra",
+      "status": "skipped",
+      "summary": "本地限定目录没有覆盖此疾病。",
+      "rows": 0
+    },
+    {
+      "arm": "B",
+      "task": "ra",
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+      "rows": 0
+    },
+    {
+      "arm": "A",
+      "task": "cd_colon",
+      "status": "skipped",
+      "summary": "本地限定目录没有覆盖此疾病。",
+      "rows": 0
+    },
+    {
+      "arm": "B",
+      "task": "cd_colon",
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+      "rows": 0
+    },
+    {
+      "arm": "A",
+      "task": "cd_ileum",
+      "status": "skipped",
+      "summary": "本地限定目录没有覆盖此疾病。",
+      "rows": 0
+    },
+    {
+      "arm": "B",
+      "task": "cd_ileum",
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+      "rows": 0
+    },
+    {
+      "arm": "A",
+      "task": "uc",
+      "status": "skipped",
+      "summary": "本地限定目录没有覆盖此疾病。",
+      "rows": 0
+    },
+    {
+      "arm": "B",
+      "task": "uc",
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+      "rows": 0
+    },
+    {
+      "arm": "A",
+      "task": "ps_severity",
+      "status": "partial",
+      "summary": "在 E-GEOD-54456:g2_g1 查询 4 个输入，映射到 3 个不同基因。",
+      "rows": 4
+    },
+    {
+      "arm": "B",
+      "task": "ps_severity",
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+      "rows": 0
+    },
+    {
+      "arm": "A",
+      "task": "ps_followup",
+      "status": "partial",
+      "summary": "在 E-GEOD-54456:g2_g1 查询 4 个输入，映射到 3 个不同基因。",
+      "rows": 4
+    },
+    {
+      "arm": "B",
+      "task": "ps_followup",
+      "status": "skipped",
+      "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+      "rows": 0
+    }
+  ]
+}

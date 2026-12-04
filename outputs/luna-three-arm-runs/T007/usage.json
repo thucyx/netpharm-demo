@@ -1,0 +1,82 @@
+{
+  "checkpoints": [
+    {
+      "timestamp_utc": "2026-11-22T05:18:08.637Z",
+      "input_tokens": 26179,
+      "cached_input_tokens": 25856,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 90,
+      "reasoning_output_tokens": 9,
+      "total_tokens": 26269
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:18:14.284Z",
+      "input_tokens": 52882,
+      "cached_input_tokens": 51840,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 192,
+      "reasoning_output_tokens": 19,
+      "total_tokens": 53074
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:18:19.282Z",
+      "input_tokens": 80951,
+      "cached_input_tokens": 78336,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 311,
+      "reasoning_output_tokens": 31,
+      "total_tokens": 81262
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:18:27.197Z",
+      "input_tokens": 113124,
+      "cached_input_tokens": 106240,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 562,
+      "reasoning_output_tokens": 104,
+      "total_tokens": 113686
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:18:35.499Z",
+      "input_tokens": 145892,
+      "cached_input_tokens": 138240,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 769,
+      "reasoning_output_tokens": 124,
+      "total_tokens": 146661
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:18:56.275Z",
+      "input_tokens": 179052,
+      "cached_input_tokens": 170880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1845,
+      "reasoning_output_tokens": 180,
+      "total_tokens": 180897
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:19:02.000Z",
+      "input_tokens": 213312,
+      "cached_input_tokens": 203904,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1960,
+      "reasoning_output_tokens": 190,
+      "total_tokens": 215272
+    },
+    {
+      "timestamp_utc": "2026-11-22T05:19:05.936Z",
+      "input_tokens": 247790,
+      "cached_input_tokens": 237952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2099,
+      "reasoning_output_tokens": 205,
+      "total_tokens": 249889
+    }
+  ],
+  "task_complete": {
+    "started_at": 1795324681,
+    "completed_at": 1795324746,
+    "duration_ms": 64795,
+    "time_to_first_token_ms": 3947
+  }
+}

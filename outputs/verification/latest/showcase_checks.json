@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "method": "Node built-ins: script syntax, vm control rendering, SVG/data and local-link checks",
+  "browser_rendering_verified": false,
+  "page": "outputs/showcase/index.html",
+  "page_sha256": "55932792f358b827b8a6dca40044546ddb11c643566e82ed2b97bd7a996aaccd",
+  "script_syntax_checks": 2,
+  "machine_absolute_path_matches": 0,
+  "tested_views": 30,
+  "task_count": 6,
+  "trajectory_weeks": [
+    1,
+    2,
+    4,
+    12
+  ],
+  "svg_x_spacing_ratios": [
+    1,
+    1.9999999999999993,
+    7.999999999999997
+  ],
+  "week4_paired_patients": 14,
+  "window_4_to_6_preserved": true,
+  "missing_not_zero": true,
+  "measured_zero_plotted": true,
+  "theme_toggle": true,
+  "reduced_motion_guard": true,
+  "mobile_svg_min_width": 500,
+  "relative_link_targets_checked": 81,
+  "all_view_details": [
+    {
+      "task": "ra",
+      "gene": "IL17A",
+      "probe": "208402_at"
+    },
+    {
+      "task": "ra",
+      "gene": "IL17A",
+      "probe": "216876_s_at"
+    },
+    {
+      "task": "ra",
+      "gene": "IL6",
+      "probe": "205207_at"
+    },
+    {
+      "task": "ra",
+      "gene": "CACNG3",
+      "probe": "206384_at"
+    },
+    {
+      "task": "ra",
+      "gene": "GENEX",
+      "probe": null
+    },
+    {
+      "task": "cd_colon",
+      "gene": "IL17A",
+      "probe": "208402_at"
+    },
+    {
+      "task": "cd_colon",
+      "gene": "IL17A",
+      "probe": "216876_s_at"
+    },
+    {
+      "task": "cd_colon",
+      "gene": "IL6",
+      "probe": "205207_at"
+    },
+    {
+      "task": "cd_colon",
+      "gene": "CACNG3",
+      "probe": "206384_at"
+    },
+    {
+      "task": "cd_colon",
+      "gene": "GENEX",
+      "probe": null
+    },
+    {
+      "task": "cd_ileum",
+      "gene": "IL17A",
+      "probe": "208402_at"
+    },
+    {
+      "task": "cd_ileum",
+      "gene": "IL17A",
+      "probe": "216876_s_at"
+    },
+    {
+      "task": "cd_ileum",
+      "gene": "IL6",
+      "probe": "205207_at"
+    },
+    {
+      "task": "cd_ileum",
+      "gene": "CACNG3",
+      "probe": "206384_at"
+    },
+    {
+      "task": "cd_ileum",
+      "gene": "GENEX",
+      "probe": null
+    },
+    {
+      "task": "uc",
+      "gene": "IL17A",
+      "probe": "208402_at"
+    },
+    {
+      "task": "uc",
+      "gene": "IL17A",
+      "probe": "216876_s_at"
+    },
+    {
+      "task": "uc",
+      "gene": "IL6",
+      "probe": "205207_at"
+    },
+    {
+      "task": "uc",
+      "gene": "CACNG3",
+      "probe": "206384_at"
+    },
+    {
+      "task": "uc",
+      "gene": "GENEX",
+      "probe": null
+    },
+    {
+      "task": "ps_severity",
+      "gene": "IL17A",
+      "probe": "208402_at"
+    },
+    {
+      "task": "ps_severity",
+      "gene": "IL17A",
+      "probe": "216876_s_at"
+    },
+    {
+      "task": "ps_severity",
+      "gene": "IL6",
+      "probe": "205207_at"
+    },
+    {
+      "task": "ps_severity",
+      "gene": "CACNG3",
+      "probe": "206384_at"
+    },
+    {
+      "task": "ps_severity",
+      "gene": "GENEX",
+      "probe": null
+    },
+    {
+      "task": "ps_followup",
+      "gene": "IL17A",
+      "probe": "208402_at"
+    },
+    {
+      "task": "ps_followup",
+      "gene": "IL17A",
+      "probe": "216876_s_at"
+    },
+    {
+      "task": "ps_followup",
+      "gene": "IL6",
+      "probe": "205207_at"
+    },
+    {
+      "task": "ps_followup",
+      "gene": "CACNG3",
+      "probe": "206384_at"
+    },
+    {
+      "task": "ps_followup",
+      "gene": "GENEX",
+      "probe": null
+    }
+  ]
+}

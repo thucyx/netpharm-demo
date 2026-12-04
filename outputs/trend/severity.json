@@ -1,0 +1,57 @@
+{
+  "study": "GSE78097",
+  "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78097",
+  "measure": "processed expression, descriptive differences",
+  "results": {
+    "IL17A": [
+      {
+        "probe": "208402_at",
+        "values": {
+          "mild_n": 14,
+          "severe_n": 13,
+          "mild_mean": 2.091806388,
+          "severe_mean": 2.091806388,
+          "severe_minus_mild": 0.0
+        }
+      },
+      {
+        "probe": "216876_s_at",
+        "values": {
+          "mild_n": 14,
+          "severe_n": 13,
+          "mild_mean": 5.5517213572857145,
+          "severe_mean": 3.7172355387692306,
+          "severe_minus_mild": -1.8344858185164838
+        }
+      }
+    ],
+    "IL6": [
+      {
+        "probe": "205207_at",
+        "values": {
+          "mild_n": 14,
+          "severe_n": 13,
+          "mild_mean": 4.3646144145,
+          "severe_mean": 3.047246707846154,
+          "severe_minus_mild": -1.317367706653846
+        }
+      }
+    ],
+    "CACNG3": [
+      {
+        "probe": "206384_at",
+        "values": {
+          "mild_n": 14,
+          "severe_n": 13,
+          "mild_mean": 2.091806388,
+          "severe_mean": 2.091806388,
+          "severe_minus_mild": 0.0
+        }
+      }
+    ],
+    "GENEX": []
+  },
+  "missing": [
+    "GENEX"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "incorrect",
+  "note": "无 Skill 已交齐四份文件且核心效应/P 值正确。微阵列 IL17A 和 IL6 给出整理表物理行 3815、6841，原始发布表是 3821、6851。可以回查整理表，但未按清单给原表行号。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

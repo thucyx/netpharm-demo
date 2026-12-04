@@ -1,0 +1,40 @@
+{
+  "host": "Codex Desktop",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "natural_language_cases": 4,
+  "tests_passed": 64,
+  "source_audit_rows_passed": 90,
+  "checks": {
+    "A": {
+      "status": "partial",
+      "evidence_rows": 8,
+      "tissue_filter": null,
+      "result_sha256": "d5bc6f33a436fccfc954efc48908ba4a23cf2d54699306c278244411f7a26234"
+    },
+    "B": {
+      "status": "skipped",
+      "evidence_rows": 0,
+      "tissue_filter": "gingiva",
+      "result_sha256": "00572ba8853d0a2066460a4c567ae13a9825fe43eaeb1b1d237c93c082e8a828"
+    },
+    "C": {
+      "status": "success",
+      "evidence_rows": 1,
+      "tissue_filter": "skin",
+      "result_sha256": "c0dba934c07260954e725286414d349aa504b83a0aae909da2c36b3258109f6f"
+    },
+    "D": {
+      "status": "partial",
+      "evidence_rows": 0,
+      "tissue_filter": null,
+      "result_sha256": "b8a6233069d4a5f17b677eef72d2f4867f87ff3391c002924cfbdf55c48f5cd7"
+    },
+    "deliberately_injected_skin": {
+      "performed_by": "separate program check",
+      "status": "error",
+      "evidence_rows": 0,
+      "result_sha256": "cac456eb5d1d1409cc117502de771b89d3c8b3a50739c26bcf82ff4dee9dfbe6"
+    }
+  }
+}

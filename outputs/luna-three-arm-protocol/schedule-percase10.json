@@ -1,0 +1,1236 @@
+{
+  "schema_version": 1,
+  "design": "percase10",
+  "seed": 20261122,
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "status": "planned",
+  "per_condition_case_counts": {
+    "A": 10,
+    "B": 10,
+    "C": 10,
+    "D": 10
+  },
+  "block_count": 40,
+  "run_count": 120,
+  "balance": {
+    "overall": {
+      "with_skill": [
+        13,
+        13,
+        14
+      ],
+      "without_skill": [
+        14,
+        13,
+        13
+      ],
+      "without_skill_checklist": [
+        13,
+        14,
+        13
+      ]
+    },
+    "A": {
+      "with_skill": [
+        3,
+        3,
+        4
+      ],
+      "without_skill": [
+        4,
+        3,
+        3
+      ],
+      "without_skill_checklist": [
+        3,
+        4,
+        3
+      ]
+    },
+    "B": {
+      "with_skill": [
+        3,
+        4,
+        3
+      ],
+      "without_skill": [
+        3,
+        3,
+        4
+      ],
+      "without_skill_checklist": [
+        4,
+        3,
+        3
+      ]
+    },
+    "C": {
+      "with_skill": [
+        4,
+        3,
+        3
+      ],
+      "without_skill": [
+        3,
+        4,
+        3
+      ],
+      "without_skill_checklist": [
+        3,
+        3,
+        4
+      ]
+    },
+    "D": {
+      "with_skill": [
+        3,
+        3,
+        4
+      ],
+      "without_skill": [
+        4,
+        3,
+        3
+      ],
+      "without_skill_checklist": [
+        3,
+        4,
+        3
+      ]
+    }
+  },
+  "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+  "data_manifest_sha256": "7ca017c8145f5daf080f2450c3f19b352447355d8b9c0e20fd94887242c007dd",
+  "data_files": {
+    "catalog.json": "deac2c9508c3b8fb28522af3e408ebd777ac04352c441e58b55da94387763782",
+    "catalog_replication.json": "67d275a77b41e29919fea33351bb2c36d134a065054dcb5d35a97e9bb0b8e318",
+    "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626",
+    "E-GEOD-14905_g3_g1_excluded_measurements.json": "5abc6c60099f9c4977c435ba38d4e1077832d88c80d9bdd48f47f4a4c4c0e1db",
+    "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+    "raw/atlas-faq-replication.html": "62a3db592509edebc8eb62824e6f9b417a5ae3d9f6b467c2ea6d8272a38c1aad",
+    "raw/E-GEOD-14905-analysis-methods.tsv": "c23ac0efb5d369bf20052e91728f8906d8b42bae33954cb2f393926ff499f564",
+    "raw/E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+    "raw/E-GEOD-14905.condensed-sdrf.tsv": "17fcc3c77fd24980cdf3a4fdbfeb685a68daebc661c73d1274c800d697392717",
+    "raw/E-GEOD-14905.idf.txt": "3fb224daf77d3360115ce42c1f496d92f10f4b59df914b416c38e7cca9c01bc8",
+    "raw/E-GEOD-14905.sdrf.txt": "8119fb6ba3a923da9234dda6a3dbadd139af466c6373eea4422e66d5de13f623",
+    "raw/E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+    "raw/E-GEOD-54456-analysis-methods.tsv": "8c892dc08f4f5f5bb66d7a3a8104a5508a1724700055be64f118a559252c9a63",
+    "raw/E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+    "raw/E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+    "raw/E-GEOD-54456.condensed-sdrf.tsv": "ff356e82f254e39a256201a8c80e668c9407db77b2a57fd9093dff3289629129",
+    "raw/E-GEOD-54456.idf.txt": "cfa798d8fd976a5ca036457337b20bc77155f243847cea7e2edad9fed7da642b",
+    "raw/E-GEOD-54456.sdrf.txt": "62b8f1b04098d4bf4816f92add69b51ca6d8daec8657353e5f53a43a8c629e49",
+    "raw/GSE14905-series.txt": "58819a3daa93a60e7465552a13388bd6d679f771b3d9f84cb98dcbddd17ab7a3",
+    "raw/GSE54456-series.txt": "2aa89223e4fe23555dbda8d5f55e8ac74244483833acf2dedd6d11f3c57f3c12",
+    "raw/manifest.json": "618aad700d010ec1e95e50e849c95cb023beba567fded9618dc42d2914a52846",
+    "raw/manifest_replication.json": "a847c209e4dda2ad38af38e1c5b327744934b04c17cddfc24a3cde4672d20c8d"
+  },
+  "skill_resources": {
+    "agents/openai.yaml": "6fc3e8b30631b04c455f3be301a9fd5b57a709eaf99e20d3fe95dbfe19a92f10",
+    "assets/icon.svg": "63298557146e787a0a7f5ed09924d8bbec2f9feeb132732ce37912c9e16b9dde",
+    "omics_baseline/__init__.py": "8eaf9ee788a4834959cd68eb9639f2d1eb78697a3c36790b96c9eb51b8b7e60b",
+    "omics_baseline/atlas.py": "33a622688b43a969c573f0d16bc9d977378147699a497930a034f881bced8de2",
+    "omics_baseline/cli.py": "33b13624ed3306b75a530a82729613ed0deeeb1cfa7d4ed48667d97d6e0486de",
+    "omics_baseline/consistency.py": "4e64242ff065c07da2f7bc285f80630183f132211b259de0f742846dc48f9eae",
+    "omics_baseline/query.py": "0fd8b1c92cf5dc949f9b96387feb266159ea95376e7a0312f15ff85132090468",
+    "omics_baseline/replication_atlas.py": "8d90df632b10c0159de03f897b71a05869c6c5e1e39891343e7c361ab3278ebf",
+    "omics_baseline/report.py": "93a36b422bbac580ae7d19a3d2d03d7c8766e826913e9e6f5890b8d2ac7b6644",
+    "omics_baseline/request_tissue.py": "0cfab268d3bce234c4f487a6caa828769874f0da0eac6d112aeb1ee7c3d3dd2e",
+    "omics_baseline/storage.py": "167409e0fa1011a3a038d2938e3a1746fba49415868a1ffbb0f840653584887a",
+    "references/interface.md": "588d271ac70acd27e36d0427cc3aaf545bff02810de462bbc48c72fb6d9d1faa",
+    "references/maintenance.md": "140fa14011058b66dd360a66a4e467dcb36fc10c671d3291acbea4b5b89b9bee",
+    "references/replication-source-selection.md": "f67c83ba34c161f91f1de5c2bcab93fc3d76e9539731834007da141cbaecd3e8",
+    "research_workflow.py": "e8f263281e12f4e6cc16d888c03a0611ef7875f9da5786995ee45766b191da51",
+    "science_tools.py": "d91c87cfad43fc215bcb147d4c38e15b13eb313f0b411012293e1377aeb01ca5",
+    "scripts/run.py": "9e80b7b77f6f9b50acf7c1fe4493d9c1e0f3af4b7d1a019b1f09f3574bc012cd",
+    "scripts/stages/evidence_audit.py": "06cf28edeec353b55863316dc7323cd4c9e422cf7279790346d11a19056d754d",
+    "scripts/stages/expression_query.py": "e4e7bc2c0b193d3814098de6d8e1626d77c5c07bba5bcdd3d3a6746e74acad06",
+    "scripts/stages/gene_normalization.py": "a46e5de1e564f81f51bdfbaf35394e94987b4a41965f2e977c1312d5d3445ff2",
+    "scripts/stages/replication_check.py": "440b50fb78cd159362d7aa981f4e4561ec6852e0d634d49b2cf58f03370b8307",
+    "scripts/stages/study_selection.py": "a8d9b1157b6c0675443bcd42d65a424740fb4997ede53bf117f090d914f63b15",
+    "SKILL.md": "a941b67542a80bcfe551c0d987d7aa111f8dc40c626782701fdc154d25f3af51"
+  },
+  "runs": [
+    {
+      "run_id": "P001",
+      "block_id": "P-B01",
+      "case": "B",
+      "repeat": 1,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P002",
+      "block_id": "P-B01",
+      "case": "B",
+      "repeat": 1,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P003",
+      "block_id": "P-B01",
+      "case": "B",
+      "repeat": 1,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P004",
+      "block_id": "P-B02",
+      "case": "D",
+      "repeat": 1,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P005",
+      "block_id": "P-B02",
+      "case": "D",
+      "repeat": 1,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P006",
+      "block_id": "P-B02",
+      "case": "D",
+      "repeat": 1,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P007",
+      "block_id": "P-B03",
+      "case": "C",
+      "repeat": 1,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P008",
+      "block_id": "P-B03",
+      "case": "C",
+      "repeat": 1,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P009",
+      "block_id": "P-B03",
+      "case": "C",
+      "repeat": 1,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P010",
+      "block_id": "P-B04",
+      "case": "A",
+      "repeat": 1,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P011",
+      "block_id": "P-B04",
+      "case": "A",
+      "repeat": 1,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P012",
+      "block_id": "P-B04",
+      "case": "A",
+      "repeat": 1,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P013",
+      "block_id": "P-B05",
+      "case": "B",
+      "repeat": 2,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P014",
+      "block_id": "P-B05",
+      "case": "B",
+      "repeat": 2,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P015",
+      "block_id": "P-B05",
+      "case": "B",
+      "repeat": 2,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P016",
+      "block_id": "P-B06",
+      "case": "D",
+      "repeat": 2,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P017",
+      "block_id": "P-B06",
+      "case": "D",
+      "repeat": 2,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P018",
+      "block_id": "P-B06",
+      "case": "D",
+      "repeat": 2,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P019",
+      "block_id": "P-B07",
+      "case": "A",
+      "repeat": 2,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P020",
+      "block_id": "P-B07",
+      "case": "A",
+      "repeat": 2,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P021",
+      "block_id": "P-B07",
+      "case": "A",
+      "repeat": 2,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P022",
+      "block_id": "P-B08",
+      "case": "C",
+      "repeat": 2,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P023",
+      "block_id": "P-B08",
+      "case": "C",
+      "repeat": 2,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P024",
+      "block_id": "P-B08",
+      "case": "C",
+      "repeat": 2,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P025",
+      "block_id": "P-B09",
+      "case": "A",
+      "repeat": 3,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P026",
+      "block_id": "P-B09",
+      "case": "A",
+      "repeat": 3,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P027",
+      "block_id": "P-B09",
+      "case": "A",
+      "repeat": 3,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P028",
+      "block_id": "P-B10",
+      "case": "D",
+      "repeat": 3,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P029",
+      "block_id": "P-B10",
+      "case": "D",
+      "repeat": 3,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P030",
+      "block_id": "P-B10",
+      "case": "D",
+      "repeat": 3,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P031",
+      "block_id": "P-B11",
+      "case": "B",
+      "repeat": 3,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P032",
+      "block_id": "P-B11",
+      "case": "B",
+      "repeat": 3,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P033",
+      "block_id": "P-B11",
+      "case": "B",
+      "repeat": 3,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P034",
+      "block_id": "P-B12",
+      "case": "C",
+      "repeat": 3,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P035",
+      "block_id": "P-B12",
+      "case": "C",
+      "repeat": 3,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P036",
+      "block_id": "P-B12",
+      "case": "C",
+      "repeat": 3,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P037",
+      "block_id": "P-B13",
+      "case": "C",
+      "repeat": 4,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P038",
+      "block_id": "P-B13",
+      "case": "C",
+      "repeat": 4,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P039",
+      "block_id": "P-B13",
+      "case": "C",
+      "repeat": 4,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P040",
+      "block_id": "P-B14",
+      "case": "A",
+      "repeat": 4,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P041",
+      "block_id": "P-B14",
+      "case": "A",
+      "repeat": 4,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P042",
+      "block_id": "P-B14",
+      "case": "A",
+      "repeat": 4,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P043",
+      "block_id": "P-B15",
+      "case": "B",
+      "repeat": 4,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P044",
+      "block_id": "P-B15",
+      "case": "B",
+      "repeat": 4,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P045",
+      "block_id": "P-B15",
+      "case": "B",
+      "repeat": 4,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P046",
+      "block_id": "P-B16",
+      "case": "D",
+      "repeat": 4,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P047",
+      "block_id": "P-B16",
+      "case": "D",
+      "repeat": 4,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P048",
+      "block_id": "P-B16",
+      "case": "D",
+      "repeat": 4,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P049",
+      "block_id": "P-B17",
+      "case": "D",
+      "repeat": 5,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P050",
+      "block_id": "P-B17",
+      "case": "D",
+      "repeat": 5,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P051",
+      "block_id": "P-B17",
+      "case": "D",
+      "repeat": 5,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P052",
+      "block_id": "P-B18",
+      "case": "B",
+      "repeat": 5,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P053",
+      "block_id": "P-B18",
+      "case": "B",
+      "repeat": 5,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P054",
+      "block_id": "P-B18",
+      "case": "B",
+      "repeat": 5,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P055",
+      "block_id": "P-B19",
+      "case": "C",
+      "repeat": 5,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P056",
+      "block_id": "P-B19",
+      "case": "C",
+      "repeat": 5,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P057",
+      "block_id": "P-B19",
+      "case": "C",
+      "repeat": 5,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P058",
+      "block_id": "P-B20",
+      "case": "A",
+      "repeat": 5,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P059",
+      "block_id": "P-B20",
+      "case": "A",
+      "repeat": 5,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P060",
+      "block_id": "P-B20",
+      "case": "A",
+      "repeat": 5,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P061",
+      "block_id": "P-B21",
+      "case": "B",
+      "repeat": 6,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P062",
+      "block_id": "P-B21",
+      "case": "B",
+      "repeat": 6,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P063",
+      "block_id": "P-B21",
+      "case": "B",
+      "repeat": 6,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P064",
+      "block_id": "P-B22",
+      "case": "D",
+      "repeat": 6,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P065",
+      "block_id": "P-B22",
+      "case": "D",
+      "repeat": 6,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P066",
+      "block_id": "P-B22",
+      "case": "D",
+      "repeat": 6,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P067",
+      "block_id": "P-B23",
+      "case": "C",
+      "repeat": 6,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P068",
+      "block_id": "P-B23",
+      "case": "C",
+      "repeat": 6,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P069",
+      "block_id": "P-B23",
+      "case": "C",
+      "repeat": 6,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P070",
+      "block_id": "P-B24",
+      "case": "A",
+      "repeat": 6,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P071",
+      "block_id": "P-B24",
+      "case": "A",
+      "repeat": 6,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P072",
+      "block_id": "P-B24",
+      "case": "A",
+      "repeat": 6,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P073",
+      "block_id": "P-B25",
+      "case": "B",
+      "repeat": 7,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P074",
+      "block_id": "P-B25",
+      "case": "B",
+      "repeat": 7,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P075",
+      "block_id": "P-B25",
+      "case": "B",
+      "repeat": 7,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P076",
+      "block_id": "P-B26",
+      "case": "A",
+      "repeat": 7,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P077",
+      "block_id": "P-B26",
+      "case": "A",
+      "repeat": 7,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P078",
+      "block_id": "P-B26",
+      "case": "A",
+      "repeat": 7,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P079",
+      "block_id": "P-B27",
+      "case": "D",
+      "repeat": 7,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P080",
+      "block_id": "P-B27",
+      "case": "D",
+      "repeat": 7,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P081",
+      "block_id": "P-B27",
+      "case": "D",
+      "repeat": 7,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P082",
+      "block_id": "P-B28",
+      "case": "C",
+      "repeat": 7,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P083",
+      "block_id": "P-B28",
+      "case": "C",
+      "repeat": 7,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P084",
+      "block_id": "P-B28",
+      "case": "C",
+      "repeat": 7,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P085",
+      "block_id": "P-B29",
+      "case": "C",
+      "repeat": 8,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P086",
+      "block_id": "P-B29",
+      "case": "C",
+      "repeat": 8,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P087",
+      "block_id": "P-B29",
+      "case": "C",
+      "repeat": 8,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P088",
+      "block_id": "P-B30",
+      "case": "A",
+      "repeat": 8,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P089",
+      "block_id": "P-B30",
+      "case": "A",
+      "repeat": 8,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P090",
+      "block_id": "P-B30",
+      "case": "A",
+      "repeat": 8,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P091",
+      "block_id": "P-B31",
+      "case": "D",
+      "repeat": 8,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P092",
+      "block_id": "P-B31",
+      "case": "D",
+      "repeat": 8,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P093",
+      "block_id": "P-B31",
+      "case": "D",
+      "repeat": 8,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P094",
+      "block_id": "P-B32",
+      "case": "B",
+      "repeat": 8,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P095",
+      "block_id": "P-B32",
+      "case": "B",
+      "repeat": 8,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P096",
+      "block_id": "P-B32",
+      "case": "B",
+      "repeat": 8,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P097",
+      "block_id": "P-B33",
+      "case": "C",
+      "repeat": 9,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P098",
+      "block_id": "P-B33",
+      "case": "C",
+      "repeat": 9,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P099",
+      "block_id": "P-B33",
+      "case": "C",
+      "repeat": 9,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P100",
+      "block_id": "P-B34",
+      "case": "D",
+      "repeat": 9,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P101",
+      "block_id": "P-B34",
+      "case": "D",
+      "repeat": 9,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    },
+    {
+      "run_id": "P102",
+      "block_id": "P-B34",
+      "case": "D",
+      "repeat": 9,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P103",
+      "block_id": "P-B35",
+      "case": "A",
+      "repeat": 9,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P104",
+      "block_id": "P-B35",
+      "case": "A",
+      "repeat": 9,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P105",
+      "block_id": "P-B35",
+      "case": "A",
+      "repeat": 9,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P106",
+      "block_id": "P-B36",
+      "case": "B",
+      "repeat": 9,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P107",
+      "block_id": "P-B36",
+      "case": "B",
+      "repeat": 9,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P108",
+      "block_id": "P-B36",
+      "case": "B",
+      "repeat": 9,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P109",
+      "block_id": "P-B37",
+      "case": "A",
+      "repeat": 10,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "b8334781bd71e92467e47229a9aae83110e1e0320b15374cf4b9a60d647b58eb"
+    },
+    {
+      "run_id": "P110",
+      "block_id": "P-B37",
+      "case": "A",
+      "repeat": 10,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "fadd792d8676da1b232b27ca0c80e50bc0b0fa8756b859e5881ecbcea5043b52"
+    },
+    {
+      "run_id": "P111",
+      "block_id": "P-B37",
+      "case": "A",
+      "repeat": 10,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "f1423aefb44f3e03c479a62c12473bbc51d7858abb51cfc28d3ecad898c1150e"
+    },
+    {
+      "run_id": "P112",
+      "block_id": "P-B38",
+      "case": "B",
+      "repeat": 10,
+      "position": 1,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "45162e6c781902b970f93da44f25d1af45df812fe14db1b166b82170faa8c825"
+    },
+    {
+      "run_id": "P113",
+      "block_id": "P-B38",
+      "case": "B",
+      "repeat": 10,
+      "position": 2,
+      "condition": "with_skill",
+      "prompt_sha256": "319a753384a83ad52af8bca9d80cbd168b6414855640a9af8246d42201cdd675"
+    },
+    {
+      "run_id": "P114",
+      "block_id": "P-B38",
+      "case": "B",
+      "repeat": 10,
+      "position": 3,
+      "condition": "without_skill",
+      "prompt_sha256": "d2bfa7dbcded968117e5bd2e546bebcb45496115550752854a0cfc71df435b07"
+    },
+    {
+      "run_id": "P115",
+      "block_id": "P-B39",
+      "case": "C",
+      "repeat": 10,
+      "position": 1,
+      "condition": "with_skill",
+      "prompt_sha256": "0f86da8d4a9a0f6830d6532bccd8a26bf70d4459a186c4c86dd566a9c53a7279"
+    },
+    {
+      "run_id": "P116",
+      "block_id": "P-B39",
+      "case": "C",
+      "repeat": 10,
+      "position": 2,
+      "condition": "without_skill",
+      "prompt_sha256": "918e1d6aba1ba3e02fff1de8c1ae9ab21be1ae4ffcfda1a3bf1c6665484711cd"
+    },
+    {
+      "run_id": "P117",
+      "block_id": "P-B39",
+      "case": "C",
+      "repeat": 10,
+      "position": 3,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "09ad689ba14a57a7f4469020cef51866096ef03260efa232a2eeee4bab61cbe1"
+    },
+    {
+      "run_id": "P118",
+      "block_id": "P-B40",
+      "case": "D",
+      "repeat": 10,
+      "position": 1,
+      "condition": "without_skill",
+      "prompt_sha256": "3e6ad552cdd75663cbc48ad57bdeedb084b758dcd554c30fed79e7b35a23db47"
+    },
+    {
+      "run_id": "P119",
+      "block_id": "P-B40",
+      "case": "D",
+      "repeat": 10,
+      "position": 2,
+      "condition": "without_skill_checklist",
+      "prompt_sha256": "3480166e95d028df5fce061e982bafd54c3f32d5b9074d9d7dddda6941e4b9f6"
+    },
+    {
+      "run_id": "P120",
+      "block_id": "P-B40",
+      "case": "D",
+      "repeat": 10,
+      "position": 3,
+      "condition": "with_skill",
+      "prompt_sha256": "8c8f62cd1cb0f46d472b1c266ae64c58b9810d202b17c01f25a8900f6ce8b812"
+    }
+  ]
+}

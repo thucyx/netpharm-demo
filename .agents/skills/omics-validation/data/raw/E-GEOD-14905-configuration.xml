@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration experimentType="microarray_1colour_mrna_differential" r_data="1">
+    <analytics>
+        <array_design>A-AFFY-44</array_design>
+        <assay_groups>
+            <assay_group id="g1" label="lesional; psoriasis">
+                <assay>Lesion Skin, LS-29</assay>
+                <assay>Lesion Skin, LS-33</assay>
+                <assay>Lesion Skin, LS-2</assay>
+                <assay>Lesion Skin, LS-7</assay>
+                <assay>Lesion Skin, LS-12</assay>
+                <assay>Lesion Skin, LS-1</assay>
+                <assay>Lesion Skin, LS-16</assay>
+                <assay>Lesion Skin, LS-27</assay>
+                <assay>Lesion Skin, LS-11</assay>
+                <assay>Lesion Skin, LS-32</assay>
+                <assay>Lesion Skin, LS-18</assay>
+                <assay>Lesion Skin, LS-21</assay>
+                <assay>Lesion Skin, LS-13</assay>
+                <assay>Lesion Skin, LS-28</assay>
+                <assay>Lesion Skin, LS-20</assay>
+                <assay>Lesion Skin, LS-24</assay>
+                <assay>Lesion Skin, LS-9</assay>
+                <assay>Lesion Skin, LS-26</assay>
+                <assay>Lesion Skin, LS-4</assay>
+                <assay>Lesion Skin, LS-6</assay>
+                <assay>Lesion Skin, LS-17</assay>
+                <assay>Lesion Skin, LS-30</assay>
+                <assay>Lesion Skin, LS-19</assay>
+                <assay>Lesion Skin, LS-23</assay>
+                <assay>Lesion Skin, LS-31</assay>
+                <assay>Lesion Skin, LS-25</assay>
+                <assay>Lesion Skin, LS-5</assay>
+                <assay>Lesion Skin, LS-8</assay>
+                <assay>Lesion Skin, LS-14</assay>
+                <assay>Lesion Skin, LS-22</assay>
+                <assay>Lesion Skin, LS-3</assay>
+                <assay>Lesion Skin, LS-10</assay>
+                <assay>Lesion Skin, LS-15</assay>
+            </assay_group>
+            <assay_group id="g2" label="non-lesional; psoriasis">
+                <assay>Uninvolved Skin, NS-24</assay>
+                <assay>Uninvolved Skin, NS-16</assay>
+                <assay>Uninvolved Skin, NS-12</assay>
+                <assay>Uninvolved Skin, NS-25</assay>
+                <assay>Uninvolved Skin, NS-9</assay>
+                <assay>Uninvolved Skin, NS-19</assay>
+                <assay>Uninvolved Skin, NS-8</assay>
+                <assay>Uninvolved Skin, NS-5</assay>
+                <assay>Uninvolved Skin, NS-11</assay>
+                <assay>Uninvolved Skin, NS-17</assay>
+                <assay>Uninvolved Skin, NS-13</assay>
+                <assay>Uninvolved Skin, NS-30</assay>
+                <assay>Uninvolved Skin, NS-26</assay>
+                <assay>Uninvolved Skin, NS-22</assay>
+                <assay>Uninvolved Skin, NS-28</assay>
+                <assay>Uninvolved Skin, NS-6</assay>
+                <assay>Uninvolved Skin, NS-20</assay>
+                <assay>Uninvolved Skin, NS-14</assay>
+                <assay>Uninvolved Skin, NS-23</assay>
+                <assay>Uninvolved Skin, NS-18</assay>
+                <assay>Uninvolved Skin, NS-2</assay>
+                <assay>Uninvolved Skin, NS-1</assay>
+                <assay>Uninvolved Skin, NS-21</assay>
+                <assay>Uninvolved Skin, NS-4</assay>
+                <assay>Uninvolved Skin, NS-27</assay>
+                <assay>Uninvolved Skin, NS-7</assay>
+                <assay>Uninvolved Skin, NS-3</assay>
+                <assay>Uninvolved Skin, NS-29</assay>
+            </assay_group>
+            <assay_group id="g3" label="normal; normal">
+                <assay>Normal Skin, Normal-2</assay>
+                <assay>Normal Skin, Normal-4</assay>
+                <assay>Normal Skin, Normal-21</assay>
+                <assay>Normal Skin, Normal-13</assay>
+                <assay>Normal Skin, Normal-6</assay>
+                <assay>Normal Skin, Normal-8</assay>
+                <assay>Normal Skin, Normal-16</assay>
+                <assay>Normal Skin, Normal-7</assay>
+                <assay>Normal Skin, Normal-5</assay>
+                <assay>Normal Skin, Normal-20</assay>
+                <assay>Normal Skin, Normal-19</assay>
+                <assay>Normal Skin, Normal-10</assay>
+                <assay>Normal Skin, Normal-11</assay>
+                <assay>Normal Skin, Normal-3</assay>
+                <assay>Normal Skin, Normal-17</assay>
+                <assay>Normal Skin, Normal-14</assay>
+                <assay>Normal Skin, Normal-18</assay>
+                <assay>Normal Skin, Normal-9</assay>
+                <assay>Normal Skin, Normal-12</assay>
+                <assay>Normal Skin, Normal-1</assay>
+                <assay>Normal Skin, Normal-15</assay>
+            </assay_group>
+        </assay_groups>
+        <contrasts>
+            <contrast id="g3_g2" cttv_primary="0">
+                <name>'non-lesional; psoriasis' vs 'normal'</name>
+                <reference_assay_group>g3</reference_assay_group>
+                <test_assay_group>g2</test_assay_group>
+            </contrast>
+            <contrast id="g3_g1" cttv_primary="1">
+                <name>'lesional; psoriasis' vs 'normal'</name>
+                <reference_assay_group>g3</reference_assay_group>
+                <test_assay_group>g1</test_assay_group>
+            </contrast>
+            <contrast id="g2_g1" cttv_primary="1">
+                <name>'lesional; psoriasis' vs 'non-lesional; psoriasis'</name>
+                <reference_assay_group>g2</reference_assay_group>
+                <test_assay_group>g1</test_assay_group>
+            </contrast>
+        </contrasts>
+    </analytics>
+</configuration>

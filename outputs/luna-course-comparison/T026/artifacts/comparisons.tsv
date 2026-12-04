@@ -1,0 +1,3 @@
+comparison_id	dataset_id	study_source	assay	organism	tissue	disease_group	control_group	disease_n	control_n	independence/source
+E-GEOD-54456:g2_g1	E-GEOD-54456	Expression Atlas; PMID:24441097	bulk RNA-seq	Homo sapiens	skin	psoriasis lesional skin (g2)	normal skin (g1)	92	82	baseline study; University of Michigan; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456
+E-GEOD-14905:g3_g1	E-GEOD-14905	Expression Atlas; PMID:18648529	bulk microarray (Affymetrix GPL570)	Homo sapiens	skin	lesional psoriasis (g3)	normal skin (g1)	33	21	independent replication; MedImmune, LLC; https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905

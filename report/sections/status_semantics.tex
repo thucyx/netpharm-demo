@@ -1,0 +1,18 @@
+\begin{table}[H]\centering\small
+\caption{运行状态与逐基因状态。}\label{tab:status}
+\begin{tabularx}{\linewidth}{@{}P{42mm}Y@{}}\toprule
+状态 & 含义与触发条件 \\\midrule
+\multicolumn{2}{@{}l}{\textit{运行状态（\code{result.json.status}）}}\\
+\code{success} & 所有输入都取得完整统计 \\
+\code{partial} & 有输入缺失或歧义；或有多个候选比较待用户选择；或疾病名称有歧义 \\
+\code{skipped} & 没有满足疾病、组织、物种、对照条件的比较；不放宽条件 \\
+\code{error} & 输入非法、参数冲突或缓存校验失败，退出码 1；不补数 \\\midrule
+\multicolumn{2}{@{}l}{\textit{逐基因状态（\code{expression\_evidence.tsv.status}）}}\\
+\code{significant} & 有效应量与校正 P，且 \padj{} $<\alpha$（默认 0.05） \\
+\code{not\_significant} & 有效应量与校正 P，\padj{} $\ge\alpha$ \\
+\code{missing\_statistics} & 结果表中有该基因，但效应量或校正 P 为 NA \\
+\code{not\_in\_result} & 结果表中没有该基因（不等于“不表达”或“无变化”） \\
+\code{ambiguous\_id} & 一个符号对应多个 Ensembl ID，不猜测 \\
+\code{ambiguous\_measurement} & 微阵列中该基因对应多个探针（或探针对应多个基因），不按效应或 P 值挑选 \\\bottomrule
+\end{tabularx}
+\end{table}

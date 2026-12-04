@@ -1,0 +1,41 @@
+{
+  "skill": "omics-validation",
+  "status": "skipped",
+  "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+  "query": {
+    "disease": "类风湿关节炎",
+    "tissue": "滑膜",
+    "targets": [
+      "IL17A",
+      "IL6",
+      "CACNG3",
+      "GeneX"
+    ]
+  },
+  "data": {
+    "candidates": [],
+    "selected": null,
+    "validation": [],
+    "alpha": 0.05,
+    "catalog_version": "evaluation",
+    "scope": "",
+    "disease": {
+      "id": "类风湿关节炎",
+      "name": "类风湿关节炎"
+    }
+  },
+  "evidence": [],
+  "warnings": [
+    "沿用来源对完整分析基因集计算的校正 P 值，不对候选靶点子集重新校正。",
+    "方向由来源 log2FC 符号决定，显著性单独按 adjusted_p < alpha 判断；不额外设置效应量门槛。",
+    "结果表无记录不等于零表达或无疾病关联；不显著也不能证明没有作用。",
+    "疾病组织表达关联不能证明药物作用方向、靶点因果性或疗效；bulk 结果可能受细胞组成影响。",
+    "ID 映射仅使用当前研究发布的 Ensembl ID 与基因符号；不猜测旧别名或进行全库 HGNC 标准化。"
+  ],
+  "artifacts": {
+    "comparisons": "comparisons.tsv",
+    "expression_evidence": "expression_evidence.tsv",
+    "report": "report.md",
+    "result": "result.json"
+  }
+}

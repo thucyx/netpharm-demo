@@ -1,0 +1,2 @@
+comparison_id	dataset_id	tissue	disease_group	control_group	disease_n	control_n	sample_count_basis	source	results_file
+E-GEOD-14905:g3_g1	E-GEOD-14905	skin	lesional; psoriasis (银屑病病灶皮肤)	normal; normal (健康正常皮肤)	33	21	unique SDRF Source Name / GEO GSM; one microarray per selected sample	Expression Atlas	data/E-GEOD-14905_g3_g1.tsv

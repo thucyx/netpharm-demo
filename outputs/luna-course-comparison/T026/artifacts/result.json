@@ -1,0 +1,25 @@
+{
+  "skill": "本地目录内的结构化转录组证据检索与跨研究方向复核；未调用网络或外部模型",
+  "status": "partial",
+  "summary": "在两个独立的银屑病病灶皮肤对健康皮肤研究中，IL17A均显著上调；IL6虽在两研究均显著但方向相反；CACNG3一项为报告log2FC 0且不显著，另一项调整P缺失；GeneX两项均未在源表中找到。",
+  "data": {
+    "query_genes": ["IL17A", "IL6", "CACNG3", "GeneX"],
+    "comparison_count": 2,
+    "comparisons_file": "artifacts/comparisons.tsv",
+    "evidence_file": "artifacts/expression_evidence.tsv",
+    "significance_rule": "源表 adjusted_P <= 0.05",
+    "studies": ["E-GEOD-54456:g2_g1", "E-GEOD-14905:g3_g1"]
+  },
+  "evidence": [
+    {"gene": "IL17A", "finding": "两研究均显著上调，方向复核一致"},
+    {"gene": "IL6", "finding": "两研究均显著但方向相反，不能确定统一方向"},
+    {"gene": "CACNG3", "finding": "一项不显著且log2FC为0；另一项adjusted P缺失，不能完成显著性复核"},
+    {"gene": "GeneX", "finding": "两源表均无匹配行，无法判断表达变化"}
+  ],
+  "warnings": [
+    "这是bulk RNA-seq与bulk微阵列的跨平台比较；未合并效应量或P值。",
+    "源表log2FC按目录说明约保留一位小数；零值不等于证明生物学无变化。",
+    "仅根据已提供的Expression Atlas统计表判断，不代表细胞类型特异性变化。"
+  ],
+  "artifacts": ["artifacts/result.json", "artifacts/comparisons.tsv", "artifacts/expression_evidence.tsv", "artifacts/report.md"]
+}

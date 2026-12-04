@@ -1,0 +1,21 @@
+﻿场次	组别	区组	题型	重复	总 token	全部输入 token	缓存输入 token	未缓存输入 token	输出 token	会话耗时（毫秒）	metrics.json	usage.json
+T001	有skill	T-B01	A	1	184930	183395	165760	17635	1535	47912	outputs/luna-course-comparison/T001/metrics.json	outputs/luna-course-comparison/T001/usage.json
+T003	无skill（附交付清单）	T-B01	A	1	358098	354770	342144	12626	3328	92332	outputs/luna-course-comparison/T003/metrics.json	outputs/luna-course-comparison/T003/usage.json
+T005	无skill（附交付清单）	T-B02	D	1	290625	287706	275712	11994	2919	78549	outputs/luna-course-comparison/T005/metrics.json	outputs/luna-course-comparison/T005/usage.json
+T006	有skill	T-B02	D	1	273890	272364	260736	11628	1526	58072	outputs/luna-course-comparison/T006/metrics.json	outputs/luna-course-comparison/T006/usage.json
+T007	无skill（附交付清单）	T-B03	B	1	249889	247790	237952	9838	2099	64795	outputs/luna-course-comparison/T007/metrics.json	outputs/luna-course-comparison/T007/usage.json
+T008	有skill	T-B03	B	1	235216	234116	226816	7300	1100	48703	outputs/luna-course-comparison/T008/metrics.json	outputs/luna-course-comparison/T008/usage.json
+T011	有skill	T-B04	C	1	208830	207428	195072	12356	1402	47541	outputs/luna-course-comparison/T011/metrics.json	outputs/luna-course-comparison/T011/usage.json
+T012	无skill（附交付清单）	T-B04	C	1	662929	658080	630400	27680	4849	132174	outputs/luna-course-comparison/T012/metrics.json	outputs/luna-course-comparison/T012/usage.json
+T013	有skill	T-B05	C	2	272238	270449	256384	14065	1789	66101	outputs/luna-course-comparison/T013/metrics.json	outputs/luna-course-comparison/T013/usage.json
+T014	无skill（附交付清单）	T-B05	C	2	398898	395391	381440	13951	3507	103577	outputs/luna-course-comparison/T014/metrics.json	outputs/luna-course-comparison/T014/usage.json
+T016	有skill	T-B06	B	2	323909	322304	313600	8704	1605	66412	outputs/luna-course-comparison/T016/metrics.json	outputs/luna-course-comparison/T016/usage.json
+T018	无skill（附交付清单）	T-B06	B	2	355987	353367	341504	11863	2620	79136	outputs/luna-course-comparison/T018/metrics.json	outputs/luna-course-comparison/T018/usage.json
+T019	无skill（附交付清单）	T-B07	D	2	237910	235327	227584	7743	2583	69813	outputs/luna-course-comparison/T019/metrics.json	outputs/luna-course-comparison/T019/usage.json
+T020	有skill	T-B07	D	2	176220	175116	165120	9996	1104	39799	outputs/luna-course-comparison/T020/metrics.json	outputs/luna-course-comparison/T020/usage.json
+T022	无skill（附交付清单）	T-B08	A	2	405164	400992	386688	14304	4172	105925	outputs/luna-course-comparison/T022/metrics.json	outputs/luna-course-comparison/T022/usage.json
+T023	有skill	T-B08	A	2	301534	299341	247808	51533	2193	69010	outputs/luna-course-comparison/T023/metrics.json	outputs/luna-course-comparison/T023/usage.json
+T026	无skill（附交付清单）	T-B09	A	3	621231	616027	595712	20315	5204	140572	outputs/luna-course-comparison/T026/metrics.json	outputs/luna-course-comparison/T026/usage.json
+T027	有skill	T-B09	A	3	239491	237675	218624	19051	1816	52475	outputs/luna-course-comparison/T027/metrics.json	outputs/luna-course-comparison/T027/usage.json
+T028	无skill（附交付清单）	T-B10	C	3	428637	425359	412544	12815	3278	94831	outputs/luna-course-comparison/T028/metrics.json	outputs/luna-course-comparison/T028/usage.json
+T030	有skill	T-B10	C	3	244599	243278	230912	12366	1321	46538	outputs/luna-course-comparison/T030/metrics.json	outputs/luna-course-comparison/T030/usage.json

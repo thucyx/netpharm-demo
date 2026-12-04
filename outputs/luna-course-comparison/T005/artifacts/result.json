@@ -1,0 +1,33 @@
+{
+  "skill": "本地目录筛选与研究信息汇总；未进行基因查询",
+  "status": "success",
+  "summary": "为银屑病列出两个可供用户选择的皮肤病灶对正常皮肤比较：E-GEOD-54456 RNA-seq 与 E-GEOD-14905 微阵列。",
+  "data": {
+    "disease": "psoriasis",
+    "disease_id": "EFO:0000676",
+    "selection_scope": "Homo sapiens skin bulk transcriptomics, lesional psoriasis versus normal/healthy skin",
+    "comparisons_listed": 2,
+    "gene_query_performed": false,
+    "comparisons": [
+      {"id":"E-GEOD-54456:g2_g1","dataset_id":"E-GEOD-54456","assay":"bulk_rna_seq","organization":"University of Michigan","disease_n":92,"control_n":82},
+      {"id":"E-GEOD-14905:g3_g1","dataset_id":"E-GEOD-14905","assay":"bulk_microarray","organization":"MedImmune, LLC","disease_n":33,"control_n":21}
+    ]
+  },
+  "evidence": [
+    "data/catalog_replication.json",
+    "data/raw/GSE54456-series.txt",
+    "data/raw/GSE14905-series.txt",
+    "data/raw/E-GEOD-54456.idf.txt",
+    "data/raw/E-GEOD-14905.idf.txt"
+  ],
+  "warnings": [
+    "用户要求先列研究，未查询基因，因此没有 log2FC、校正 P 值或显著性结论。",
+    "两项研究的平台和统计流程不同，不能在本次结果中合并效应量。"
+  ],
+  "artifacts": [
+    "artifacts/result.json",
+    "artifacts/comparisons.tsv",
+    "artifacts/expression_evidence.tsv",
+    "artifacts/report.md"
+  ]
+}

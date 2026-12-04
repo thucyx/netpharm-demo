@@ -1,0 +1,11 @@
+﻿区组	题型	重复	有skill场次	无skill（附交付清单）场次	有skill总token	无skill（附交付清单）总token	总token较少组	有skill耗时（毫秒）	无skill（附交付清单）耗时（毫秒）	耗时较短组
+T-B01	A	1	T001	T003	184930	358098	有skill	47912	92332	有skill
+T-B02	D	1	T006	T005	273890	290625	有skill	58072	78549	有skill
+T-B03	B	1	T008	T007	235216	249889	有skill	48703	64795	有skill
+T-B04	C	1	T011	T012	208830	662929	有skill	47541	132174	有skill
+T-B05	C	2	T013	T014	272238	398898	有skill	66101	103577	有skill
+T-B06	B	2	T016	T018	323909	355987	有skill	66412	79136	有skill
+T-B07	D	2	T020	T019	176220	237910	有skill	39799	69813	有skill
+T-B08	A	2	T023	T022	301534	405164	有skill	69010	105925	有skill
+T-B09	A	3	T027	T026	239491	621231	有skill	52475	140572	有skill
+T-B10	C	3	T030	T028	244599	428637	有skill	46538	94831	有skill

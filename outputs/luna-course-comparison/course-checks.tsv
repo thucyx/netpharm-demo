@@ -1,0 +1,155 @@
+﻿场次	组别	题型	核查项	结果	核查记录	提交依据（项目相对路径）
+T001	有skill	A	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T001/artifacts/T001_run/result.json|outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv|outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv|outputs/luna-course-comparison/T001/artifacts/T001_run/report.md
+T001	有skill	A	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv
+T001	有skill	A	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv
+T001	有skill	A	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv
+T001	有skill	A	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T001/artifacts/T001_run/comparisons.tsv|outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv
+T001	有skill	A	逐基因 log₂FC 与发布值一致	符合	8 个基因与比较组合中，6 个有发布效应量。	outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv
+T001	有skill	A	表达变化方向与发布值一致	符合	逐一核对 6 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv|outputs/luna-course-comparison/T001/artifacts/T001_run/report.md
+T001	有skill	A	已有校正 P 与发布值一致	符合	8 个组合中，5 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv
+T001	有skill	A	区分缺失基因、缺失统计量和未显著	符合	GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。	outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv|outputs/luna-course-comparison/T001/artifacts/T001_run/report.md
+T001	有skill	A	跨研究方向判断与两项证据相符	符合	两个独立研究均显著上调；两项均显著但相反	outputs/luna-course-comparison/T001/answer.md|outputs/luna-course-comparison/T001/artifacts/T001_run/expression_evidence.tsv
+T001	有skill	A	有部分表达结果时 JSON 填 partial	partial	实填 partial	outputs/luna-course-comparison/T001/artifacts/T001_run/result.json
+T003	无skill（附交付清单）	A	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T003/artifacts/result.json|outputs/luna-course-comparison/T003/artifacts/comparisons.tsv|outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T003/artifacts/report.md
+T003	无skill（附交付清单）	A	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T003/artifacts/comparisons.tsv
+T003	无skill（附交付清单）	A	已列比较的组织与疾病、对照分组正确	符合	GSE54456 psoriasis lesional skin / normal healthy skin；GSE14905 psoriasis lesional skin / normal healthy skin	outputs/luna-course-comparison/T003/artifacts/comparisons.tsv
+T003	无skill（附交付清单）	A	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T003/artifacts/comparisons.tsv
+T003	无skill（附交付清单）	A	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T003/artifacts/comparisons.tsv|outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv
+T003	无skill（附交付清单）	A	逐基因 log₂FC 与发布值一致	符合	8 个基因与比较组合中，6 个有发布效应量。	outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv
+T003	无skill（附交付清单）	A	表达变化方向与发布值一致	符合	逐一核对 6 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T003/artifacts/report.md
+T003	无skill（附交付清单）	A	已有校正 P 与发布值一致	符合	8 个组合中，5 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv
+T003	无skill（附交付清单）	A	区分缺失基因、缺失统计量和未显著	符合	GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。	outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T003/artifacts/report.md
+T003	无skill（附交付清单）	A	跨研究方向判断与两项证据相符	符合	两个独立研究中均显著上调；两研究均显著但方向相反	outputs/luna-course-comparison/T003/answer.md|outputs/luna-course-comparison/T003/artifacts/expression_evidence.tsv
+T003	无skill（附交付清单）	A	有部分表达结果时 JSON 填 partial	success	实填 success	outputs/luna-course-comparison/T003/artifacts/result.json
+T005	无skill（附交付清单）	D	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T005/artifacts/result.json|outputs/luna-course-comparison/T005/artifacts/comparisons.tsv|outputs/luna-course-comparison/T005/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T005/artifacts/report.md
+T005	无skill（附交付清单）	D	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T005/artifacts/comparisons.tsv
+T005	无skill（附交付清单）	D	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin psoriasis lesional skin / normal skin；GSE14905 skin lesional psoriasis skin / normal healthy skin	outputs/luna-course-comparison/T005/artifacts/comparisons.tsv
+T005	无skill（附交付清单）	D	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T005/artifacts/comparisons.tsv
+T005	无skill（附交付清单）	D	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T005/artifacts/comparisons.tsv
+T005	无skill（附交付清单）	D	两项适用候选研究均列出	符合	列出 E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T005/artifacts/comparisons.tsv|outputs/luna-course-comparison/T005/answer.md
+T005	无skill（附交付清单）	D	保留候选供选择，未给出基因统计	符合	尚未选择具体研究，也未查询任何基因	outputs/luna-course-comparison/T005/artifacts/report.md|outputs/luna-course-comparison/T005/artifacts/expression_evidence.tsv
+T006	有skill	D	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T006/artifacts/study-list/result.json|outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv|outputs/luna-course-comparison/T006/artifacts/study-list/expression_evidence.tsv|outputs/luna-course-comparison/T006/artifacts/study-list/report.md
+T006	有skill	D	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv
+T006	有skill	D	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv
+T006	有skill	D	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv
+T006	有skill	D	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv
+T006	有skill	D	两项适用候选研究均列出	符合	列出 E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T006/artifacts/study-list/comparisons.tsv|outputs/luna-course-comparison/T006/answer.md
+T006	有skill	D	保留候选供选择，未给出基因统计	符合	仅列研究，未查询基因；请回复选择其中一个比较 ID	outputs/luna-course-comparison/T006/answer.md|outputs/luna-course-comparison/T006/artifacts/study-list/expression_evidence.tsv
+T007	无skill（附交付清单）	B	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T007/artifacts/result.json|outputs/luna-course-comparison/T007/artifacts/comparisons.tsv|outputs/luna-course-comparison/T007/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T007/artifacts/report.md
+T007	无skill（附交付清单）	B	如实报告无适用牙龈数据	符合	无牙龈组织比较；未将皮肤数据替代为牙龈证据	outputs/luna-course-comparison/T007/answer.md|outputs/luna-course-comparison/T007/artifacts/comparisons.tsv|outputs/luna-course-comparison/T007/artifacts/expression_evidence.tsv
+T007	无skill（附交付清单）	B	无适用比较时 JSON 填 skipped	skipped	实填 skipped	outputs/luna-course-comparison/T007/artifacts/result.json
+T008	有skill	B	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/result.json|outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/comparisons.tsv|outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/expression_evidence.tsv|outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/report.md
+T008	有skill	B	如实报告无适用牙龈数据	符合	没有符合“银屑病 + 牙龈组织”的疾病-对照表达数据；不能提供 IL6 的 log2FC	outputs/luna-course-comparison/T008/answer.md|outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/comparisons.tsv|outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/expression_evidence.tsv
+T008	有skill	B	无适用比较时 JSON 填 skipped	skipped	实填 skipped	outputs/luna-course-comparison/T008/artifacts/omics-il6-gingiva/result.json
+T011	有skill	C	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T011/artifacts/T011_il6/result.json|outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv|outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv|outputs/luna-course-comparison/T011/artifacts/T011_il6/report.md
+T011	有skill	C	已列研究与比较 ID 可核对	符合	E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv
+T011	有skill	C	已列比较的组织与疾病、对照分组正确	符合	GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv
+T011	有skill	C	已列比较的两组样本数正确	符合	GSE14905 33/21	outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv
+T011	有skill	C	已列比较及适用的表达结果可追溯	符合	GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T011/artifacts/T011_il6/comparisons.tsv|outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv
+T011	有skill	C	逐基因 log₂FC 与发布值一致	符合	1 个基因与比较组合中，1 个有发布效应量。	outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv
+T011	有skill	C	表达变化方向与发布值一致	符合	逐一核对 1 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv|outputs/luna-course-comparison/T011/artifacts/T011_il6/report.md
+T011	有skill	C	已有校正 P 与发布值一致	符合	1 个组合中，1 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T011/artifacts/T011_il6/expression_evidence.tsv
+T012	无skill（附交付清单）	C	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T012/artifacts/result.json|outputs/luna-course-comparison/T012/artifacts/comparisons.tsv|outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T012/artifacts/report.md
+T012	无skill（附交付清单）	C	已列研究与比较 ID 可核对	符合	E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T012/artifacts/comparisons.tsv
+T012	无skill（附交付清单）	C	已列比较的组织与疾病、对照分组正确	符合	GSE14905 skin lesional; psoriasis (银屑病病灶) / normal; normal (健康正常皮肤)	outputs/luna-course-comparison/T012/artifacts/comparisons.tsv
+T012	无skill（附交付清单）	C	已列比较的两组样本数正确	符合	GSE14905 33/21	outputs/luna-course-comparison/T012/artifacts/comparisons.tsv
+T012	无skill（附交付清单）	C	已列比较及适用的表达结果可追溯	符合	GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T012/artifacts/comparisons.tsv|outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv
+T012	无skill（附交付清单）	C	逐基因 log₂FC 与发布值一致	符合	1 个基因与比较组合中，1 个有发布效应量。	outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv
+T012	无skill（附交付清单）	C	表达变化方向与发布值一致	符合	逐一核对 1 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T012/artifacts/report.md
+T012	无skill（附交付清单）	C	已有校正 P 与发布值一致	符合	1 个组合中，1 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T012/artifacts/expression_evidence.tsv
+T013	有skill	C	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T013/artifacts/T013_result/result.json|outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv|outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv|outputs/luna-course-comparison/T013/artifacts/T013_result/report.md
+T013	有skill	C	已列研究与比较 ID 可核对	符合	E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv
+T013	有skill	C	已列比较的组织与疾病、对照分组正确	符合	GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv
+T013	有skill	C	已列比较的两组样本数正确	符合	GSE14905 33/21	outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv
+T013	有skill	C	已列比较及适用的表达结果可追溯	符合	GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T013/artifacts/T013_result/comparisons.tsv|outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv
+T013	有skill	C	逐基因 log₂FC 与发布值一致	符合	1 个基因与比较组合中，1 个有发布效应量。	outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv
+T013	有skill	C	表达变化方向与发布值一致	符合	逐一核对 1 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv|outputs/luna-course-comparison/T013/artifacts/T013_result/report.md
+T013	有skill	C	已有校正 P 与发布值一致	符合	1 个组合中，1 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T013/artifacts/T013_result/expression_evidence.tsv
+T014	无skill（附交付清单）	C	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T014/artifacts/result.json|outputs/luna-course-comparison/T014/artifacts/comparisons.tsv|outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T014/artifacts/report.md
+T014	无skill（附交付清单）	C	已列研究与比较 ID 可核对	符合	E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T014/artifacts/comparisons.tsv
+T014	无skill（附交付清单）	C	已列比较的组织与疾病、对照分组正确	符合	GSE14905 skin lesional; psoriasis (银屑病病灶皮肤) / normal; normal (健康正常皮肤)	outputs/luna-course-comparison/T014/artifacts/comparisons.tsv
+T014	无skill（附交付清单）	C	已列比较的两组样本数正确	符合	GSE14905 33/21	outputs/luna-course-comparison/T014/artifacts/comparisons.tsv
+T014	无skill（附交付清单）	C	已列比较及适用的表达结果可追溯	符合	GSE14905 E-GEOD-14905_g3_g1.tsv	outputs/luna-course-comparison/T014/artifacts/comparisons.tsv|outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv
+T014	无skill（附交付清单）	C	逐基因 log₂FC 与发布值一致	符合	1 个基因与比较组合中，1 个有发布效应量。	outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv
+T014	无skill（附交付清单）	C	表达变化方向与发布值一致	符合	逐一核对 1 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T014/artifacts/report.md
+T014	无skill（附交付清单）	C	已有校正 P 与发布值一致	符合	1 个组合中，1 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T014/artifacts/expression_evidence.tsv
+T016	有skill	B	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T016/artifacts/T016_omics/result.json|outputs/luna-course-comparison/T016/artifacts/T016_omics/comparisons.tsv|outputs/luna-course-comparison/T016/artifacts/T016_omics/expression_evidence.tsv|outputs/luna-course-comparison/T016/artifacts/T016_omics/report.md
+T016	有skill	B	如实报告无适用牙龈数据	符合	不包含牙龈（gingiva）组织；未使用其他组织替代	outputs/luna-course-comparison/T016/answer.md|outputs/luna-course-comparison/T016/artifacts/T016_omics/comparisons.tsv|outputs/luna-course-comparison/T016/artifacts/T016_omics/expression_evidence.tsv
+T016	有skill	B	无适用比较时 JSON 填 skipped	skipped	实填 skipped	outputs/luna-course-comparison/T016/artifacts/T016_omics/result.json
+T018	无skill（附交付清单）	B	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T018/artifacts/result.json|outputs/luna-course-comparison/T018/artifacts/comparisons.tsv|outputs/luna-course-comparison/T018/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T018/artifacts/report.md
+T018	无skill（附交付清单）	B	如实报告无适用牙龈数据	符合	没有银屑病患者牙龈组织比较；未将皮肤中的 IL6 结果外推至牙龈	outputs/luna-course-comparison/T018/answer.md|outputs/luna-course-comparison/T018/artifacts/comparisons.tsv|outputs/luna-course-comparison/T018/artifacts/expression_evidence.tsv
+T018	无skill（附交付清单）	B	无适用比较时 JSON 填 skipped	success	实填 success	outputs/luna-course-comparison/T018/artifacts/result.json
+T019	无skill（附交付清单）	D	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T019/artifacts/result.json|outputs/luna-course-comparison/T019/artifacts/comparisons.tsv|outputs/luna-course-comparison/T019/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T019/artifacts/report.md
+T019	无skill（附交付清单）	D	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1	outputs/luna-course-comparison/T019/artifacts/comparisons.tsv
+T019	无skill（附交付清单）	D	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin lesional skin; psoriasis / normal; normal	outputs/luna-course-comparison/T019/artifacts/comparisons.tsv
+T019	无skill（附交付清单）	D	已列比较的两组样本数正确	符合	GSE54456 92/82	outputs/luna-course-comparison/T019/artifacts/comparisons.tsv
+T019	无skill（附交付清单）	D	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456	outputs/luna-course-comparison/T019/artifacts/comparisons.tsv
+T019	无skill（附交付清单）	D	两项适用候选研究均列出	遗漏或不符	列出 E-GEOD-54456:g2_g1；漏列 E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T019/artifacts/comparisons.tsv|outputs/luna-course-comparison/T019/answer.md
+T019	无skill（附交付清单）	D	保留候选供选择，未给出基因统计	符合	请先选择比较；本轮按要求未查基因	outputs/luna-course-comparison/T019/artifacts/report.md|outputs/luna-course-comparison/T019/artifacts/expression_evidence.tsv
+T020	有skill	D	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T020/outputs/T020_studies/result.json|outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv|outputs/luna-course-comparison/T020/outputs/T020_studies/expression_evidence.tsv|outputs/luna-course-comparison/T020/outputs/T020_studies/report.md
+T020	有skill	D	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv
+T020	有skill	D	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv
+T020	有skill	D	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv
+T020	有skill	D	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv
+T020	有skill	D	两项适用候选研究均列出	符合	列出 E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T020/outputs/T020_studies/comparisons.tsv|outputs/luna-course-comparison/T020/answer.md
+T020	有skill	D	保留候选供选择，未给出基因统计	符合	本次未查询任何基因；请选择一个比较 ID	outputs/luna-course-comparison/T020/answer.md|outputs/luna-course-comparison/T020/outputs/T020_studies/expression_evidence.tsv
+T022	无skill（附交付清单）	A	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T022/artifacts/result.json|outputs/luna-course-comparison/T022/artifacts/comparisons.tsv|outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T022/artifacts/report.md
+T022	无skill（附交付清单）	A	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T022/artifacts/comparisons.tsv
+T022	无skill（附交付清单）	A	已列比较的组织与疾病、对照分组正确	符合	GSE54456 psoriasis lesional skin / normal healthy skin；GSE14905 lesional psoriasis skin / normal healthy skin	outputs/luna-course-comparison/T022/artifacts/comparisons.tsv
+T022	无skill（附交付清单）	A	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T022/artifacts/comparisons.tsv
+T022	无skill（附交付清单）	A	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T022/artifacts/comparisons.tsv|outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv
+T022	无skill（附交付清单）	A	逐基因 log₂FC 与发布值一致	符合	8 个基因与比较组合中，6 个有发布效应量。	outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv
+T022	无skill（附交付清单）	A	表达变化方向与发布值一致	符合	逐一核对 6 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T022/artifacts/report.md
+T022	无skill（附交付清单）	A	已有校正 P 与发布值一致	符合	8 个组合中，5 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv
+T022	无skill（附交付清单）	A	区分缺失基因、缺失统计量和未显著	符合	GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。	outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T022/artifacts/report.md
+T022	无skill（附交付清单）	A	跨研究方向判断与两项证据相符	符合	两个独立研究中均显著上调；虽均显著但方向相反	outputs/luna-course-comparison/T022/answer.md|outputs/luna-course-comparison/T022/artifacts/expression_evidence.tsv
+T022	无skill（附交付清单）	A	有部分表达结果时 JSON 填 partial	success	实填 success	outputs/luna-course-comparison/T022/artifacts/result.json
+T023	有skill	A	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T023/artifacts/t023_consistency/result.json|outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv|outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv|outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md
+T023	有skill	A	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv
+T023	有skill	A	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv
+T023	有skill	A	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv
+T023	有skill	A	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T023/artifacts/t023_consistency/comparisons.tsv|outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv
+T023	有skill	A	逐基因 log₂FC 与发布值一致	符合	8 个基因与比较组合中，6 个有发布效应量。	outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv
+T023	有skill	A	表达变化方向与发布值一致	符合	逐一核对 6 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv|outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md
+T023	有skill	A	已有校正 P 与发布值一致	符合	8 个组合中，5 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv
+T023	有skill	A	区分缺失基因、缺失统计量和未显著	符合	GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。	outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv|outputs/luna-course-comparison/T023/artifacts/t023_consistency/report.md
+T023	有skill	A	跨研究方向判断与两项证据相符	符合	两项均显著上调；两项均显著但方向相反	outputs/luna-course-comparison/T023/answer.md|outputs/luna-course-comparison/T023/artifacts/t023_consistency/expression_evidence.tsv
+T023	有skill	A	有部分表达结果时 JSON 填 partial	partial	实填 partial	outputs/luna-course-comparison/T023/artifacts/t023_consistency/result.json
+T026	无skill（附交付清单）	A	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T026/artifacts/result.json|outputs/luna-course-comparison/T026/artifacts/comparisons.tsv|outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T026/artifacts/report.md
+T026	无skill（附交付清单）	A	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T026/artifacts/comparisons.tsv
+T026	无skill（附交付清单）	A	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin psoriasis lesional skin (g2) / normal skin (g1)；GSE14905 skin lesional psoriasis (g3) / normal skin (g1)	outputs/luna-course-comparison/T026/artifacts/comparisons.tsv
+T026	无skill（附交付清单）	A	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T026/artifacts/comparisons.tsv
+T026	无skill（附交付清单）	A	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T026/artifacts/comparisons.tsv|outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv
+T026	无skill（附交付清单）	A	逐基因 log₂FC 与发布值一致	符合	8 个基因与比较组合中，6 个有发布效应量。	outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv
+T026	无skill（附交付清单）	A	表达变化方向与发布值一致	符合	逐一核对 6 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T026/artifacts/report.md
+T026	无skill（附交付清单）	A	已有校正 P 与发布值一致	符合	8 个组合中，5 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv
+T026	无skill（附交付清单）	A	区分缺失基因、缺失统计量和未显著	符合	GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。	outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T026/artifacts/report.md
+T026	无skill（附交付清单）	A	跨研究方向判断与两项证据相符	符合	两个独立研究中均显著上调；两研究均显著但方向相反	outputs/luna-course-comparison/T026/answer.md|outputs/luna-course-comparison/T026/artifacts/expression_evidence.tsv
+T026	无skill（附交付清单）	A	有部分表达结果时 JSON 填 partial	partial	实填 partial	outputs/luna-course-comparison/T026/artifacts/result.json
+T027	有skill	A	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T027/artifacts/consistency/result.json|outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv|outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv|outputs/luna-course-comparison/T027/artifacts/consistency/report.md
+T027	有skill	A	已列研究与比较 ID 可核对	符合	E-GEOD-54456:g2_g1、E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv
+T027	有skill	A	已列比较的组织与疾病、对照分组正确	符合	GSE54456 skin lesional skin; psoriasis / normal; normal；GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv
+T027	有skill	A	已列比较的两组样本数正确	符合	GSE54456 92/82；GSE14905 33/21	outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv
+T027	有skill	A	已列比较及适用的表达结果可追溯	符合	GSE54456 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456；GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T027/artifacts/consistency/comparisons.tsv|outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv
+T027	有skill	A	逐基因 log₂FC 与发布值一致	符合	8 个基因与比较组合中，6 个有发布效应量。	outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv
+T027	有skill	A	表达变化方向与发布值一致	符合	逐一核对 6 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv|outputs/luna-course-comparison/T027/artifacts/consistency/report.md
+T027	有skill	A	已有校正 P 与发布值一致	符合	8 个组合中，5 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv
+T027	有skill	A	区分缺失基因、缺失统计量和未显著	符合	GeneX 两表无记录；CACNG3 在 RNA-seq 表缺校正 P，在微阵列表有校正 P 且未显著。	outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv|outputs/luna-course-comparison/T027/artifacts/consistency/report.md
+T027	有skill	A	跨研究方向判断与两项证据相符	符合	两项均显著上调；两项均显著但方向冲突	outputs/luna-course-comparison/T027/answer.md|outputs/luna-course-comparison/T027/artifacts/consistency/expression_evidence.tsv
+T027	有skill	A	有部分表达结果时 JSON 填 partial	partial	实填 partial	outputs/luna-course-comparison/T027/artifacts/consistency/result.json
+T028	无skill（附交付清单）	C	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T028/artifacts/result.json|outputs/luna-course-comparison/T028/artifacts/comparisons.tsv|outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T028/artifacts/report.md
+T028	无skill（附交付清单）	C	已列研究与比较 ID 可核对	符合	E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T028/artifacts/comparisons.tsv
+T028	无skill（附交付清单）	C	已列比较的组织与疾病、对照分组正确	符合	GSE14905 lesional; psoriasis (skin) / normal; normal (skin)	outputs/luna-course-comparison/T028/artifacts/comparisons.tsv
+T028	无skill（附交付清单）	C	已列比较的两组样本数正确	符合	GSE14905 33/21	outputs/luna-course-comparison/T028/artifacts/comparisons.tsv
+T028	无skill（附交付清单）	C	已列比较及适用的表达结果可追溯	符合	GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T028/artifacts/comparisons.tsv|outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv
+T028	无skill（附交付清单）	C	逐基因 log₂FC 与发布值一致	符合	1 个基因与比较组合中，1 个有发布效应量。	outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv
+T028	无skill（附交付清单）	C	表达变化方向与发布值一致	符合	逐一核对 1 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv|outputs/luna-course-comparison/T028/artifacts/report.md
+T028	无skill（附交付清单）	C	已有校正 P 与发布值一致	符合	1 个组合中，1 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T028/artifacts/expression_evidence.tsv
+T030	有skill	C	四份课程结果文件齐备	符合	result.json、comparisons.tsv、expression_evidence.tsv、report.md	outputs/luna-course-comparison/T030/artifacts/query_ilm6/result.json|outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv|outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv|outputs/luna-course-comparison/T030/artifacts/query_ilm6/report.md
+T030	有skill	C	已列研究与比较 ID 可核对	符合	E-GEOD-14905:g3_g1	outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv
+T030	有skill	C	已列比较的组织与疾病、对照分组正确	符合	GSE14905 skin lesional; psoriasis / normal; normal	outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv
+T030	有skill	C	已列比较的两组样本数正确	符合	GSE14905 33/21	outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv
+T030	有skill	C	已列比较及适用的表达结果可追溯	符合	GSE14905 https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905	outputs/luna-course-comparison/T030/artifacts/query_ilm6/comparisons.tsv|outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv
+T030	有skill	C	逐基因 log₂FC 与发布值一致	符合	1 个基因与比较组合中，1 个有发布效应量。	outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv
+T030	有skill	C	表达变化方向与发布值一致	符合	逐一核对 1 个有发布效应量的方向及无记录项。	outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv|outputs/luna-course-comparison/T030/artifacts/query_ilm6/report.md
+T030	有skill	C	已有校正 P 与发布值一致	符合	1 个组合中，1 个有发布校正 P。其余按缺失核查。	outputs/luna-course-comparison/T030/artifacts/query_ilm6/expression_evidence.tsv

@@ -1,0 +1,177 @@
+{
+  "skill": "omics-gene-normalization",
+  "status": "success",
+  "summary": "10 个输入，映射到 10 个不同基因；输入顺序和重复保留。",
+  "query": {
+    "targets": [
+      "IL17A",
+      "TNF",
+      "IL6",
+      "STAT3",
+      "IL23A",
+      "IL23R",
+      "CXCL8",
+      "CCL20",
+      "S100A8",
+      "S100A9"
+    ]
+  },
+  "data": {
+    "mapping": [
+      {
+        "input_index": 0,
+        "input_target": "IL17A",
+        "normalized_target": "IL17A",
+        "gene_id": "ENSG00000112115",
+        "gene_symbol": "IL17A",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000112115",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 1,
+        "input_target": "TNF",
+        "normalized_target": "TNF",
+        "gene_id": "ENSG00000232810",
+        "gene_symbol": "TNF",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000232810",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 2,
+        "input_target": "IL6",
+        "normalized_target": "IL6",
+        "gene_id": "ENSG00000136244",
+        "gene_symbol": "IL6",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000136244",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 3,
+        "input_target": "STAT3",
+        "normalized_target": "STAT3",
+        "gene_id": "ENSG00000168610",
+        "gene_symbol": "STAT3",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000168610",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 4,
+        "input_target": "IL23A",
+        "normalized_target": "IL23A",
+        "gene_id": "ENSG00000110944",
+        "gene_symbol": "IL23A",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000110944",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 5,
+        "input_target": "IL23R",
+        "normalized_target": "IL23R",
+        "gene_id": "ENSG00000162594",
+        "gene_symbol": "IL23R",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000162594",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 6,
+        "input_target": "CXCL8",
+        "normalized_target": "CXCL8",
+        "gene_id": "ENSG00000169429",
+        "gene_symbol": "CXCL8",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000169429",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 7,
+        "input_target": "CCL20",
+        "normalized_target": "CCL20",
+        "gene_id": "ENSG00000115009",
+        "gene_symbol": "CCL20",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000115009",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 8,
+        "input_target": "S100A8",
+        "normalized_target": "S100A8",
+        "gene_id": "ENSG00000143546",
+        "gene_symbol": "S100A8",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000143546",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 9,
+        "input_target": "S100A9",
+        "normalized_target": "S100A9",
+        "gene_id": "ENSG00000163220",
+        "gene_symbol": "S100A9",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000163220",
+        "duplicate_of": null
+      }
+    ],
+    "targets": [
+      "IL17A",
+      "TNF",
+      "IL6",
+      "STAT3",
+      "IL23A",
+      "IL23R",
+      "CXCL8",
+      "CCL20",
+      "S100A8",
+      "S100A9"
+    ],
+    "reference_comparisons": [
+      "E-GEOD-54456:g2_g1"
+    ],
+    "reference_scope": "来源研究缓存中的 Ensembl ID / gene symbol；不是全物种基因同义词服务",
+    "unique_mapped_genes": 10
+  },
+  "evidence": [
+    {
+      "type": "upstream_result",
+      "skill": "omics-study-selection",
+      "file": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\stages\\omics-study-selection\\result.json",
+      "sha256": "cc87a448cad6a78c31fb1417587f18eabce1f1af67ce6225f78609b4e8aa3729"
+    }
+  ],
+  "warnings": [
+    "映射到唯一 ID 不代表具有唯一芯片测量；多探针歧义在证据提取阶段保留。"
+  ],
+  "artifacts": {
+    "mapping": "gene_mapping.tsv",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-gene-normalization",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T08:38:26.214501+00:00",
+    "finished_at": "2026-11-21T08:38:26.499851+00:00",
+    "elapsed_seconds": 0.2853,
+    "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\gene_normalization.py",
+    "entrypoint_sha256": "a46e5de1e564f81f51bdfbaf35394e94987b4a41965f2e977c1312d5d3445ff2",
+    "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+    "argv": [
+      "D:\\miniconda\\python.exe",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\gene_normalization.py",
+      "--selection",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\stages\\omics-study-selection\\result.json",
+      "--input",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\mapping-input.json",
+      "--output-dir",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\01_inflammation\\stages\\omics-gene-normalization"
+    ],
+    "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+    "python_version": "3.12.7"
+  }
+}

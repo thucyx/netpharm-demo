@@ -1,0 +1,97 @@
+{
+  "status": "success",
+  "started_at": "2026-11-30T03:36:02.114694+00:00",
+  "finished_at": "2026-11-30T03:38:26.729321+00:00",
+  "python": "3.13.2",
+  "network_required": false,
+  "archive_preserved": true,
+  "model_calls": 0,
+  "steps": [
+    {
+      "step": "build_baseline_catalog",
+      "status": "passed",
+      "seconds": 1.18,
+      "test_count": null,
+      "log": "build_baseline_catalog.log"
+    },
+    {
+      "step": "build_replication_catalog",
+      "status": "passed",
+      "seconds": 1.15,
+      "test_count": null,
+      "log": "build_replication_catalog.log"
+    },
+    {
+      "step": "skill_tests",
+      "status": "passed",
+      "seconds": 45.44,
+      "test_count": 72,
+      "log": "skill_tests.log"
+    },
+    {
+      "step": "evidence_tests",
+      "status": "passed",
+      "seconds": 1.73,
+      "test_count": 5,
+      "log": "evidence_tests.log"
+    },
+    {
+      "step": "paired_evaluation",
+      "status": "passed",
+      "seconds": 29.24,
+      "test_count": null,
+      "log": "paired_evaluation.log"
+    },
+    {
+      "step": "edge_cases",
+      "status": "passed",
+      "seconds": 7.12,
+      "test_count": null,
+      "log": "edge_cases.log"
+    },
+    {
+      "step": "treatment_verification",
+      "status": "passed",
+      "seconds": 9.92,
+      "test_count": null,
+      "log": "treatment_verification.log"
+    },
+    {
+      "step": "visualization_example",
+      "status": "passed",
+      "seconds": 5.36,
+      "test_count": null,
+      "log": "visualization_example.log"
+    },
+    {
+      "step": "analysis_and_figures",
+      "status": "passed",
+      "seconds": 19.45,
+      "test_count": null,
+      "log": "analysis_and_figures.log"
+    },
+    {
+      "step": "treatment_summary",
+      "status": "passed",
+      "seconds": 0.45,
+      "test_count": null,
+      "log": "treatment_summary.log"
+    },
+    {
+      "step": "showcase",
+      "status": "passed",
+      "seconds": 1.56,
+      "test_count": null,
+      "log": "showcase.log"
+    },
+    {
+      "step": "report",
+      "status": "passed",
+      "seconds": 22.01,
+      "test_count": null,
+      "log": "report.log"
+    }
+  ],
+  "tests_passed": 77,
+  "error": null
+}

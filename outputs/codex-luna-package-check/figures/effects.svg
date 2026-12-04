@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="248.76pt" height="157.4352pt" viewBox="0 0 248.76 157.4352" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-21T18:53:16.337766</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 157.4352 
+L 248.76 157.4352 
+L 248.76 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 95.085 28.503115 
+L 164.660625 28.503115 
+L 164.660625 55.892834 
+L 95.085 55.892834 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #e34948; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 168.3225 28.503115 
+L 237.898125 28.503115 
+L 237.898125 55.892834 
+L 168.3225 55.892834 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #ecbebc; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 95.085 58.936136 
+L 164.660625 58.936136 
+L 164.660625 86.325855 
+L 95.085 86.325855 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #e55f5e; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 168.3225 58.936136 
+L 237.898125 58.936136 
+L 237.898125 86.325855 
+L 168.3225 86.325855 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #9abce3; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 95.085 89.369157 
+L 164.660625 89.369157 
+L 164.660625 116.758877 
+L 95.085 116.758877 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #efeae8; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 168.3225 89.369157 
+L 237.898125 89.369157 
+L 237.898125 116.758877 
+L 168.3225 116.758877 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #f0f0ed; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 95.085 119.802179 
+L 164.660625 119.802179 
+L 164.660625 147.191898 
+L 95.085 147.191898 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #ffffff; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 168.3225 119.802179 
+L 237.898125 119.802179 
+L 237.898125 147.191898 
+L 168.3225 147.191898 
+z
+" clip-path="url(#p29e598fd70)" style="fill: #ffffff; stroke: #e1e0d9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="129.506625" y="44.401099" transform="rotate(-0 129.506625 44.401099)">+6.7*</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="202.744125" y="44.401099" transform="rotate(-0 202.744125 44.401099)">+0.9*</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: end" x="89.226" y="44.538795" transform="rotate(-0 89.226 44.538795)">IL17A</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="129.506625" y="74.834121" transform="rotate(-0 129.506625 74.834121)">+2.6*</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="202.744125" y="74.834121" transform="rotate(-0 202.744125 74.834121)">-1.3*</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: end" x="89.226" y="74.971816" transform="rotate(-0 89.226 74.971816)">IL6</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="129.506625" y="105.267142" transform="rotate(-0 129.506625 105.267142)">+0.1?</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="202.744125" y="105.267142" transform="rotate(-0 202.744125 105.267142)">+0.0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: end" x="89.226" y="105.404837" transform="rotate(-0 89.226 105.404837)">CACNG3</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="129.506625" y="135.700163" transform="rotate(-0 129.506625 135.700163)">无记录</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="202.744125" y="135.700163" transform="rotate(-0 202.744125 135.700163)">无记录</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: end" x="89.226" y="135.837859" transform="rotate(-0 89.226 135.837859)">GeneX</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="129.506625" y="19.373209" transform="rotate(-0 129.506625 19.373209)">E-GEOD-54456</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'DejaVu Sans'; text-anchor: middle" x="202.744125" y="19.373209" transform="rotate(-0 202.744125 19.373209)">E-GEOD-14905</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p29e598fd70">
+   <rect x="7.2" y="7.2" width="234.36" height="143.0352"/>
+  </clipPath>
+ </defs>
+</svg>

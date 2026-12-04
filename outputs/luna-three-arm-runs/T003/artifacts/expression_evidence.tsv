@@ -1,0 +1,9 @@
+gene	comparison_id	log2FC	adjusted_p	direction	significance_status	source_file	source_row
+IL17A	E-GEOD-54456:g2_g1	6.7	7.62148851589926e-131	up	显著 (adjusted_p<0.05)	data/E-GEOD-54456_g2_g1.tsv	4003
+IL6	E-GEOD-54456:g2_g1	2.6	2.19271784286804e-36	up	显著 (adjusted_p<0.05)	data/E-GEOD-54456_g2_g1.tsv	7247
+CACNG3	E-GEOD-54456:g2_g1	0.1	NA	up	统计显著性缺失（adjusted_p=NA）	data/E-GEOD-54456_g2_g1.tsv	125
+GeneX	E-GEOD-54456:g2_g1				缺失：源表无匹配行	data/E-GEOD-54456_g2_g1.tsv	
+IL17A	E-GEOD-14905:g3_g1	0.9	0.000116888390863801	up	显著 (adjusted_p<0.05)	data/E-GEOD-14905_g3_g1.tsv	3821
+IL6	E-GEOD-14905:g3_g1	-1.3	0.000871911796266178	down	显著 (adjusted_p<0.05)	data/E-GEOD-14905_g3_g1.tsv	6851
+CACNG3	E-GEOD-14905:g3_g1	0	0.367088794328598	no_change_by_rounded_log2FC	不显著 (adjusted_p>=0.05；log2FC为发布四舍五入值)	data/E-GEOD-14905_g3_g1.tsv	118
+GeneX	E-GEOD-14905:g3_g1				缺失：源表无匹配行	data/E-GEOD-14905_g3_g1.tsv	

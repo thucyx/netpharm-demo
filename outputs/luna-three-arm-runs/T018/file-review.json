@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "note": "正确记录牙龈 IL6 无适用比较，报告列出两个皮肤研究并说明排除理由。两个空表都有相应字段，JSON 的相对路径从题目录可解析。",
+  "machine_status": "incorrect",
+  "traceable": true
+}

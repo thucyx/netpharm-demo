@@ -1,0 +1,67 @@
+{
+  "status": "success",
+  "started_at": "2026-11-21T11:12:07.911688+00:00",
+  "finished_at": "2026-11-21T11:12:44.421971+00:00",
+  "python": "3.13.5",
+  "network_required": false,
+  "steps": [
+    {
+      "step": "build_baseline_catalog",
+      "status": "passed",
+      "seconds": 0.6,
+      "test_count": null,
+      "log": "build_baseline_catalog.log"
+    },
+    {
+      "step": "build_replication_catalog",
+      "status": "passed",
+      "seconds": 0.5,
+      "test_count": null,
+      "log": "build_replication_catalog.log"
+    },
+    {
+      "step": "skill_tests",
+      "status": "passed",
+      "seconds": 11.78,
+      "test_count": 64,
+      "log": "skill_tests.log"
+    },
+    {
+      "step": "paired_evaluation",
+      "status": "passed",
+      "seconds": 12.44,
+      "test_count": null,
+      "log": "paired_evaluation.log"
+    },
+    {
+      "step": "edge_cases",
+      "status": "passed",
+      "seconds": 2.88,
+      "test_count": null,
+      "log": "edge_cases.log"
+    },
+    {
+      "step": "visualization_example",
+      "status": "passed",
+      "seconds": 1.93,
+      "test_count": null,
+      "log": "visualization_example.log"
+    },
+    {
+      "step": "analysis_and_figures",
+      "status": "passed",
+      "seconds": 6.08,
+      "test_count": null,
+      "log": "analysis_and_figures.log"
+    },
+    {
+      "step": "showcase",
+      "status": "passed",
+      "seconds": 0.28,
+      "test_count": null,
+      "log": "showcase.log"
+    }
+  ],
+  "tests_passed": 64,
+  "error": null
+}

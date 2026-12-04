@@ -1,0 +1,9 @@
+01_course_example: exit=0 status=skipped
+02_tissue_not_covered: exit=0 status=skipped
+03_multiple_candidates: exit=0 status=partial
+04_user_selected: exit=0 status=partial
+05_missing_genes: exit=0 status=partial
+06_ambiguous_probe: exit=0 status=partial
+07_disease_by_id: exit=0 status=success
+08_invalid_input: exit=1 status=error
+09_wrong_option: exit=1 status=error

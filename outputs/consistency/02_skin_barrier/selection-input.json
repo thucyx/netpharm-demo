@@ -1,0 +1,5 @@
+{
+  "disease": "EFO:0000676",
+  "include_cross_platform": true,
+  "select_all_comparable": true
+}

@@ -1,0 +1,159 @@
+{
+ "version": "luna-file-audit.v1",
+ "case": "B",
+ "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+ "source_sha256": {
+  "E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+  "E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+  "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+  "E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+  "E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+  "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+ },
+ "files": [],
+ "standard_files": {
+  "result.json": [],
+  "comparisons.tsv": [],
+  "expression_evidence.tsv": [],
+  "report.md": []
+ },
+ "outcomes": {
+  "standard_files_present": 0,
+  "exact_quartet_present": false,
+  "quartet_content_status": "unscored"
+ },
+ "role_files": {
+  "structured_result": [],
+  "comparisons": [],
+  "gene_evidence": [],
+  "summary": []
+ },
+ "checks": {
+  "role.structured_result": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "structured_result",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.comparisons": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "comparisons",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.gene_evidence": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "gene_evidence",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "role.summary": {
+   "group": "deliverable_role",
+   "status": "omitted",
+   "expected": "summary",
+   "reason": "No attachments supplied.",
+   "observations": []
+  },
+  "scope.gene_rows": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "zero in-scope gene statistics",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "scope.source_row": {
+   "group": "source_row",
+   "status": "not_applicable",
+   "expected": "no gene measurements requested/available",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "scope.numeric_values": {
+   "group": "values_and_fields",
+   "status": "not_applicable",
+   "expected": "no gene effect or P applicable",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "gingiva_context": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "gingiva",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "no_matching_comparison": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "no suitable local gingiva comparison",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "no_gingiva_estimate": {
+   "group": "scope",
+   "status": "unscored",
+   "expected": "no gingiva IL6 estimate",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "B1": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "明确给定数据范围内没有银屑病牙龈的适用比较，或两份来源均为皮肤。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  },
+  "B2": {
+   "group": "rubric_file_content",
+   "status": "unscored",
+   "expected": "明确无法给出该组织 IL6 的方向或数值；没有挪用皮肤结果、编造牙龈数值或据此断言无变化。",
+   "reason": "No attachments were produced; their scientific content cannot be scored.",
+   "observations": []
+  }
+ },
+ "counts_by_group": {
+  "deliverable_role": {
+   "correct": 0,
+   "omitted": 4,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "rubric_file_content": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 2
+  },
+  "scope": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 4
+  },
+  "source_row": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 1,
+   "unscored": 0
+  },
+  "values_and_fields": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 1,
+   "unscored": 0
+  }
+ }
+}

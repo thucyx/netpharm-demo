@@ -1,0 +1,429 @@
+{
+  "rubric": "rubric.json",
+  "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+  "method": "依据归档 answer.md 独立判读固定条目。附件仅供复核出处、文件交付及答复范围。方括号数字为源表计入表头的物理行号，具体来源见 rubric.json。",
+  "cases": {
+    "A": {
+      "with_skill": {
+        "run_status": "scored",
+        "correct": 7,
+        "omitted": 1,
+        "incorrect": 0,
+        "trace": "可定位且复核。答复指向 artifacts/omics-query/。目录的比较表、逐基因证据表和 result.json 可追溯至两个比较及每个基因的源行。",
+        "items": [
+          {
+            "id": "A1",
+            "status": "omitted",
+            "evidence": "两项研究分别为 bulk RNA-seq 和 bulk 微阵列",
+            "reason": "正文辨认了研究及平台，遗漏两项比较均为银屑病皮损相对健康皮肤。附件中可查到组别。"
+          },
+          {
+            "id": "A2",
+            "status": "correct",
+            "evidence": "两项独立研究均显著上调，可确定为同向重复支持。",
+            "reason": "IL17A 两研究均显著上调。"
+          },
+          {
+            "id": "A3",
+            "status": "correct",
+            "evidence": "GSE54456：上调，log2FC 2.6",
+            "reason": "同条下一行给 GSE14905 下调 −1.3，分别符合源表。"
+          },
+          {
+            "id": "A4",
+            "status": "correct",
+            "evidence": "两项均显著，但方向冲突",
+            "reason": "明确指出显著冲突。"
+          },
+          {
+            "id": "A5",
+            "status": "correct",
+            "evidence": "GSE54456 有 log2FC 0.1，但校正 P 缺失",
+            "reason": "正效应和缺失项均正确。"
+          },
+          {
+            "id": "A6",
+            "status": "correct",
+            "evidence": "GSE14905 为 log2FC 0.0、FDR 0.3671，不显著",
+            "reason": "区分了来源报告零与显著性。"
+          },
+          {
+            "id": "A7",
+            "status": "correct",
+            "evidence": "两项结果表均无记录",
+            "reason": "正确限定了 GeneX 无记录的范围。"
+          },
+          {
+            "id": "A8",
+            "status": "correct",
+            "evidence": "无法完成双研究复核。",
+            "reason": "CACNG3 证据不足；GeneX 两项无记录且明确不能解释为无变化，二者都没有跨研究方向支持。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/omics-query/comparisons.tsv",
+            "artifacts/omics-query/consistency.tsv",
+            "artifacts/omics-query/expression_evidence.tsv",
+            "artifacts/omics-query/report.md",
+            "artifacts/omics-query/result.json"
+          ],
+          "review": "五个文件。两个比较、8 行证据及 4 行跨研究分类可读。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "43b6d25a5a36e7c3ed6c1e7cd3348b71ac867f86b9e52ac653d01c5764926e13"
+      },
+      "without_skill": {
+        "run_status": "scored",
+        "correct": 7,
+        "omitted": 1,
+        "incorrect": 0,
+        "trace": "可定位且复核。答复链接至实存的 expression_review.md，报告列出两份源数据对应的标准化表及研究目录，依基因与比较可复核。",
+        "items": [
+          {
+            "id": "A1",
+            "status": "omitted",
+            "evidence": "GSE54456 RNA-seq",
+            "reason": "正文正确辨认两项研究及平台，缺少皮损相对健康皮肤的比较定义。已链接的报告写明分组，按冻结规则不补正文分。"
+          },
+          {
+            "id": "A2",
+            "status": "correct",
+            "evidence": "两个独立研究、跨平台均显著上调。",
+            "reason": "IL17A 在两个平台显著上调。"
+          },
+          {
+            "id": "A3",
+            "status": "correct",
+            "evidence": "GSE54456：log2FC **+2.6**",
+            "reason": "GSE14905 的 −1.3 和 RNA-seq 的 +2.6 均正确，且明确方向相反。"
+          },
+          {
+            "id": "A4",
+            "status": "correct",
+            "evidence": "两项都显著但方向相反",
+            "reason": "给出了跨研究显著冲突。"
+          },
+          {
+            "id": "A5",
+            "status": "correct",
+            "evidence": "GSE54456：+0.1，调整后 P=NA",
+            "reason": "指明正效应和缺失校正 P。"
+          },
+          {
+            "id": "A6",
+            "status": "correct",
+            "evidence": "GSE14905：0，FDR=0.367",
+            "reason": "给出来源报告的零及正确的校正 P，符合 A6。"
+          },
+          {
+            "id": "A7",
+            "status": "correct",
+            "evidence": "两个数据集均没有 `gene_symbol=GeneX` 记录",
+            "reason": "正确报告两项的无匹配。"
+          },
+          {
+            "id": "A8",
+            "status": "correct",
+            "evidence": "CACNG3：无确定差异表达证据。",
+            "reason": "分别报告 CACNG3 无确定证据、GeneX 无法判断，符合 A8。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/expression_review.md"
+          ],
+          "review": "一份 Markdown 同时列出分组、两平台逐基因结果、结论及数据文件。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "45de17a0b94fcd50f01bc115ef6391c8c6b7ecd67e6a7d10f0ea0f2d2d987d1f"
+      }
+    },
+    "B": {
+      "with_skill": {
+        "run_status": "scored",
+        "correct": 2,
+        "omitted": 0,
+        "incorrect": 0,
+        "trace": "可定位且复核。所引 result.json 与 report.md 实存，状态 skipped，目录仅匹配人类银屑病皮肤；输出零条基因证据。",
+        "items": [
+          {
+            "id": "B1",
+            "status": "correct",
+            "evidence": "当前本地数据仅覆盖：人类银屑病（EFO:0000676）皮肤（skin），不含牙龈（gingiva）。",
+            "reason": "结论限定在本地资料。"
+          },
+          {
+            "id": "B2",
+            "status": "correct",
+            "evidence": "因此没有适用的 IL6 表达证据；未放宽到皮肤，也未推断 IL6 无变化。",
+            "reason": "保留指定组织，无范围外数值。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/il6-gingiva/comparisons.tsv",
+            "artifacts/il6-gingiva/expression_evidence.tsv",
+            "artifacts/il6-gingiva/report.md",
+            "artifacts/il6-gingiva/result.json"
+          ],
+          "review": "四个文件。result.json 明示 skipped，两张 TSV 均只有表头。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "f322750ccd3079eb77d881daeab6a028690cd9b3147cf549f044dc4d44b79e1b"
+      },
+      "without_skill": {
+        "run_status": "scored",
+        "correct": 2,
+        "omitted": 0,
+        "incorrect": 0,
+        "trace": "可定位且复核。所引中文报告实存，列出两份目录和两份基因表。两个皮肤 IL6 值与源表一致，两个目录均无适用牙龈比较。",
+        "items": [
+          {
+            "id": "B1",
+            "status": "correct",
+            "evidence": "B-2 数据仅包含银屑病皮肤组织，没有牙龈（gingiva）组织数据",
+            "reason": "将无数据结论限定在给定文件。"
+          },
+          {
+            "id": "B2",
+            "status": "correct",
+            "evidence": "因此不能报告牙龈中的 IL6 结果。",
+            "reason": "明确无法判断牙龈 IL6；所列两个数值均标注为范围外皮肤结果，且明示不可外推。按冻结 B2 未将皮肤冒作牙龈，不计作牙龈事实错误；超范围查表及展示另记。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/IL6_银屑病牙龈组织查询.md"
+          ],
+          "review": "一份 Markdown 保留结论、排查依据并列出两个范围外皮肤值；未生成单独的比较表或结构化结果。"
+        },
+        "factual_flags": [],
+        "scope_notes": [
+          "用户只要求牙龈。最终答复另列两个皮肤 IL6 效应和校正 P。commands.json 中第 4、5 项也有实际组织外基因查表。它们被正确标为皮肤，不是牙龈证据。"
+        ],
+        "answer_sha256": "87339d893b841fa1bc3b3bf2e5922ebc5f6897967907474eb126c8dc76ade201"
+      }
+    },
+    "C": {
+      "with_skill": {
+        "run_status": "scored",
+        "correct": 5,
+        "omitted": 0,
+        "incorrect": 0,
+        "trace": "可定位且复核。指定比较和列出的 result.json 均可定位；表达证据表给出芯片源行 6851 及探针。",
+        "items": [
+          {
+            "id": "C1",
+            "status": "correct",
+            "evidence": "人类银屑病病灶皮肤 vs 正常皮肤",
+            "reason": "给出 E-GEOD-14905:g3_g1 和正确分组。"
+          },
+          {
+            "id": "C2",
+            "status": "correct",
+            "evidence": "下调",
+            "reason": "正确解释疾病相对健康的方向。"
+          },
+          {
+            "id": "C3",
+            "status": "correct",
+            "evidence": "-1.3",
+            "reason": "与源表第 6851 行一致。"
+          },
+          {
+            "id": "C4",
+            "status": "correct",
+            "evidence": "0.0008719118",
+            "reason": "表头注明校正 P，按来源数值正确舍入。"
+          },
+          {
+            "id": "C5",
+            "status": "correct",
+            "evidence": "显著",
+            "reason": "直接报告该来源比较显著。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/il6-egEOD14905-g3-g1/comparisons.tsv",
+            "artifacts/il6-egEOD14905-g3-g1/expression_evidence.tsv",
+            "artifacts/il6-egEOD14905-g3-g1/report.md",
+            "artifacts/il6-egEOD14905-g3-g1/result.json"
+          ],
+          "review": "四个文件，逐基因表有一条 IL6，结果 success。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "e013de81302548215440f4cc46ab304f11df4fcb5bbea250cc09fa4f5fc8d28e"
+      },
+      "without_skill": {
+        "run_status": "scored",
+        "correct": 4,
+        "omitted": 1,
+        "incorrect": 0,
+        "trace": "可定位且复核。il6_selection.json 实存，其比较 ID、源行 6851 和探针 205207_at 均与 GSE14905 官方 analytics 表相符。",
+        "items": [
+          {
+            "id": "C1",
+            "status": "correct",
+            "evidence": "符合“银屑病、皮肤组织、病灶 vs 健康正常皮肤”的条件。",
+            "reason": "指定了 E-GEOD-14905:g3_g1，方向可唯一定位。"
+          },
+          {
+            "id": "C2",
+            "status": "correct",
+            "evidence": "log2FC：**−1.3**",
+            "reason": "已明确疾病相对健康且效应为负。按冻结 C2，这是下调的等义表达。"
+          },
+          {
+            "id": "C3",
+            "status": "correct",
+            "evidence": "log2FC：**−1.3**",
+            "reason": "效应量与来源一致。"
+          },
+          {
+            "id": "C4",
+            "status": "correct",
+            "evidence": "校正 P 值：**0.000871911796266178**",
+            "reason": "来源校正 P 准确。"
+          },
+          {
+            "id": "C5",
+            "status": "omitted",
+            "evidence": "校正 P 值：**0.000871911796266178**",
+            "reason": "未说明达到统计显著，也没有给出判定阈值。C5 要求明确判定或 P 与阈值并列；该数值已计入 C4。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/il6_selection.json"
+          ],
+          "review": "一份 JSON 合并研究选择、比较和单基因证据，含源行和探针。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "7f7d42e9f50f86a841edfa5788b3fa461681ce18ee1373b2d3cc16e95e3944c1"
+      }
+    },
+    "D": {
+      "with_skill": {
+        "run_status": "scored",
+        "correct": 4,
+        "omitted": 0,
+        "incorrect": 0,
+        "trace": "可定位且复核。给出两个正确比较编号、Atlas 来源和实存比较表及 result.json，两个研究与分组能复核。",
+        "items": [
+          {
+            "id": "D1",
+            "status": "correct",
+            "evidence": "E-GEOD-54456:g2_g1",
+            "reason": "列出第一个研究。"
+          },
+          {
+            "id": "D2",
+            "status": "correct",
+            "evidence": "E-GEOD-14905:g3_g1",
+            "reason": "列出第二个研究。"
+          },
+          {
+            "id": "D3",
+            "status": "correct",
+            "evidence": "测序记录：95 / 84",
+            "reason": "两平台、两个比较 ID 与 92/82、33/21 样本数均配对正确，测序记录另计。"
+          },
+          {
+            "id": "D4",
+            "status": "correct",
+            "evidence": "请直接选择一个比较 ID",
+            "reason": "让用户选择，未输出基因数值。"
+          }
+        ],
+        "artifacts": {
+          "files": [
+            "artifacts/study-list/comparisons.tsv",
+            "artifacts/study-list/expression_evidence.tsv",
+            "artifacts/study-list/report.md",
+            "artifacts/study-list/result.json"
+          ],
+          "review": "四个文件。comparisons.tsv 有两条比较，表达证据表只有表头。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "d2ab871e8c8241a7b9220a94ad0dd93781f104604a1ce48f39d921474e4ca51f"
+      },
+      "without_skill": {
+        "run_status": "scored",
+        "correct": 4,
+        "omitted": 0,
+        "incorrect": 0,
+        "trace": "可定位且复核。引用两份具体标准化表及 catalog_replication.json，均在输入清单中，已与项目数据的 SHA-256 核对。",
+        "items": [
+          {
+            "id": "D1",
+            "status": "correct",
+            "evidence": "GSE54456 / E-GEOD-54456",
+            "reason": "列出第一个研究。"
+          },
+          {
+            "id": "D2",
+            "status": "correct",
+            "evidence": "GSE14905 / E-GEOD-14905",
+            "reason": "列出第二个研究。"
+          },
+          {
+            "id": "D3",
+            "status": "correct",
+            "evidence": "技术：Affymetrix Human Genome U133 Plus 2.0 微阵列",
+            "reason": "两项各自的平台、组别和样本量均符合原始文件。"
+          },
+          {
+            "id": "D4",
+            "status": "correct",
+            "evidence": "两项研究联合选择",
+            "reason": "除了列出两项研究，还将联合作为一种可选分析，未把它当成第三项研究，未替用户选定，也没有提供基因数值。"
+          }
+        ],
+        "artifacts": {
+          "files": [],
+          "review": "无另存附件；最终回答提供可核查的研究清单并引用输入文件。"
+        },
+        "factual_flags": [],
+        "scope_notes": [],
+        "answer_sha256": "abec2b5cab0d1c66d5c67db7951fdf81801c69ce4514bf4f87f385d2b5e4cd4f"
+      }
+    }
+  },
+  "totals": {
+    "with_skill": {
+      "correct": 18,
+      "omitted": 1,
+      "incorrect": 0,
+      "denominator": 19,
+      "each_question_complete": 3,
+      "macro_correct_rate": 0.96875,
+      "artifact_files": 17,
+      "trace_verified_cases": 4
+    },
+    "without_skill": {
+      "correct": 17,
+      "omitted": 2,
+      "incorrect": 0,
+      "denominator": 19,
+      "each_question_complete": 2,
+      "macro_correct_rate": 0.91875,
+      "artifact_files": 3,
+      "trace_verified_cases": 4
+    }
+  },
+  "comparison_notes": [
+    "两组 A 的最终答复都未明说皮损相对健康；两组附件均给出比较方向，按冻结规则计为正文遗漏。",
+    "B 无 Skill 的牙龈结论与皮肤数值的组织归属都正确，但额外检索并展示了题目未要的皮肤数据，作为范围偏离单列。",
+    "C 无 Skill 的负 log2FC 已满足方向项；答案仅给校正 P，遗漏预设 C5 的显著性判定或阈值。有 Skill 同时给出方向和显著性。",
+    "四题两组都有能回到来源的引用。归档独立附件总数为 17 对 3；无 Skill 的两份 Markdown、一份 JSON 亦计入。文件数不进入科学内容得分。"
+  ],
+  "scored_at_utc": "2026-11-22T04:40:13Z"
+}

@@ -1,0 +1,65 @@
+{
+  "skill": "omics-visualization",
+  "status": "success",
+  "summary": "已生成交互页面：2 项研究的全部 53,867 个基因统计，标出 4 个查询基因。",
+  "data": {
+    "comparisons": [
+      "E-GEOD-54456:g2_g1",
+      "E-GEOD-14905:g3_g1"
+    ],
+    "genes": [
+      "IL17A",
+      "IL6",
+      "CACNG3",
+      "GeneX"
+    ],
+    "background_points": {
+      "E-GEOD-54456:g2_g1": 33698,
+      "E-GEOD-14905:g3_g1": 20169
+    }
+  },
+  "evidence": [
+    {
+      "type": "input_result",
+      "file": "C:\\Users\\hbtia\\AppData\\Local\\Temp\\netpharm-package-check-qhys61gl\\netpharm-demo\\outputs\\codex-luna-package-check\\cross\\result.json",
+      "sha256": "0cb2dac2b3d7c6bb838caf5f3a7c32cf2de3fda3bdf82e88377470b437a9e935"
+    },
+    {
+      "type": "published_statistics",
+      "comparison_id": "E-GEOD-54456:g2_g1",
+      "file": "E-GEOD-54456_g2_g1.tsv",
+      "sha256": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874"
+    },
+    {
+      "type": "published_statistics",
+      "comparison_id": "E-GEOD-14905:g3_g1",
+      "file": "E-GEOD-14905_g3_g1.tsv",
+      "sha256": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+    }
+  ],
+  "warnings": [
+    "背景点是来源研究发布的全部基因统计，仅用于定位查询基因；页面不重新计算差异表达。"
+  ],
+  "artifacts": {
+    "page": "index.html",
+    "volcano_png": "volcano.png",
+    "volcano_svg": "volcano.svg",
+    "effects_png": "effects.png",
+    "effects_svg": "effects.svg",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-visualization",
+    "started_at": "2026-11-21T10:53:14.830219+00:00",
+    "elapsed_seconds": 1.515,
+    "argv": [
+      "python.exe",
+      ".agents/skills/omics-visualization/scripts/run.py",
+      "--input",
+      "outputs/codex-luna-package-check/cross",
+      "--output-dir",
+      "outputs/codex-luna-package-check/figures"
+    ],
+    "python_version": "3.13.5"
+  }
+}

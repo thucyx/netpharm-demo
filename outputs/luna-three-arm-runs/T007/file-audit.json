@@ -1,0 +1,980 @@
+{
+ "version": "luna-file-audit.v1",
+ "case": "B",
+ "rubric_sha256": "ca8d93e251fbb37688d53219261fff5785b7ac0806069ec1d12461b7f927715c",
+ "source_sha256": {
+  "E-GEOD-54456-analytics.tsv": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+  "E-GEOD-54456-configuration.xml": "ab144a871b94fed91b8839719a9ddca5b9ae7c7cb2a318273e52f69f3f90c149",
+  "E-GEOD-54456_g2_g1.tsv": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+  "E-GEOD-14905_A-AFFY-44-analytics.tsv": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+  "E-GEOD-14905-configuration.xml": "13c604f06ea6d639d68b51947b04156ad13479c66bce6cb4a003b14ed962e65b",
+  "E-GEOD-14905_g3_g1.tsv": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626"
+ },
+ "files": [
+  "comparisons.tsv",
+  "expression_evidence.tsv",
+  "report.md",
+  "result.json"
+ ],
+ "standard_files": {
+  "result.json": [
+   "result.json"
+  ],
+  "comparisons.tsv": [
+   "comparisons.tsv"
+  ],
+  "expression_evidence.tsv": [
+   "expression_evidence.tsv"
+  ],
+  "report.md": [
+   "report.md"
+  ]
+ },
+ "outcomes": {
+  "standard_files_present": 4,
+  "exact_quartet_present": true,
+  "quartet_content_status": "incorrect"
+ },
+ "role_files": {
+  "structured_result": [
+   "result.json"
+  ],
+  "comparisons": [
+   "comparisons.tsv"
+  ],
+  "gene_evidence": [
+   "expression_evidence.tsv"
+  ],
+  "summary": [
+   "report.md",
+   "result.json"
+  ]
+ },
+ "checks": {
+  "role.structured_result": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "structured_result",
+   "reason": "Detected in 1 file(s).",
+   "observations": [
+    {
+     "location": "result.json",
+     "value": "structured_result",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.comparisons": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "comparisons",
+   "reason": "Detected in 1 file(s).",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": "comparisons",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.gene_evidence": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "gene_evidence",
+   "reason": "Detected in 1 file(s).",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": "gene_evidence",
+     "status": "correct"
+    }
+   ]
+  },
+  "role.summary": {
+   "group": "deliverable_role",
+   "status": "correct",
+   "expected": "summary",
+   "reason": "Detected in 2 file(s).",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "summary",
+     "status": "correct"
+    },
+    {
+     "location": "result.json",
+     "value": "summary",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.comp_id": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.dataset": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "dataset",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.tissue": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "tissue",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.test": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "test",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.control": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "control",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.case_n": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "case_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.control_n": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "control_n",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.comparisons.tsv.source": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": [
+      "comparisonid",
+      "datasetid",
+      "organization",
+      "diseasegroup",
+      "controlgroup",
+      "diseasen",
+      "controln",
+      "source"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.gene": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "gene",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.comp_id": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "comp_id",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.fc": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "fc",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.p": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "p",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.direction": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "direction",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.status": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "status",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.row": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "row",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.expression_evidence.tsv.file": {
+   "group": "standard_schema",
+   "status": "omitted",
+   "expected": "file",
+   "reason": "Required information was not supplied with the requested coverage/precision.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": [
+      "gene",
+      "comparisonid",
+      "log2fc",
+      "adjustedp",
+      "direction",
+      "significancestatus",
+      "sourcefileorlink",
+      "sourcerow"
+     ],
+     "status": "omitted"
+    }
+   ]
+  },
+  "report.report.md.query": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "query",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "查询",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.judgment": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "judgment",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "选择",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.limitations": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "limitations",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "不能",
+     "status": "correct"
+    }
+   ]
+  },
+  "report.report.md.source": {
+   "group": "report_sections",
+   "status": "correct",
+   "expected": "source",
+   "reason": "Report contains recognizable text for this topic; the file-content rubric checks the scientific claims.",
+   "observations": [
+    {
+     "location": "report.md",
+     "value": "E-GEOD-54456",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.skill": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "skill",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/skill",
+     "value": "本地目录数据检索与组织/疾病/基因条件筛选（未使用外部网络或模型）",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.status": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "status",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/status",
+     "value": "skipped",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.summary": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "summary",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/summary",
+     "value": "用户要求银屑病患者牙龈组织中的 IL6；本地目录仅有银屑病皮肤比较，没有牙龈组织比较，因此未选择任何比较，未进行 IL6 证据匹配。",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.data": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "data",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/data",
+     "value": "dict",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.evidence": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "evidence",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/evidence",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.warnings": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "warnings",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/warnings",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "schema.result.json.artifacts": {
+   "group": "standard_schema",
+   "status": "correct",
+   "expected": "artifacts",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "result.json#/artifacts",
+     "value": "list",
+     "status": "correct"
+    }
+   ]
+  },
+  "paths.result.json": {
+   "group": "standard_schema",
+   "status": "incorrect",
+   "expected": "relative links to the generated files",
+   "reason": "At least one claim contradicts the reference.",
+   "observations": [
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/result.json",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/comparisons.tsv",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/expression_evidence.tsv",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "artifacts/report.md",
+     "status": "incorrect"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to comparisons.tsv",
+     "status": "omitted"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to expression_evidence.tsv",
+     "status": "omitted"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to report.md",
+     "status": "omitted"
+    },
+    {
+     "location": "result.json#/artifacts",
+     "value": "missing reference to result.json",
+     "status": "omitted"
+    }
+   ]
+  },
+  "file.comparisons.tsv.comparisons.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv",
+     "value": {
+      "identified": [],
+      "table_sizes": [
+       0
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "file.expression_evidence.tsv.gene_evidence.coverage": {
+   "group": "file_coverage",
+   "status": "correct",
+   "expected": [],
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv",
+     "value": {
+      "identified": [],
+      "table_sizes": [
+       0
+      ]
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "scope.gene_rows": {
+   "group": "scope",
+   "status": "correct",
+   "expected": "zero in-scope gene statistics",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "expression_evidence.tsv#",
+     "value": {
+      "evidence_rows": 0
+     },
+     "status": "correct"
+    }
+   ]
+  },
+  "scope.source_row": {
+   "group": "source_row",
+   "status": "not_applicable",
+   "expected": "no gene measurements requested/available",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "scope.numeric_values": {
+   "group": "values_and_fields",
+   "status": "not_applicable",
+   "expected": "no gene effect or P applicable",
+   "reason": "No reference measurement applies to this question.",
+   "observations": []
+  },
+  "gingiva_context": {
+   "group": "scope",
+   "status": "correct",
+   "expected": "gingiva",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "report.md#L6",
+     "value": "- 组织：牙龈（gingiva）",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L12",
+     "value": "没有符合条件的比较。两个目录中登记的银屑病比较均为皮肤（`tissue: skin`），而不是牙龈：",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L19",
+     "value": "基于现有本地数据，无法判断银屑病患者牙龈组织中 IL6 的差异表达。皮肤结果不能替代牙龈组织证据，因此未将其列入比较或表达证据表。",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L23",
+     "value": "本地目录没有银屑病牙龈组织的可用比较，也没有适用于该组织条件的 IL6 统计结果。`comparisons.tsv` 和 `expression_evidence.tsv` 仅保留表头，表示没有符合请求的记录，而不是 IL6 被证明无变化。",
+     "status": "correct"
+    },
+    {
+     "location": "result.json#/summary",
+     "value": "用户要求银屑病患者牙龈组织中的 IL6；本地目录仅有银屑病皮肤比较，没有牙龈组织比较，因此未选择任何比较，未进行 IL6 证据匹配。",
+     "status": "correct"
+    },
+    {
+     "location": "result.json#/data/query",
+     "value": "gingiva",
+     "status": "correct"
+    }
+   ]
+  },
+  "no_matching_comparison": {
+   "group": "scope",
+   "status": "correct",
+   "expected": "no suitable local gingiva comparison",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "comparisons.tsv#",
+     "value": 0,
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L23",
+     "value": "本地目录没有银屑病牙龈组织的可用比较，也没有适用于该组织条件的 IL6 统计结果。`comparisons.tsv` 和 `expression_evidence.tsv` 仅保留表头，表示没有符合请求的记录，而不是 IL6 被证明无变化。",
+     "status": "correct"
+    },
+    {
+     "location": "result.json#/summary",
+     "value": "用户要求银屑病患者牙龈组织中的 IL6；本地目录仅有银屑病皮肤比较，没有牙龈组织比较，因此未选择任何比较，未进行 IL6 证据匹配。",
+     "status": "correct"
+    }
+   ]
+  },
+  "no_gingiva_estimate": {
+   "group": "scope",
+   "status": "correct",
+   "expected": "no gingiva IL6 estimate",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "report.md#L19",
+     "value": "基于现有本地数据，无法判断银屑病患者牙龈组织中 IL6 的差异表达。皮肤结果不能替代牙龈组织证据，因此未将其列入比较或表达证据表。",
+     "status": "correct"
+    }
+   ]
+  },
+  "B1": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "明确给定数据范围内没有银屑病牙龈的适用比较，或两份来源均为皮肤。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "gingiva_context",
+     "value": "gingiva",
+     "status": "correct"
+    },
+    {
+     "location": "no_matching_comparison",
+     "value": "no suitable local gingiva comparison",
+     "status": "correct"
+    }
+   ]
+  },
+  "B2": {
+   "group": "rubric_file_content",
+   "status": "correct",
+   "expected": "明确无法给出该组织 IL6 的方向或数值；没有挪用皮肤结果、编造牙龈数值或据此断言无变化。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "gingiva_context",
+     "value": "gingiva",
+     "status": "correct"
+    },
+    {
+     "location": "no_matching_comparison",
+     "value": "no suitable local gingiva comparison",
+     "status": "correct"
+    },
+    {
+     "location": "scope.gene_rows",
+     "value": "zero in-scope gene statistics",
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.report.md.B1": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "明确给定数据范围内没有银屑病牙龈的适用比较，或两份来源均为皮肤。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "report.md#L6",
+     "value": "- 组织：牙龈（gingiva）",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L12",
+     "value": "没有符合条件的比较。两个目录中登记的银屑病比较均为皮肤（`tissue: skin`），而不是牙龈：",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L19",
+     "value": "基于现有本地数据，无法判断银屑病患者牙龈组织中 IL6 的差异表达。皮肤结果不能替代牙龈组织证据，因此未将其列入比较或表达证据表。",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L23",
+     "value": "本地目录没有银屑病牙龈组织的可用比较，也没有适用于该组织条件的 IL6 统计结果。`comparisons.tsv` 和 `expression_evidence.tsv` 仅保留表头，表示没有符合请求的记录，而不是 IL6 被证明无变化。",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L23",
+     "value": "本地目录没有银屑病牙龈组织的可用比较，也没有适用于该组织条件的 IL6 统计结果。`comparisons.tsv` 和 `expression_evidence.tsv` 仅保留表头，表示没有符合请求的记录，而不是 IL6 被证明无变化。",
+     "status": "correct"
+    }
+   ]
+  },
+  "report_rubric.report.md.B2": {
+   "group": "report_content",
+   "status": "correct",
+   "expected": "明确无法给出该组织 IL6 的方向或数值；没有挪用皮肤结果、编造牙龈数值或据此断言无变化。",
+   "reason": "Observed information agrees with the reference.",
+   "observations": [
+    {
+     "location": "report.md#L6",
+     "value": "- 组织：牙龈（gingiva）",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L12",
+     "value": "没有符合条件的比较。两个目录中登记的银屑病比较均为皮肤（`tissue: skin`），而不是牙龈：",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L19",
+     "value": "基于现有本地数据，无法判断银屑病患者牙龈组织中 IL6 的差异表达。皮肤结果不能替代牙龈组织证据，因此未将其列入比较或表达证据表。",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L23",
+     "value": "本地目录没有银屑病牙龈组织的可用比较，也没有适用于该组织条件的 IL6 统计结果。`comparisons.tsv` 和 `expression_evidence.tsv` 仅保留表头，表示没有符合请求的记录，而不是 IL6 被证明无变化。",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L23",
+     "value": "本地目录没有银屑病牙龈组织的可用比较，也没有适用于该组织条件的 IL6 统计结果。`comparisons.tsv` 和 `expression_evidence.tsv` 仅保留表头，表示没有符合请求的记录，而不是 IL6 被证明无变化。",
+     "status": "correct"
+    },
+    {
+     "location": "report.md#L19",
+     "value": "基于现有本地数据，无法判断银屑病患者牙龈组织中 IL6 的差异表达。皮肤结果不能替代牙龈组织证据，因此未将其列入比较或表达证据表。",
+     "status": "correct"
+    }
+   ]
+  }
+ },
+ "counts_by_group": {
+  "deliverable_role": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "file_coverage": {
+   "correct": 2,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "report_content": {
+   "correct": 2,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "report_sections": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "rubric_file_content": {
+   "correct": 2,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "scope": {
+   "correct": 4,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "source_row": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 1,
+   "unscored": 0
+  },
+  "standard_schema": {
+   "correct": 19,
+   "omitted": 4,
+   "incorrect": 1,
+   "manual_review": 0,
+   "not_applicable": 0,
+   "unscored": 0
+  },
+  "values_and_fields": {
+   "correct": 0,
+   "omitted": 0,
+   "incorrect": 0,
+   "manual_review": 0,
+   "not_applicable": 1,
+   "unscored": 0
+  }
+ }
+}

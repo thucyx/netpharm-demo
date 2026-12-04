@@ -1,0 +1,7 @@
+{
+  "disease": "银屑病",
+  "tissue": "皮肤",
+  "species": "human",
+  "include_cross_platform": true,
+  "select_all_comparable": true
+}

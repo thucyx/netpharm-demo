@@ -1,0 +1,111 @@
+{
+  "disease": "rheumatoid arthritis",
+  "cohorts": [
+    {
+      "tissue": "滑膜",
+      "treatment": "rituximab",
+      "followup_weeks": "12",
+      "paired_samples": [
+        [
+          "RTX1 T0",
+          "RTX1 T12"
+        ],
+        [
+          "RTX2 T0",
+          "RTX2 T12"
+        ],
+        [
+          "RTX3 T0",
+          "RTX3 T12"
+        ],
+        [
+          "RTX4 T0",
+          "RTX4 T12"
+        ],
+        [
+          "RTX5 T0",
+          "RTX5 T12"
+        ],
+        [
+          "RTX6 T0",
+          "RTX6 T12"
+        ],
+        [
+          "RTX7 T0",
+          "RTX7 T12"
+        ],
+        [
+          "RTX8 T0",
+          "RTX8 T12"
+        ],
+        [
+          "RTX9 T0",
+          "RTX9 T12"
+        ],
+        [
+          "RTX10 T0",
+          "RTX10 T12"
+        ],
+        [
+          "RTX11 T0",
+          "RTX11 T12"
+        ],
+        [
+          "RTX12 T0",
+          "RTX12 T12"
+        ]
+      ],
+      "study": "GSE24742",
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24742",
+      "measure": "processed expression, descriptive differences",
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": -4.0797954999999995
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": 0.054534249999999895
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": -35.32855416666666
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": -0.9676291666666667
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ]
+    }
+  ]
+}

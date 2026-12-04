@@ -1,0 +1,5 @@
+IL17A
+TNF
+GCLC
+CACNG3
+GeneX

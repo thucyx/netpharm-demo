@@ -1,0 +1,34 @@
+{
+  "skill": "omics-research-report",
+  "status": "success",
+  "summary": "已根据双研究 omics-validation 结果生成中文报告，并完成已登记候选数值声明的自动核验。",
+  "data": {
+    "question": "IL17A、IL6、CACNG3、GeneX 在银屑病皮损相对正常皮肤的双研究表达复核及可视化说明",
+    "source_query": "outputs/codex-luna-package-check/cross/result.json",
+    "main_conclusions": [
+      "IL17A 两项研究同向且各自显著上调",
+      "IL6 两项研究均显著但方向相反",
+      "CACNG3 一项缺校正 P，另一项不显著",
+      "GeneX 两项研究均无记录"
+    ],
+    "check_scope": "报告中的 C01-C04 数值与结论行，使用 claims.json 登记并由 verify_claims.py 自动核验"
+  },
+  "evidence": [
+    {"path": "outputs/codex-luna-package-check/cross/result.json", "sha256": "0cb2dac2b3d7c6bb838caf5f3a7c32cf2de3fda3bdf82e88377470b437a9e935", "role": "双研究原始结果与 validation/consistency"},
+    {"path": "outputs/codex-luna-package-check/figures/index.html", "sha256": "0aa9f6189e59c8d7b9902a7fdf25543b45cca6249040e2579428c41eb1aa188e", "role": "可离线打开的交互图"},
+    {"path": "outputs/codex-luna-package-check/brief/claims.json", "sha256": "9e75c0311e3c235279a46ffb118d7c3745d793c50382be3067cb682fe677d8fa", "role": "报告声明及来源事实登记"},
+    {"path": "outputs/codex-luna-package-check/brief/claims_check.json", "sha256": "6818e8bc1ca2fdca05ede77975e55ebf39fad45cd1063d0c08bac6265995b7e5", "role": "自动数值核验结果"}
+  ],
+  "warnings": [
+    "自动核验只覆盖 claims.json 登记的报告声明，不替代科学推理或外部专家审核。",
+    "来源校正 P 沿用全基因集结果；跨平台效应量与 P 值未合并。",
+    "表达关联和方向重复不等于因果或疗效。"
+  ],
+  "artifacts": {
+    "report": "report.md",
+    "claims": "claims.json",
+    "claims_check": "claims_check.json",
+    "visualization": "../figures/index.html",
+    "source_result": "../cross/result.json"
+  }
+}

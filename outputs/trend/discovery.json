@@ -1,0 +1,124 @@
+{
+  "candidates": [
+    {
+      "study": "GSE314160",
+      "title": "Modulating HuR activity as a novel anti-psoriatic pharmacological strategy"
+    },
+    {
+      "study": "GSE307888",
+      "title": "Integrated Transcriptome and Metabolome Analysis Reveals Novel Metabolic Pathways and Metabolites in Moderate-to-Severe Psoriasis"
+    },
+    {
+      "study": "GSE312703",
+      "title": "Transcriptomic Profiling of Psoriatic Lesions by Tape-Stripping Reveals Site-Specific Differences"
+    },
+    {
+      "study": "GSE295706",
+      "title": "Early versus late hidradenitis suppurativa: Type 17 T-cell and B-cell inflammation precedes dermal tunnel and tertiary lymphoid structure formation"
+    },
+    {
+      "study": "GSE279422",
+      "title": "Integrated Clinical Trial and Molecular Profiling Reveals Immune Drivers of Chronic Hand Eczema"
+    },
+    {
+      "study": "GSE268958",
+      "title": "Molecular Profile of Interleukin-17RA Blockade by Brodalumab in Japanese Patients with Psoriasis: Results from the ESPRTI study"
+    },
+    {
+      "study": "GSE309097",
+      "title": "Dynamic neutrophil-keratinocyte communication network centered on IL-36/TNFSF15 responses characterizes inflammatory responses in generalized pustular psoriasis."
+    },
+    {
+      "study": "GSE305818",
+      "title": "Long-term remissions and marked decreases in resident memory T cells following high induction dosing with risankizumab in randomized patients with moderate-to-severe plaque psoriasis"
+    },
+    {
+      "study": "GSE212476",
+      "title": "Skin expression data from psoriasis patients treated with IL-17A inhibitor"
+    },
+    {
+      "study": "GSE212836",
+      "title": "Comparative Molecular Analysis of IL-17A and IL-23 Pathway Inhibition in Moderate-to-Severe Psoriasis: 4-Week Results from IXORA-R "
+    },
+    {
+      "study": "GSE277596",
+      "title": "Dissection of the immune landscape in Psoriatic Arthritis patients"
+    },
+    {
+      "study": "GSE277173",
+      "title": "Transcriptome analysis of subcutaneous adipose tissue from psoriatic lesion skin and peripheral non-lesional skin"
+    },
+    {
+      "study": "GSE283313",
+      "title": "Bulk RNA sequencing of skin biopsies from psoriasis patients treated with roflumilast or placebo"
+    },
+    {
+      "study": "GSE293996",
+      "title": "Transcriptome analysis of Generalized Pustular Psoriasis (GPP) versus Palmoplantar Pustular Psoriasis (PPP) uncovers raised potential markers of severity, atopy and anxiety in GPP"
+    },
+    {
+      "study": "GSE200637",
+      "title": "Serum extracellular vesicles miR-1305 and miR-6785-5p serve as biomarkers for disease severity in psoriasis"
+    },
+    {
+      "study": "GSE280414",
+      "title": "Gene expression analysis using RNA-Seq of pustular skin diseases"
+    },
+    {
+      "study": "GSE269981",
+      "title": "Single-cell RNA sequencing of chronic idiopathic erythroderma defines disease-specific markers"
+    },
+    {
+      "study": "GSE183547",
+      "title": "Small RNA Profiling of Lesional Psoriatic and Adjacent Normal Skin Tissues"
+    },
+    {
+      "study": "GSE252029",
+      "title": "Guselkumab reduces disease- and mechanism-related biomarkers more than adalimumab in patients with psoriasis: a VOYAGE 1 substudy"
+    },
+    {
+      "study": "GSE262954",
+      "title": "Secukinumab for the treatment of adult-onset pityriasis rubra pilaris: a single-arm clinical trial with transcriptomic analysis"
+    },
+    {
+      "study": "GSE235570",
+      "title": "A single-arm trial of guselkumab in the treatment of adults with pityriasis rubra pilaris (PRP)"
+    },
+    {
+      "study": "GSE261205",
+      "title": "A network-based framework to discover treatment-response-predicting biomarkers for complex diseases"
+    },
+    {
+      "study": "GSE215124",
+      "title": "Keratinocyte-derived circulating exosomal miRNAs as a novel biomarker of disease severity in psoriasis"
+    },
+    {
+      "study": "GSE256275",
+      "title": "Circulating Monocytes are Predictive and Responsive in Moderate-to-Severe Plaque Psoriasis Subjects Treated with Apremilast"
+    },
+    {
+      "study": "GSE243689",
+      "title": "Ankylosing spondylitis patients present a distinct CD8 T-cell subset with osteogenic and cytotoxic potential"
+    },
+    {
+      "study": "GSE251967",
+      "title": "Crnic Institute Human Trisome Project - JAK inhibition in Down syndrome: PolyA RNAseq from whole blood"
+    },
+    {
+      "study": "GSE233280",
+      "title": "Single-cell RNA sequencing reveals dysregulated fibroblast subclusters in prurigo nodularis"
+    },
+    {
+      "study": "GSE228421",
+      "title": "Using single-cell transcriptomics to characterise early mechanisms of psoriasis resolution"
+    },
+    {
+      "study": "GSE222043",
+      "title": "Immunoprofiling of Darier Disease patients"
+    },
+    {
+      "study": "GSE183047",
+      "title": "Single-cell genomics segregate different transcriptomic impacts of anti-IL-17A blockade on type 17 T-cells and regulatory immune cells in psoriasis skin"
+    }
+  ]
+}

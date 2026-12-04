@@ -1,0 +1,177 @@
+{
+  "skill": "omics-gene-normalization",
+  "status": "partial",
+  "summary": "10 个输入，映射到 9 个不同基因；输入顺序和重复保留。",
+  "query": {
+    "targets": [
+      "FLG",
+      "LOR",
+      "IVL",
+      "KRT16",
+      "KRT17",
+      "S100A7",
+      "DEFB4A",
+      "KRT10",
+      "CLDN1",
+      "DSG1"
+    ]
+  },
+  "data": {
+    "mapping": [
+      {
+        "input_index": 0,
+        "input_target": "FLG",
+        "normalized_target": "FLG",
+        "gene_id": "ENSG00000143631",
+        "gene_symbol": "FLG",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000143631",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 1,
+        "input_target": "LOR",
+        "normalized_target": "LOR",
+        "gene_id": null,
+        "gene_symbol": null,
+        "mapping_status": "unmapped",
+        "candidate_gene_ids": "",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 2,
+        "input_target": "IVL",
+        "normalized_target": "IVL",
+        "gene_id": "ENSG00000163207",
+        "gene_symbol": "IVL",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000163207",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 3,
+        "input_target": "KRT16",
+        "normalized_target": "KRT16",
+        "gene_id": "ENSG00000186832",
+        "gene_symbol": "KRT16",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000186832",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 4,
+        "input_target": "KRT17",
+        "normalized_target": "KRT17",
+        "gene_id": "ENSG00000128422",
+        "gene_symbol": "KRT17",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000128422",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 5,
+        "input_target": "S100A7",
+        "normalized_target": "S100A7",
+        "gene_id": "ENSG00000143556",
+        "gene_symbol": "S100A7",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000143556",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 6,
+        "input_target": "DEFB4A",
+        "normalized_target": "DEFB4A",
+        "gene_id": "ENSG00000171711",
+        "gene_symbol": "DEFB4A",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000171711",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 7,
+        "input_target": "KRT10",
+        "normalized_target": "KRT10",
+        "gene_id": "ENSG00000186395",
+        "gene_symbol": "KRT10",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000186395",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 8,
+        "input_target": "CLDN1",
+        "normalized_target": "CLDN1",
+        "gene_id": "ENSG00000163347",
+        "gene_symbol": "CLDN1",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000163347",
+        "duplicate_of": null
+      },
+      {
+        "input_index": 9,
+        "input_target": "DSG1",
+        "normalized_target": "DSG1",
+        "gene_id": "ENSG00000134760",
+        "gene_symbol": "DSG1",
+        "mapping_status": "symbol",
+        "candidate_gene_ids": "ENSG00000134760",
+        "duplicate_of": null
+      }
+    ],
+    "targets": [
+      "FLG",
+      "LOR",
+      "IVL",
+      "KRT16",
+      "KRT17",
+      "S100A7",
+      "DEFB4A",
+      "KRT10",
+      "CLDN1",
+      "DSG1"
+    ],
+    "reference_comparisons": [
+      "E-GEOD-54456:g2_g1"
+    ],
+    "reference_scope": "来源研究缓存中的 Ensembl ID / gene symbol；不是全物种基因同义词服务",
+    "unique_mapped_genes": 9
+  },
+  "evidence": [
+    {
+      "type": "upstream_result",
+      "skill": "omics-study-selection",
+      "file": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\stages\\omics-study-selection\\result.json",
+      "sha256": "e138aa46d3aef90882e0d9e79389f1fca3be5d4879522e2591d925a536db7cae"
+    }
+  ],
+  "warnings": [
+    "映射到唯一 ID 不代表具有唯一芯片测量；多探针歧义在证据提取阶段保留。"
+  ],
+  "artifacts": {
+    "mapping": "gene_mapping.tsv",
+    "result": "result.json"
+  },
+  "execution": {
+    "skill": "omics-gene-normalization",
+    "invocation_kind": "skill_script",
+    "started_at": "2026-11-21T08:38:30.029590+00:00",
+    "finished_at": "2026-11-21T08:38:30.325554+00:00",
+    "elapsed_seconds": 0.2956,
+    "entrypoint": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\gene_normalization.py",
+    "entrypoint_sha256": "a46e5de1e564f81f51bdfbaf35394e94987b4a41965f2e977c1312d5d3445ff2",
+    "skill_definition_sha256": "712a13af303491fd5c2157923e7d272164d260efdfccefb24d06b8233c835409",
+    "argv": [
+      "D:\\miniconda\\python.exe",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\.agents\\skills\\omics-validation\\scripts\\stages\\gene_normalization.py",
+      "--selection",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\stages\\omics-study-selection\\result.json",
+      "--input",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\mapping-input.json",
+      "--output-dir",
+      "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo\\outputs\\baseline\\02_skin_barrier\\stages\\omics-gene-normalization"
+    ],
+    "working_directory": "E:\\Tsinghua\\Classes\\3.1\\生信交叉\\大作业\\netpharm-demo",
+    "python_version": "3.12.7"
+  }
+}

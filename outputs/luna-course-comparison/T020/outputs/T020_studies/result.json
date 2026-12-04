@@ -1,0 +1,190 @@
+{
+  "skill": "omics-validation",
+  "status": "partial",
+  "summary": "2 个候选比较；请明确选择，不按显著性挑选研究。 本次只检索研究元数据，未执行基因取数。",
+  "query": {
+    "disease": "银屑病",
+    "include_cross_platform": true
+  },
+  "data": {
+    "candidates": [
+      {
+        "id": "E-GEOD-54456:g2_g1",
+        "dataset_id": "E-GEOD-54456",
+        "disease_id": "EFO:0000676",
+        "species": "Homo sapiens",
+        "tissue": "skin",
+        "tissue_id": "UBERON:0000014",
+        "assay": "bulk_rna_seq",
+        "contrast": "disease_vs_control",
+        "comparison_name": "'psoriasis; lesional skin' vs 'normal; normal'",
+        "test_group": "lesional skin; psoriasis",
+        "reference_group": "normal; normal",
+        "disease_n": 92,
+        "control_n": 82,
+        "disease_runs": 95,
+        "control_runs": 84,
+        "sample_count_basis": "unique SDRF Assay Name (GSM); not sequencing runs",
+        "source": "Expression Atlas",
+        "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-54456",
+        "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54456",
+        "results_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-54456/E-GEOD-54456-analytics.tsv",
+        "source_version": "Tue, 14 Dec 2021 18:01:25 GMT",
+        "retrieved_at": "2026-09-26T02:04:51.970120+00:00",
+        "raw_file": "raw/E-GEOD-54456-analytics.tsv",
+        "raw_sha256": "3bb86fb04ab3f670b77c4665b4cafd39f6888acc73abfd6b7a3e973d74d83650",
+        "results_file": "E-GEOD-54456_g2_g1.tsv",
+        "results_sha256": "704c3ece96e74185e704a2e4a1a8f84b1fbbeb73ddbdb55a3793ac4e9ec34874",
+        "gene_count": 58735,
+        "log2fc_definition": "test (psoriasis lesional skin) / reference (normal skin)",
+        "p_value_type": "adjusted",
+        "adjustment_method": "Benjamini-Hochberg FDR (Atlas FAQ)",
+        "statistics_documentation": "https://ebi-gene-expression-group.github.io/atlas-faqs/atlas-faqs.html#where-do-the-p-values-come-from",
+        "analysis_methods_file": "raw/E-GEOD-54456-analysis-methods.tsv",
+        "methods": "Pipeline version\t<a href=\"http://nunofonseca.github.io/irap/\">iRAP</a> 1.0.1 \nAnalyzed Libraries\tSee <a href=\"Experiment Design\">experiment design</a>\nFiltering Step 1\tDiscard reads below minimum quality threshold\nFiltering Step 2\tCheck of bacterial contamination; discard offending reads\nFiltering Step 3\tDiscard reads with common uncalled characters (e.g. N)\nFiltering Step 4\tRemove reads from pair-end libraries that were orphaned by filtering steps 1-3\nRead Mapping\tAgainst genome reference (Ensembl release: 95) HISAT2 version: 2.1.0\nQuantification\tFeatureCounts version: 1.6.2\nDifferential Expression\tDESeq2 version: 1.10.1\nGene Set Overlap\tFisher (non-directional), FDR &lt; 0.1 using <a href=\"http://www.bioconductor.org/packages/release/bioc/html/piano.html\">piano</a> version 1.14.5\n\n",
+        "limitations": [
+          "使用 Atlas 标准 analytics 发布值；log2FC 已取整到约一位小数，零值不能证明生物学无变化。",
+          "95/84 条测序记录对应 92/82 个 GSM 样本；本程序不重新建模技术重复或样本协变量。",
+          "来源统计方法以该研究 analysis-methods 文件为准（DESeq2 1.10.1），不使用 FAQ 的旧通用 DESeq 描述。"
+        ],
+        "independent_study_id": "GSE54456",
+        "comparability_group": "psoriasis_lesional_skin_vs_healthy",
+        "replication_eligible": true,
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/24441097/"
+      },
+      {
+        "id": "E-GEOD-14905:g3_g1",
+        "dataset_id": "E-GEOD-14905",
+        "disease_id": "EFO:0000676",
+        "species": "Homo sapiens",
+        "tissue": "skin",
+        "tissue_id": "UBERON:0000014",
+        "assay": "bulk_microarray",
+        "platform": "Affymetrix Human Genome U133 Plus 2.0 (GPL570 / A-AFFY-44)",
+        "contrast": "disease_vs_control",
+        "comparison_name": "'lesional; psoriasis' vs 'normal'",
+        "test_group": "lesional; psoriasis",
+        "reference_group": "normal; normal",
+        "disease_n": 33,
+        "control_n": 21,
+        "disease_runs": null,
+        "control_runs": null,
+        "disease_assays": 33,
+        "control_assays": 21,
+        "sample_count_basis": "unique SDRF Source Name / GEO GSM; one microarray per selected sample",
+        "source": "Expression Atlas",
+        "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-GEOD-14905",
+        "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14905",
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/18648529/",
+        "results_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+        "source_version": "Tue, 14 Dec 2021 17:37:07 GMT",
+        "retrieved_at": "2026-10-02T15:26:46.994573+00:00",
+        "raw_file": "raw/E-GEOD-14905_A-AFFY-44-analytics.tsv",
+        "raw_sha256": "2c7564f322bdb243b021152b354f509159c30957ddebd87feba623fa64a72880",
+        "results_file": "E-GEOD-14905_g3_g1.tsv",
+        "results_sha256": "cf29f4ba48f726c30b1439e9a3c2291ac6587f9c1497c2b0270c440b21904626",
+        "gene_count": 21014,
+        "excluded_file": "E-GEOD-14905_g3_g1_excluded_measurements.json",
+        "excluded_sha256": "5abc6c60099f9c4977c435ba38d4e1077832d88c80d9bdd48f47f4a4c4c0e1db",
+        "excluded_gene_count": 20,
+        "raw_measurement_count": 21055,
+        "log2fc_definition": "test (psoriasis lesional skin) / reference (healthy normal skin)",
+        "p_value_type": "adjusted",
+        "adjustment_method": "Benjamini-Hochberg FDR (study analysis-methods.tsv)",
+        "statistics_documentation": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-GEOD-14905/E-GEOD-14905-analysis-methods.tsv",
+        "analysis_methods_file": "raw/E-GEOD-14905-analysis-methods.tsv",
+        "methods": "Normalization\tRMA using <a href=\"http://www.bioconductor.org/packages/release/bioc/html/oligo.html\">oligo</a> version 1.36.1. <a href=\"https://github.com/gxa/atlas/blob/master/scripts/R/arrayNormalization.R\">arrayNormalization.R</a>.\nDifferential expression statistics\tModerated <i>t</i>-statistics computed with <a href=\"http://www.bioconductor.org/packages/release/bioc/html/limma.html\">limma</a> version 3.28.21. Independent filtering performed using <a href=\"http://www.bioconductor.org/packages/release/bioc/html/genefilter.html\">genefilter</a> version 1.54.2, with gene variances as filter statistic. <i>p</i>-values adjusted using Benjamini & Hochberg (1995) <a href=\"http://www.jstor.org/stable/2346101\">FDR correction</a>. By default, significant differential expression called if adjusted <i>p</i> &lt;= 0.05.\nGene Set Enrichment Analysis\tFisher (non-directional), FDR &lt; 0.05 using <a href=\"http://www.bioconductor.org/packages/release/bioc/html/piano.html\">piano</a> version 1.10.2.\n",
+        "independent_study_id": "GSE14905",
+        "comparability_group": "psoriasis_lesional_skin_vs_healthy",
+        "replication_eligible": true,
+        "independence_basis": {
+          "baseline_study": "GSE54456",
+          "replication_study": "GSE14905",
+          "baseline_publication": "PMID:24441097 (2014)",
+          "replication_publication": "PMID:18648529 (2008)",
+          "baseline_submitter_institution": "University of Michigan",
+          "replication_submitter_institution": "MedImmune, LLC",
+          "shared_geo_sample_accessions": 0,
+          "geo_series_snapshots": [
+            "raw/GSE54456-series.txt",
+            "raw/GSE14905-series.txt"
+          ],
+          "interpretation": "Separate registered studies, publications and recruiting contexts; no shared GEO sample accessions or documented reuse found. Public de-identified data do not establish person-level identity exhaustively."
+        },
+        "probe_handling": {
+          "policy": "Exclude every gene with multiple analytics rows and every probe mapped to multiple genes; retain the upstream unique row unchanged otherwise.",
+          "upstream_scope": "Atlas processed analytics; annotations and any upstream probe summarization are inherited. Uniqueness is assessed within this published table, not the raw array design.",
+          "upstream_documentation": "https://ebi-gene-expression-group.github.io/atlas-faqs/atlas-faqs.html",
+          "project_selection_by_effect_or_p": false
+        },
+        "limitations": [
+          "这是 bulk 微阵列与 bulk RNA-seq 的跨平台复核；两项研究的效应量尺度、检测灵敏度和统计方法不同，不合并表达矩阵或效应量。",
+          "只使用病灶皮肤对健康人皮肤；同研究中的非病灶比较不计作独立研究。",
+          "Atlas 标准表中的 log2FC 约保留一位小数；零值不能解释为确定无变化。",
+          "保留上游已调整 P 值和 NA；不对查询子集重新校正，不从其他发布表拼接更精细的数值。",
+          "重复基因或歧义探针关系全部记入排除表；未排除的测量仍继承 Atlas 处理和注释的局限。",
+          "独立性基于研究登记、机构、论文与无重叠 GSM；公开脱敏登记无法穷尽证明受试者身份没有重合。"
+        ]
+      }
+    ],
+    "selected": null,
+    "selected_comparisons": [],
+    "disease": {
+      "id": "EFO:0000676",
+      "name": "psoriasis",
+      "aliases": [
+        "银屑病",
+        "牛皮癣",
+        "EFO_0000676",
+        "http://www.ebi.ac.uk/efo/EFO_0000676"
+      ]
+    },
+    "validation": [],
+    "retrieval_scope": "仅研究元数据，无候选基因统计",
+    "alpha": 0.05,
+    "mode": "metadata_only"
+  },
+  "evidence": [
+    {
+      "type": "study_catalog",
+      "file": ".\\.agents\\skills\\omics-validation\\data\\catalog_replication.json",
+      "sha256": "67d275a77b41e29919fea33351bb2c36d134a065054dcb5d35a97e9bb0b8e318"
+    }
+  ],
+  "warnings": [],
+  "artifacts": {
+    "comparisons": "comparisons.tsv",
+    "expression_evidence": "expression_evidence.tsv",
+    "report": "report.md",
+    "result": "result.json"
+  },
+  "request_context": {
+    "question": "银屑病有哪些可用研究？先列出让我选，先别查基因。",
+    "tissue_quote": null,
+    "effective_tissue": null
+  },
+  "execution": {
+    "skill": "omics-validation",
+    "invocation_kind": "python_helper",
+    "started_at": "2026-11-22T05:25:58.925651+00:00",
+    "finished_at": "2026-11-22T05:25:58.960505+00:00",
+    "elapsed_seconds": 0.0349,
+    "entrypoint": ".\\.agents\\skills\\omics-validation\\scripts\\run.py",
+    "entrypoint_sha256": "9e80b7b77f6f9b50acf7c1fe4493d9c1e0f3af4b7d1a019b1f09f3574bc012cd",
+    "skill_definition_sha256": "a941b67542a80bcfe551c0d987d7aa111f8dc40c626782701fdc154d25f3af51",
+    "argv": [
+      "python",
+      ".agents\\skills\\omics-validation\\scripts\\run.py",
+      "ask",
+      "studies",
+      "--question",
+      "银屑病有哪些可用研究？先列出让我选，先别查基因。",
+      "--disease",
+      "银屑病",
+      "--output-dir",
+      "outputs\\T020_studies"
+    ],
+    "working_directory": ".",
+    "python_version": "3.13.2"
+  }
+}

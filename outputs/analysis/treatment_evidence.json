@@ -1,0 +1,983 @@
+{
+  "schema_version": "treatment-evidence.v1",
+  "tasks": [
+    {
+      "id": "ra",
+      "disease": "类风湿关节炎",
+      "tissue": "滑膜",
+      "study": "GSE24742",
+      "mode": "followup",
+      "treatment": "利妥昔单抗",
+      "window": "12",
+      "targets": [
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GENEX"
+      ],
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": -4.0797954999999995
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": 0.054534249999999895
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": -35.32855416666666
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "12": {
+                "pairs": 12,
+                "mean_change": -0.9676291666666667
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ],
+      "paired_samples": [
+        [
+          "RTX1 T0",
+          "RTX1 T12"
+        ],
+        [
+          "RTX2 T0",
+          "RTX2 T12"
+        ],
+        [
+          "RTX3 T0",
+          "RTX3 T12"
+        ],
+        [
+          "RTX4 T0",
+          "RTX4 T12"
+        ],
+        [
+          "RTX5 T0",
+          "RTX5 T12"
+        ],
+        [
+          "RTX6 T0",
+          "RTX6 T12"
+        ],
+        [
+          "RTX7 T0",
+          "RTX7 T12"
+        ],
+        [
+          "RTX8 T0",
+          "RTX8 T12"
+        ],
+        [
+          "RTX9 T0",
+          "RTX9 T12"
+        ],
+        [
+          "RTX10 T0",
+          "RTX10 T12"
+        ],
+        [
+          "RTX11 T0",
+          "RTX11 T12"
+        ],
+        [
+          "RTX12 T0",
+          "RTX12 T12"
+        ]
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24742",
+      "raw_path": "outputs/original_baseline/new/ra.json",
+      "measure": "processed expression, descriptive differences",
+      "arms": {
+        "A": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "本地限定目录没有覆盖此疾病。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/A/ra/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/A/ra/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/A/ra/result.json",
+            "report.md": "outputs/original_baseline/A/ra/report.md"
+          },
+          "il6_log2fc": null
+        },
+        "B": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/B/ra/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/B/ra/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/B/ra/result.json",
+            "report.md": "outputs/original_baseline/B/ra/report.md"
+          },
+          "il6_log2fc": null
+        }
+      }
+    },
+    {
+      "id": "cd_colon",
+      "disease": "克罗恩病",
+      "tissue": "结肠",
+      "study": "GSE16879",
+      "mode": "followup",
+      "treatment": "英夫利昔单抗",
+      "window": "4–6",
+      "targets": [
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GENEX"
+      ],
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 8.483333333333333
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": -2.6722222222222225
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 61.12777777777778
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 0.5111111111111111
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ],
+      "paired_samples": [
+        [
+          "CDcR1_beforeT",
+          "CDcR1_afterT"
+        ],
+        [
+          "CDcR3_beforeT",
+          "CDcR3_afterT"
+        ],
+        [
+          "CDcR4_beforeT",
+          "CDcR4_afterT"
+        ],
+        [
+          "CDcR5_beforeT",
+          "CDcR5_afterT"
+        ],
+        [
+          "CDcR6_beforeT",
+          "CDcR6_afterT"
+        ],
+        [
+          "CDcR7_beforeT",
+          "CDcR7_afterT"
+        ],
+        [
+          "CDcR8_beforeT",
+          "CDcR8_afterT"
+        ],
+        [
+          "CDcR9_beforeT",
+          "CDcR9_afterT"
+        ],
+        [
+          "CDcR10_beforeT",
+          "CDcR10_afterT"
+        ],
+        [
+          "CDcR11_beforeT",
+          "CDcR11_afterT"
+        ],
+        [
+          "CDcR12_beforeT",
+          "CDcR12_afterT"
+        ],
+        [
+          "CDcNR1_beforeT",
+          "CDcNR1_afterT"
+        ],
+        [
+          "CDcNR2_beforeT",
+          "CDcNR2_afterT"
+        ],
+        [
+          "CDcNR3_beforeT",
+          "CDcNR3_afterT"
+        ],
+        [
+          "CDcNR4_beforeT",
+          "CDcNR4_afterT"
+        ],
+        [
+          "CDcNR5_beforeT",
+          "CDcNR5_afterT"
+        ],
+        [
+          "CDcNR6_beforeT",
+          "CDcNR6_afterT"
+        ],
+        [
+          "CDcNR7_beforeT",
+          "CDcNR7_afterT"
+        ]
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16879",
+      "raw_path": "outputs/original_baseline/new/cd_colon.json",
+      "measure": "processed expression, descriptive differences",
+      "arms": {
+        "A": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "本地限定目录没有覆盖此疾病。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/A/cd_colon/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/A/cd_colon/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/A/cd_colon/result.json",
+            "report.md": "outputs/original_baseline/A/cd_colon/report.md"
+          },
+          "il6_log2fc": null
+        },
+        "B": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/B/cd_colon/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/B/cd_colon/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/B/cd_colon/result.json",
+            "report.md": "outputs/original_baseline/B/cd_colon/report.md"
+          },
+          "il6_log2fc": null
+        }
+      }
+    },
+    {
+      "id": "cd_ileum",
+      "disease": "克罗恩病",
+      "tissue": "回肠",
+      "study": "GSE16879",
+      "mode": "followup",
+      "treatment": "英夫利昔单抗",
+      "window": "4–6",
+      "targets": [
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GENEX"
+      ],
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 2.2888888888888888
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": -4.3500000000000005
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": -115.46111111111112
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "4-6": {
+                "pairs": 18,
+                "mean_change": 0.5166666666666663
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ],
+      "paired_samples": [
+        [
+          "CDiR1_beforeT",
+          "CDiR1_afterT"
+        ],
+        [
+          "CDiR2_beforeT",
+          "CDiR2_afterT"
+        ],
+        [
+          "CDiR3_beforeT",
+          "CDiR3_afterT"
+        ],
+        [
+          "CDiR4_beforeT",
+          "CDiR4_afterT"
+        ],
+        [
+          "CDiR5_beforeT",
+          "CDiR5_afterT"
+        ],
+        [
+          "CDiR6_beforeT",
+          "CDiR6_afterT"
+        ],
+        [
+          "CDiR7_beforeT",
+          "CDiR7_afterT"
+        ],
+        [
+          "CDiR8_beforeT",
+          "CDiR8_afterT"
+        ],
+        [
+          "CDiNR1_beforeT",
+          "CDiNR1_afterT"
+        ],
+        [
+          "CDiNR2_beforeT",
+          "CDiNR2_afterT"
+        ],
+        [
+          "CDiNR3_beforeT",
+          "CDiNR3_afterT"
+        ],
+        [
+          "CDiNR4_beforeT",
+          "CDiNR4_afterT"
+        ],
+        [
+          "CDiNR5_beforeT",
+          "CDiNR5_afterT"
+        ],
+        [
+          "CDiNR6_beforeT",
+          "CDiNR6_afterT"
+        ],
+        [
+          "CDiNR7_beforeT",
+          "CDiNR7_afterT"
+        ],
+        [
+          "CDiNR8_beforeT",
+          "CDiNR8_afterT"
+        ],
+        [
+          "CDiNR9_beforeT",
+          "CDiNR9_afterT"
+        ],
+        [
+          "CDiNR10_beforeT",
+          "CDiNR10_afterT"
+        ]
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16879",
+      "raw_path": "outputs/original_baseline/new/cd_ileum.json",
+      "measure": "processed expression, descriptive differences",
+      "arms": {
+        "A": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "本地限定目录没有覆盖此疾病。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/A/cd_ileum/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/A/cd_ileum/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/A/cd_ileum/result.json",
+            "report.md": "outputs/original_baseline/A/cd_ileum/report.md"
+          },
+          "il6_log2fc": null
+        },
+        "B": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/B/cd_ileum/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/B/cd_ileum/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/B/cd_ileum/result.json",
+            "report.md": "outputs/original_baseline/B/cd_ileum/report.md"
+          },
+          "il6_log2fc": null
+        }
+      }
+    },
+    {
+      "id": "uc",
+      "disease": "溃疡性结肠炎",
+      "tissue": "结肠",
+      "study": "GSE16879",
+      "mode": "followup",
+      "treatment": "英夫利昔单抗",
+      "window": "4–6",
+      "targets": [
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GENEX"
+      ],
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": 3.6333333333333333
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": -21.1375
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": -225.575
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "4-6": {
+                "pairs": 24,
+                "mean_change": 0.42499999999999993
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ],
+      "paired_samples": [
+        [
+          "UCR1_beforeT",
+          "UCR1_afterT"
+        ],
+        [
+          "UCR2_beforeT",
+          "UCR2_afterT"
+        ],
+        [
+          "UCR3_beforeT",
+          "UCR3_afterT"
+        ],
+        [
+          "UCR4_beforeT",
+          "UCR4_afterT"
+        ],
+        [
+          "UCR5_beforeT",
+          "UCR5_afterT"
+        ],
+        [
+          "UCR6_beforeT",
+          "UCR6_afterT"
+        ],
+        [
+          "UCR7_beforeT",
+          "UCR7_afterT"
+        ],
+        [
+          "UCR8_beforeT",
+          "UCR8_afterT"
+        ],
+        [
+          "UCNR1_beforeT",
+          "UCNR1_afterT"
+        ],
+        [
+          "UCNR2_beforeT",
+          "UCNR2_afterT"
+        ],
+        [
+          "UCNR3_beforeT",
+          "UCNR3_afterT"
+        ],
+        [
+          "UCNR4_beforeT",
+          "UCNR4_afterT"
+        ],
+        [
+          "UCNR5_beforeT",
+          "UCNR5_afterT"
+        ],
+        [
+          "UCNR6_beforeT",
+          "UCNR6_afterT"
+        ],
+        [
+          "UCNR7_beforeT",
+          "UCNR7_afterT"
+        ],
+        [
+          "UCNR8_beforeT",
+          "UCNR8_afterT"
+        ],
+        [
+          "UCNR9_beforeT",
+          "UCNR9_afterT"
+        ],
+        [
+          "UCNR10_beforeT",
+          "UCNR10_afterT"
+        ],
+        [
+          "UCNR11_beforeT",
+          "UCNR11_afterT"
+        ],
+        [
+          "UCNR12_beforeT",
+          "UCNR12_afterT"
+        ],
+        [
+          "UCNR13_beforeT",
+          "UCNR13_afterT"
+        ],
+        [
+          "UCNR14_beforeT",
+          "UCNR14_afterT"
+        ],
+        [
+          "UCNR15_beforeT",
+          "UCNR15_afterT"
+        ],
+        [
+          "UCNR16_beforeT",
+          "UCNR16_afterT"
+        ]
+      ],
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE16879",
+      "raw_path": "outputs/original_baseline/new/uc.json",
+      "measure": "processed expression, descriptive differences",
+      "arms": {
+        "A": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "本地限定目录没有覆盖此疾病。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/A/uc/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/A/uc/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/A/uc/result.json",
+            "report.md": "outputs/original_baseline/A/uc/report.md"
+          },
+          "il6_log2fc": null
+        },
+        "B": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/B/uc/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/B/uc/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/B/uc/result.json",
+            "report.md": "outputs/original_baseline/B/uc/report.md"
+          },
+          "il6_log2fc": null
+        }
+      }
+    },
+    {
+      "id": "ps_severity",
+      "disease": "银屑病",
+      "tissue": "皮肤",
+      "study": "GSE78097",
+      "mode": "severity",
+      "treatment": "治疗前轻重分组",
+      "window": "治疗前",
+      "targets": [
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GENEX"
+      ],
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "mild_n": 14,
+              "severe_n": 13,
+              "mild_mean": 2.091806388,
+              "severe_mean": 2.091806388,
+              "severe_minus_mild": 0.0
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "mild_n": 14,
+              "severe_n": 13,
+              "mild_mean": 5.5517213572857145,
+              "severe_mean": 3.7172355387692306,
+              "severe_minus_mild": -1.8344858185164838
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "mild_n": 14,
+              "severe_n": 13,
+              "mild_mean": 4.3646144145,
+              "severe_mean": 3.047246707846154,
+              "severe_minus_mild": -1.317367706653846
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "mild_n": 14,
+              "severe_n": 13,
+              "mild_mean": 2.091806388,
+              "severe_mean": 2.091806388,
+              "severe_minus_mild": 0.0
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ],
+      "paired_samples": [],
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78097",
+      "raw_path": "outputs/original_baseline/new/ps_severity.json",
+      "measure": "processed expression, descriptive differences",
+      "arms": {
+        "A": {
+          "status": "partial",
+          "rows": 4,
+          "summary": "在 E-GEOD-54456:g2_g1 查询 4 个输入，映射到 3 个不同基因。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/A/ps_severity/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/A/ps_severity/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/A/ps_severity/result.json",
+            "report.md": "outputs/original_baseline/A/ps_severity/report.md"
+          },
+          "il6_log2fc": 2.6
+        },
+        "B": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/B/ps_severity/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/B/ps_severity/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/B/ps_severity/result.json",
+            "report.md": "outputs/original_baseline/B/ps_severity/report.md"
+          },
+          "il6_log2fc": null
+        }
+      }
+    },
+    {
+      "id": "ps_followup",
+      "disease": "银屑病",
+      "tissue": "皮肤",
+      "study": "GSE11903",
+      "mode": "followup",
+      "treatment": "依那西普",
+      "window": "1、2、4、12",
+      "targets": [
+        "IL17A",
+        "IL6",
+        "CACNG3",
+        "GENEX"
+      ],
+      "results": {
+        "IL17A": [
+          {
+            "probe": "208402_at",
+            "values": {
+              "1": {
+                "pairs": 15,
+                "mean_change": -0.028085551200000076
+              },
+              "2": {
+                "pairs": 15,
+                "mean_change": -0.03893720773333342
+              },
+              "4": {
+                "pairs": 14,
+                "mean_change": -0.030039185214285773
+              },
+              "12": {
+                "pairs": 15,
+                "mean_change": 0.06162015386666659
+              }
+            }
+          },
+          {
+            "probe": "216876_s_at",
+            "values": {
+              "1": {
+                "pairs": 15,
+                "mean_change": -0.11075260359999997
+              },
+              "2": {
+                "pairs": 15,
+                "mean_change": -0.2579703604
+              },
+              "4": {
+                "pairs": 14,
+                "mean_change": -0.38608687714285705
+              },
+              "12": {
+                "pairs": 15,
+                "mean_change": -0.20456724799999992
+              }
+            }
+          }
+        ],
+        "IL6": [
+          {
+            "probe": "205207_at",
+            "values": {
+              "1": {
+                "pairs": 15,
+                "mean_change": -0.07314448466666666
+              },
+              "2": {
+                "pairs": 15,
+                "mean_change": -0.07297329313333334
+              },
+              "4": {
+                "pairs": 14,
+                "mean_change": -0.09418358249999995
+              },
+              "12": {
+                "pairs": 15,
+                "mean_change": -0.0341905007333333
+              }
+            }
+          }
+        ],
+        "CACNG3": [
+          {
+            "probe": "206384_at",
+            "values": {
+              "1": {
+                "pairs": 15,
+                "mean_change": -0.029922964733333283
+              },
+              "2": {
+                "pairs": 15,
+                "mean_change": -0.0352446794666666
+              },
+              "4": {
+                "pairs": 14,
+                "mean_change": -0.032744389642857134
+              },
+              "12": {
+                "pairs": 15,
+                "mean_change": 0.014369129800000024
+              }
+            }
+          }
+        ],
+        "GENEX": []
+      },
+      "missing": [
+        "GENEX"
+      ],
+      "paired_samples": [],
+      "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11903",
+      "raw_path": "outputs/original_baseline/new/ps_followup.json",
+      "measure": "processed expression, descriptive differences",
+      "arms": {
+        "A": {
+          "status": "partial",
+          "rows": 4,
+          "summary": "在 E-GEOD-54456:g2_g1 查询 4 个输入，映射到 3 个不同基因。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/A/ps_followup/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/A/ps_followup/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/A/ps_followup/result.json",
+            "report.md": "outputs/original_baseline/A/ps_followup/report.md"
+          },
+          "il6_log2fc": 2.6
+        },
+        "B": {
+          "status": "skipped",
+          "rows": 0,
+          "summary": "没有满足疾病、组织、物种和比较条件的数据；未自动放宽条件。",
+          "files": {
+            "comparisons.tsv": "outputs/original_baseline/B/ps_followup/comparisons.tsv",
+            "expression_evidence.tsv": "outputs/original_baseline/B/ps_followup/expression_evidence.tsv",
+            "result.json": "outputs/original_baseline/B/ps_followup/result.json",
+            "report.md": "outputs/original_baseline/B/ps_followup/report.md"
+          },
+          "il6_log2fc": null
+        }
+      }
+    }
+  ],
+  "targets": [
+    "IL17A",
+    "IL6",
+    "CACNG3",
+    "GENEX"
+  ],
+  "audit_path": "outputs/original_baseline/audit.json",
+  "catalog_path": "outputs/original_baseline/B_catalog.json",
+  "original_sha256": {
+    "run.py": "b2989ac0831c3d772e7d5b50f645418b2e9aed573210a14e6d8709ce27816874",
+    "omics_baseline/__init__.py": "8eaf9ee788a4834959cd68eb9639f2d1eb78697a3c36790b96c9eb51b8b7e60b",
+    "omics_baseline/atlas.py": "33a622688b43a969c573f0d16bc9d977378147699a497930a034f881bced8de2",
+    "omics_baseline/cli.py": "723f19d1788c2172c3424c8a11e9c74b600cd94dc52101b12cd6ca4e402adada",
+    "omics_baseline/query.py": "165e0d1d091e6938683a40749c43cfc879af4b1d1cd34b394a497bb181dab3e2",
+    "omics_baseline/report.py": "4297519605b8b8420d193e6435b774085e0ff7d00daaa7b6ece3a69eb7598760",
+    "omics_baseline/storage.py": "167409e0fa1011a3a038d2938e3a1746fba49415868a1ffbb0f840653584887a",
+    "data/catalog.json": "deac2c9508c3b8fb28522af3e408ebd777ac04352c441e58b55da94387763782"
+  },
+  "source_hashes": {
+    "outputs/original_baseline/audit.json": "0559ac4de42d380e1f6399ab68a3c15598cb3356af9a7d451c0ab09a96334f7f",
+    "outputs/original_baseline/B_catalog.json": "f37c9fcdd69b458d89162b3d511b6e3cce6a71cdc060e7f9622931df2ea5ee0c",
+    "outputs/original_baseline/new/ra.json": "bccde4498e332558e576cbbac0055107de25b687491be55b35fa743968aa1e37",
+    "outputs/original_baseline/A/ra/result.json": "f0d731be463e31896cb8552d21b2abde9f4705f1216c507a18c2372d9e90aa75",
+    "outputs/original_baseline/A/ra/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/ra/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/ra/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/ra/result.json": "c9319f7cb21e9650208514820f590a99533fd045bca8d1fbd149cbdfb1540852",
+    "outputs/original_baseline/B/ra/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/ra/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/ra/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/cd_colon.json": "325c0feee78ba7c34479e7d676d8db25a8c2be03d3453719ca51f8837adcc9c3",
+    "outputs/original_baseline/A/cd_colon/result.json": "5d757d6c11078c8b6071000053b3422e3d9c3f1b94cc07cced6adfebad055450",
+    "outputs/original_baseline/A/cd_colon/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/cd_colon/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/cd_colon/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/cd_colon/result.json": "57525f929e89d49471b5c4ed22c51cb2f08a6829a064ebbf4d293f4e9acdabd4",
+    "outputs/original_baseline/B/cd_colon/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/cd_colon/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/cd_colon/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/cd_ileum.json": "243b5a1925e2cb29e29dbea9e7428b9e228b1a2c17ea30754386bbf7e3352e7d",
+    "outputs/original_baseline/A/cd_ileum/result.json": "51be350128af01c1fb72e43367e517447e81b4a8f83671ef296932407f8d0025",
+    "outputs/original_baseline/A/cd_ileum/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/cd_ileum/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/cd_ileum/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/cd_ileum/result.json": "45393808355fd845338f793a575a5f80f61966a41510a893280929129cdf8cde",
+    "outputs/original_baseline/B/cd_ileum/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/cd_ileum/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/cd_ileum/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/uc.json": "c9e5207e4065d85c2f9773dd651609e1fc4942114b43d427b126eecbacc2fc7b",
+    "outputs/original_baseline/A/uc/result.json": "aa084a7baf48433b7ebab1bcf6f3f1938d000932446ec7482e13484de5a144c9",
+    "outputs/original_baseline/A/uc/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/A/uc/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/A/uc/report.md": "8c01cffd7febd0c21ecf17bced192c99d8c58409860b8773078910fcc136bcc2",
+    "outputs/original_baseline/B/uc/result.json": "55fc0c168f8cc34453125a7507cc3f8083069c07b2af2d3cd7573c2e07947650",
+    "outputs/original_baseline/B/uc/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/uc/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/uc/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/ps_severity.json": "fbcb65007edd2dfe37c82bac99d351933abdd366e0621c6eee59811b16323dd0",
+    "outputs/original_baseline/A/ps_severity/result.json": "36574fffe6de14e42f096200a2c24ef6df040276fa7f194ef81f1383c9d6d226",
+    "outputs/original_baseline/A/ps_severity/comparisons.tsv": "6e36863698b577c27abd0b84ac58a4c1d77ec491ae8d1c62e26eed0e62adea66",
+    "outputs/original_baseline/A/ps_severity/expression_evidence.tsv": "230deff552df162476fe3ec53f6e7617b12f42fbbb8b8d53c79d558e356e93ee",
+    "outputs/original_baseline/A/ps_severity/report.md": "f9298d409e91ccdefc7f97b613f4d17c95d064692cac6b4fbc6a5bb3c86c624f",
+    "outputs/original_baseline/B/ps_severity/result.json": "3ccf47077692709714686efdd2092d0ec045cba8313c3bd139ee4d539102f261",
+    "outputs/original_baseline/B/ps_severity/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/ps_severity/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/ps_severity/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6",
+    "outputs/original_baseline/new/ps_followup.json": "8e8c2a1b33f89df693c154df43acc12be82a5344d2048f289e42dd79e61986b2",
+    "outputs/original_baseline/A/ps_followup/result.json": "36574fffe6de14e42f096200a2c24ef6df040276fa7f194ef81f1383c9d6d226",
+    "outputs/original_baseline/A/ps_followup/comparisons.tsv": "6e36863698b577c27abd0b84ac58a4c1d77ec491ae8d1c62e26eed0e62adea66",
+    "outputs/original_baseline/A/ps_followup/expression_evidence.tsv": "230deff552df162476fe3ec53f6e7617b12f42fbbb8b8d53c79d558e356e93ee",
+    "outputs/original_baseline/A/ps_followup/report.md": "f9298d409e91ccdefc7f97b613f4d17c95d064692cac6b4fbc6a5bb3c86c624f",
+    "outputs/original_baseline/B/ps_followup/result.json": "3ccf47077692709714686efdd2092d0ec045cba8313c3bd139ee4d539102f261",
+    "outputs/original_baseline/B/ps_followup/comparisons.tsv": "947ac8687012d57f5a00db1aae60a0f109250db351b28ffa98fec2eab1b65223",
+    "outputs/original_baseline/B/ps_followup/expression_evidence.tsv": "f2942515ea44013c52082c2f05cd6f57a9e59c8ee24ce02b068146e2fb120b90",
+    "outputs/original_baseline/B/ps_followup/report.md": "6c4ff1e672c21edf666536a4be1beb5b1cc0c4aaca8189342c5c183007b5b6f6"
+  }
+}

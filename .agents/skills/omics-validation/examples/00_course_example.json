@@ -1,0 +1,5 @@
+{
+  "disease": "演示病",
+  "tissue": "gingiva",
+  "targets": ["GeneA", "GeneB", "GeneX"]
+}
